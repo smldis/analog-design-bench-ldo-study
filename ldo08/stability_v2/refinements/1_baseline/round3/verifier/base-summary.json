@@ -1,0 +1,29 @@
+{
+  "tests_passed": 8,
+  "tests_total": 9,
+  "measurements": {
+    "pvt_error_max_v": 0.008494240993404345,
+    "pvt_iq_min_a": 0.0001517434515814313,
+    "pvt_iq_max_a": 0.00018959157419315203,
+    "dropout_v": 0.15773818056236422,
+    "loop_dc_gain_min_db": 102.58168135201741,
+    "phase_margin_min_deg": -1.8892175796202366,
+    "loop_ugb_min_hz": 95291.99390457294,
+    "psrr_100hz_min_db": 69.68270349146349,
+    "psrr_1khz_min_db": 50.33340923930223,
+    "psrr_100khz_min_db": 44.44362077438491,
+    "psrr_1mhz_min_db": 37.69862809004281,
+    "output_noise_rms_v": 3.2368310305191806e-05,
+    "startup_t90_s": 2.11315124298789e-05,
+    "startup_settling_after_ramp_s": 4.312913095367632e-06,
+    "startup_overshoot_v": 0.011954841890918111,
+    "load_transient_excursion_v": 0.00856964774255764,
+    "load_transient_settling_s": 0.0,
+    "line_transient_excursion_v": 0.006655626283378013,
+    "line_transient_settling_s": 0.0,
+    "mc_output_yield": 0.9333333333333333
+  },
+  "ngspice_runs": 161,
+  "failed_runs": 0,
+  "wall_clock_s": 77.32364439000003
+}
