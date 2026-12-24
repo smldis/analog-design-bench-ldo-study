@@ -63,6 +63,10 @@ Only new independent designs; historical voltage-only results excluded. Results 
 
 These are observable recorded words, not total model I/O words or tokens. Actual model telemetry unavailable; unclosed command logs can be incomplete.
 
+## Passing schematic
+
+[Repeat 2 baseline transistor schematic](results/2_baseline/SCHEMATIC.md), generated using the published analog-schematic skill and connectivity-validated against the frozen circuit.
+
 ## Individual candidates
 
 - 1_baseline: [Frozen netlist](results/1_baseline/circuit.spi), [verification](results/1_baseline/verifier/), [journal](results/1_baseline/design_decisions.md), [area](results/1_baseline/pcell-fit-area.json).
