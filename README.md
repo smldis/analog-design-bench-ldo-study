@@ -4,9 +4,32 @@
 
 ## Experiment
 
-**Complete:** eight independently verified runs. See [results and process critique](RESULTS.md) [machine-readable results](results/index.csv), and [all eight circuit schematics](RESULTS.md#circuit-schematics).
+**Complete:** eight independently verified runs. See [results and process critique](RESULTS.md), [machine-readable results](results/index.csv), and [all eight circuit schematics](RESULTS.md#circuit-schematics).
 
 One early pilot and three independent paired repeats: no-skill baseline vs published design-analog-circuits V3 (paper skill #6). Both arms of each pair use identical task/starter, simulator, resources and same inherited OpenAI agent model/effort; only V3 receives the skill. Repeats include identical explicit minimal component guidance in both arms (no ideal components inside DUT). The pilot therefore should be shown separately. Four CPU affinity slots per arm, ~20-minute cap, network-isolated simulator, no hidden verifier or reference available to solvers. Agents report their own chronological design decisions; the coordinator freezes artifacts and then scores with the original verifier. Cloud connection interruptions occurred. Do not equate this with the paper's six-hour DeepSeek V4 Pro experiments, claim causal effect from a few stochastic runs, or infer token consumption from tool calls. Exact inherited model identity and token totals were not exposed; the nested CLI telemetry probe could not initialize in the cloud sandbox. Machine-scoped conversation/system instructions are not exported. The workflow and score replay are reproducible; new solver sessions are inherently stochastic and cannot promise identical trajectories without an explicit equivalent agent/model configuration.
+
+## Benchmark operating conditions
+
+The task targets a **1.2 V, 30 mA PMOS-pass LDO with an external 1 µF output capacitor**. These conditions are important when interpreting a passing design; they are not a general-purpose LDO specification. Source: [pinned task specification](https://github.com/Arcadia-1/analog-design-bench/blob/d47cd153b915efa5ec6b524000bc15647c9b825f/tasks/sky130-ldo-ota5-robust-pvt-mc/instruction.md).
+
+| Condition | Bench coverage |
+|---|---|
+| Input voltage | 1.62, 1.80, 1.98 V |
+| Reference and bias | External 0.8 V reference and 50 µA bias supply; external feedback divider (300 kΩ / 600 kΩ) |
+| DC load | 1, 10, 30 mA; specified minimum load is 1 mA |
+| Process and temperature | TT, FF, SS, FS, SF; −40, 27, 125 °C (135 DC combinations) |
+| Output network | Nominal 1 µF / 50 mΩ ESR; extremes 0.8 and 1.2 µF crossed with 20 and 100 mΩ ESR |
+| Dropout | 30 mA; input sweep from 1.15 to 1.80 V across process and temperature |
+| Loop stability | Nominal TT supply/load grid; representative PVT corners at 1 and 30 mA, also across the output-network extremes |
+| Load transient | 1 → 25 → 1 mA with 200 ns edges; excursion ≤ 20 mV, settling within ±15 mV in ≤ 5 µs |
+| Line transient | 1.98 → 1.62 → 1.98 V with 200 ns edges, at 10 mA; same excursion and settling limits |
+| Startup | 120 Ω resistive load (10 mA nominal), 20 µs input ramp starting at 1 µs; sustained 90% of target by 30 µs from simulation start |
+| Dynamic corner coverage | TT/27 °C/1.8 V, SS/125 °C/1.62 V, FF/−40 °C/1.98 V, SF/125 °C/1.62 V and FS/−40 °C/1.98 V; output-network extremes additionally tested at SS/125 °C/1.62 V |
+| PSRR | Nominal TT supply/load grid and five representative PVT conditions at 30 mA; 100 Hz, 1 kHz, 100 kHz and 1 MHz |
+| Noise | Integrated 10 Hz–1 MHz at TT/27 °C/1.8 V, 10 mA |
+| Mismatch | 30 process-plus-local-mismatch samples at 1.8 V/27 °C, 10 mA; ≥90% within 1.17–1.23 V |
+
+**Interpretation:** The fixed external output capacitance and nonzero minimum load can favor a simple OTA directly driving the pass transistor. The benchmark does not establish no-load operation, response to 0 → 30 → 0 mA steps, faster edges, stability outside the specified capacitor/ESR range, or post-layout parasitic robustness. Those are worthwhile additional validation tests, not failures of the existing verifier. No area limit is imposed. See the [per-metric specifications and pass/fail results](RESULTS.md#electrical-signoff-and-selected-area-estimate).
 
 ## Layout
 
