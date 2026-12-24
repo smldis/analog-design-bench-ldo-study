@@ -1,0 +1,61 @@
+{
+  "results": {
+    "summary": {
+      "tests": 10,
+      "passed": 10,
+      "failed": 0
+    },
+    "tests": [
+      {
+        "name": "complete_signoff",
+        "status": "passed",
+        "message": "runs=161 PVT=15/15 DC-points=135"
+      },
+      {
+        "name": "pvt_dc_regulation_and_iq",
+        "status": "passed",
+        "message": "error=5.612mV Iq=107.058uA..165.206uA"
+      },
+      {
+        "name": "dropout",
+        "status": "passed",
+        "message": "dropout=149.450mV"
+      },
+      {
+        "name": "loop_stability",
+        "status": "passed",
+        "message": "gain_min=106.984dB PM_min=70.654deg UGB_min=69.652kHz"
+      },
+      {
+        "name": "psrr_and_output_noise",
+        "status": "passed",
+        "message": "PSRR_min(100Hz/1kHz/100kHz/1MHz)=68.330dB/48.564dB/27.179dB/27.611dB noise=40.418uVrms"
+      },
+      {
+        "name": "startup",
+        "status": "passed",
+        "message": "sustained_t90=21.777us settling_after_ramp=4.277us overshoot=12.411mV"
+      },
+      {
+        "name": "load_transient",
+        "status": "passed",
+        "message": "excursion=7.658mV settling=0.000us"
+      },
+      {
+        "name": "line_transient",
+        "status": "passed",
+        "message": "excursion=8.434mV settling=0.000us"
+      },
+      {
+        "name": "monte_carlo_output",
+        "status": "passed",
+        "message": "samples=30/30 yield=100.000%"
+      },
+      {
+        "name": "large_signal_line_transient",
+        "status": "passed",
+        "message": "18/18 conditions pass, peak=0.8165001248854584 V; overshoot=2.062515610682297% of target"
+      }
+    ]
+  }
+}

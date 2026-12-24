@@ -73,9 +73,9 @@ See the [complete metric-by-metric results](ldo08/RESULTS.md) and [current refin
 | Repeat 2 baseline | 8/10 ❌ | [Netlist](ldo08/results/2_baseline/circuit.spi) |
 | Repeat 2 V3 | 6/10 ❌ | [Netlist](ldo08/results/2_v3/circuit.spi) |
 
-**First independently verified full-pass design:** Repeat 1 baseline, refinement round 1. All 10 grouped gates pass; 179 simulations completed without errors. Minimum loop gain 111.66 dB, phase margin 64.66°, UGB 61.92 kHz, worst dropout 138.73 mV, large-signal line overshoot +1.575%, mismatch yield 100%, estimated PCell area 0.1682 mm². [Netlist](ldo08/refinements/1_baseline/round1/circuit.spi) · [Verifier outputs](ldo08/refinements/1_baseline/round1/verifier/) · [Journal](ldo08/refinements/1_baseline/round1/design_decisions.md).
+**First full-pass design under the original voltage-only verifier:** Repeat 1 baseline, refinement round 1. All 10 grouped gates pass; 179 simulations completed without errors. Minimum loop gain 111.66 dB, phase margin 64.66°, UGB 61.92 kHz, worst dropout 138.73 mV, large-signal line overshoot +1.575%, mismatch yield 100%, estimated PCell area 0.1682 mm². [Netlist](ldo08/refinements/1_baseline/round1/circuit.spi) · [Verifier outputs](ldo08/refinements/1_baseline/round1/verifier/) · [Journal](ldo08/refinements/1_baseline/round1/design_decisions.md).
 
-For later independent revisions, see the [refinement record](ldo08/REFINEMENTS.md). Schematic and electrical verification are distinct; circuit netlists are the simulation inputs.
+For later independent revisions, see the [refinement record](ldo08/REFINEMENTS.md). Schematic and electrical verification are distinct; circuit netlists are the simulation inputs. A [supplemental stability diagnostic](ldo08/STABILITY-DIAGNOSTIC.md) identifies an optimistic voltage-only loop margin; original electrical scores are preserved.
 
 ## Layout
 

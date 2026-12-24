@@ -1,0 +1,459 @@
+.subckt ldo_ota5 vin vout vss vref ibias fb gate_drive gate
+XNB ibias ibias vss vss sky130_fd_pr__nfet_01v8 l=1 w=20 nf=10
+XNM pb ibias vss vss sky130_fd_pr__nfet_01v8 l=1 w=8 nf=4
+XPB pb pb vin vin sky130_fd_pr__pfet_01v8_lvt l=1 w=40 nf=20
+XPT src pb vin vin sky130_fd_pr__pfet_01v8_lvt l=1 w=80 nf=40
+XP1 nmirror vref src src sky130_fd_pr__pfet_01v8_lvt l=1 w=80 nf=40
+XP2 a fb src src sky130_fd_pr__pfet_01v8_lvt l=1 w=80 nf=40
+XN1 nmirror nmirror vss vss sky130_fd_pr__nfet_01v8 l=2 w=40 nf=20
+XN2 a nmirror vss vss sky130_fd_pr__nfet_01v8 l=2 w=40 nf=20
+XN3 gate_drive a vss vss sky130_fd_pr__nfet_01v8_lvt l=0.5 w=80 nf=40
+XP3 gate_drive pb vin vin sky130_fd_pr__pfet_01v8_lvt l=1 w=80 nf=40
+XPASS1 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS2 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS3 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS4 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS5 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS6 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS7 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS8 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS9 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS10 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS11 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS12 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS13 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS14 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS15 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS16 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS17 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS18 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS19 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS20 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS21 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS22 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS23 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS24 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS25 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS26 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS27 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS28 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS29 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS30 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS31 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS32 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS33 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS34 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS35 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS36 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS37 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS38 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS39 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS40 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS41 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS42 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS43 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS44 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS45 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS46 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS47 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS48 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS49 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS50 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS51 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS52 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS53 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS54 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS55 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS56 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS57 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS58 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS59 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS60 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS61 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS62 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS63 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS64 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS65 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS66 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS67 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS68 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS69 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS70 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XRINT a az vss sky130_fd_pr__res_xhigh_po w=1 l=140
+XCI0 az gate_drive sky130_fd_pr__cap_mim_m3_1 w=60 l=60 mult=1
+XCI1 az gate_drive sky130_fd_pr__cap_mim_m3_1 w=60 l=60 mult=1
+XCI2 az gate_drive sky130_fd_pr__cap_mim_m3_1 w=60 l=60 mult=1
+
+XPTS ssrc pb vin vin sky130_fd_pr__pfet_01v8_lvt l=1 w=20 nf=10
+XSPI1_0 spa1 fsense ssrc ssrc sky130_fd_pr__pfet_01v8_lvt l=4 w=100 nf=50
+XSPI1_1 spa1 fsense ssrc ssrc sky130_fd_pr__pfet_01v8_lvt l=4 w=100 nf=50
+XSPI1_2 spa1 fsense ssrc ssrc sky130_fd_pr__pfet_01v8_lvt l=4 w=100 nf=50
+XSPI1_3 spa1 fsense ssrc ssrc sky130_fd_pr__pfet_01v8_lvt l=4 w=100 nf=50
+XSPC1 snmirror spcas spa1 vin sky130_fd_pr__pfet_01v8_lvt l=1 w=100 nf=50
+XSNC1 snmirror snmirror sna1 vss sky130_fd_pr__nfet_01v8_lvt l=1 w=80 nf=40
+XSNL1 sna1 snmirror vss vss sky130_fd_pr__nfet_01v8 l=4 w=80 nf=40
+XSPI2_0 spa2 vref ssrc ssrc sky130_fd_pr__pfet_01v8_lvt l=4 w=100 nf=50
+XSPI2_1 spa2 vref ssrc ssrc sky130_fd_pr__pfet_01v8_lvt l=4 w=100 nf=50
+XSPI2_2 spa2 vref ssrc ssrc sky130_fd_pr__pfet_01v8_lvt l=4 w=100 nf=50
+XSPI2_3 spa2 vref ssrc ssrc sky130_fd_pr__pfet_01v8_lvt l=4 w=100 nf=50
+XSPC2 z spcas spa2 vin sky130_fd_pr__pfet_01v8_lvt l=1 w=100 nf=50
+XSNC2 z snmirror sna2 vss sky130_fd_pr__nfet_01v8_lvt l=1 w=80 nf=40
+XSNL2 sna2 snmirror vss vss sky130_fd_pr__nfet_01v8 l=4 w=80 nf=40
+XRSF0 fb fsn1 vss sky130_fd_pr__res_xhigh_po w=1 l=100
+XRSF1 fsn1 fsn2 vss sky130_fd_pr__res_xhigh_po w=1 l=100
+XRSF2 fsn2 fsn3 vss sky130_fd_pr__res_xhigh_po w=1 l=100
+XRSF3 fsn3 fsn4 vss sky130_fd_pr__res_xhigh_po w=1 l=100
+XRSF4 fsn4 fsn5 vss sky130_fd_pr__res_xhigh_po w=1 l=100
+XRSF5 fsn5 fsn6 vss sky130_fd_pr__res_xhigh_po w=1 l=100
+XRSF6 fsn6 fsn7 vss sky130_fd_pr__res_xhigh_po w=1 l=100
+XRSF7 fsn7 fsn8 vss sky130_fd_pr__res_xhigh_po w=1 l=100
+XRSF8 fsn8 fsn9 vss sky130_fd_pr__res_xhigh_po w=1 l=100
+XRSF9 fsn9 fsense vss sky130_fd_pr__res_xhigh_po w=1 l=100
+XSRB1 ibias spcas vss sky130_fd_pr__res_xhigh_po w=1 l=300
+XSRB2 spcas vss vss sky130_fd_pr__res_xhigh_po w=1 l=100
+XPAUX a pb vin vin sky130_fd_pr__pfet_01v8_lvt l=8 w=12 nf=6
+XNAUX a z auxs vss sky130_fd_pr__nfet_01v8_lvt l=1 w=80 nf=40
+XNLIM auxs ibias vss vss sky130_fd_pr__nfet_01v8 l=4 w=12 nf=6
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+XCFB vout fb sky130_fd_pr__cap_mim_m3_1 w=80 l=80 mult=1
+XCS0 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS1 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS2 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS3 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS4 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS5 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS6 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS7 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS8 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS9 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS10 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS11 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS12 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS13 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS14 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS15 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS16 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS17 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS18 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS19 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCPOLE a az sky130_fd_pr__cap_mim_m3_1 w=6 l=6 mult=1
+.ends ldo_ota5
