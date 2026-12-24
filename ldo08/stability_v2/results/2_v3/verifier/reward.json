@@ -1,0 +1,7 @@
+{
+  "protocol": "stability_v2",
+  "reward": 0.2,
+  "tests_total": 10,
+  "tests_passed": 2,
+  "partial": 0.2
+}

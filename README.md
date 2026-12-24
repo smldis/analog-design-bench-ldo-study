@@ -6,7 +6,8 @@
 
 This fresh study compares baseline agents against the published V3 analog-design skill on a **0.8 V, 30 mA LDO** using a corrected dual-injection stability verifier, a **90 dB** minimum loop gain, and a hard monotonic loop-magnitude constraint.
 
-- [New results and designs](ldo08/stability_v2/RESULTS.md)
+- [New results and designs](ldo08/stability_v2/RESULTS.md) — four fresh blind outcomes, first 10/10 design: [repeat 2 baseline](ldo08/stability_v2/results/2_baseline/).
+- [Engineering discussion](ldo08/stability_v2/DISCUSSION.md) · [feedback continuation](ldo08/stability_v2/REFINEMENTS.md).
 - [Task and operating conditions](ldo08/stability_v2/TASK.md) · [machine-readable spec](ldo08/stability_v2/spec.toml)
 - [Reproducible protocol and solver tools](ldo08/stability_v2/README.md)
 - [Earlier stability-method diagnosis](https://github.com/smldis/analog-design-bench-ldo-study/blob/archive/ldo08-voltage-only/ldo08/STABILITY-DIAGNOSTIC.md)
