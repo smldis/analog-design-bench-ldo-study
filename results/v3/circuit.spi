@@ -1,0 +1,17 @@
+.subckt ldo_ota5 vin vout vss vref ibias fb gate_drive gate
+XNB ibias ibias vss vss sky130_fd_pr__nfet_01v8 l=1 w=10 nf=2
+XNT ns ibias vss vss sky130_fd_pr__nfet_01v8 l=1 w=8 nf=2
+XNF n1 fb ns vss sky130_fd_pr__nfet_01v8_lvt l=0.5 w=40 nf=8
+XNR n2 vref ns vss sky130_fd_pr__nfet_01v8_lvt l=0.5 w=40 nf=8
+XPL n2 n2 vin vin sky130_fd_pr__pfet_01v8_lvt l=1 w=20 nf=4
+XPR n1 n2 vin vin sky130_fd_pr__pfet_01v8_lvt l=1 w=20 nf=4
+XRD1 n1 n2 vss sky130_fd_pr__res_high_po w=0.5 l=90
+XRD vin gate_drive vss sky130_fd_pr__res_high_po w=1 l=60
+XNS gate_drive ibias vss vss sky130_fd_pr__nfet_01v8 l=1 w=17 nf=4
+XPD gate_drive n1 vin vin sky130_fd_pr__pfet_01v8_lvt l=1 w=45 nf=9
+XCLN vss vss gate_drive vss sky130_fd_pr__nfet_01v8 l=0.15 w=2 nf=1
+XCLP vin vin gate_drive vin sky130_fd_pr__pfet_01v8 l=0.15 w=2 nf=1
+XCLON vss vss vout vss sky130_fd_pr__nfet_01v8 l=0.15 w=20 nf=4
+XCLOP vin vin vout vin sky130_fd_pr__pfet_01v8 l=0.15 w=20 nf=4
+XPASS vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=20 nf=4 ad=8 as=8 pd=15 ps=15 m=150
+.ends ldo_ota5

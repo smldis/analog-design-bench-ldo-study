@@ -1,0 +1,142 @@
+{
+  "source": "https://github.com/chennakeshavadasa/SCH_AREA_ESTIMATOR/tree/a2e3a042dccc55041b1346c87e394354a4585343/sky130",
+  "commit": "a2e3a042dccc55041b1346c87e394354a4585343",
+  "file_sha256": {
+    "sky130_area_estimator.py": "723c75ddc4a968d55685b6b1cf32a5d7c4abe8427d35d70e44111a65dfd7aa04",
+    "device_db.json": "948b70fc3e94e00b9753c840fc6130e57c9a985ed1adf8bd35949642e6c1b89a"
+  },
+  "status": "complete",
+  "device_area_um2": 4647.60500025,
+  "total_area_um2": 6041.886500324999,
+  "routing_multiplier": 1.3,
+  "costed": 15,
+  "errors": [],
+  "extrapolation_warnings": 2,
+  "per_device": [
+    {
+      "instance": "XNB",
+      "model": "sky130_fd_pr__nfet_01v8",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 30.322679999999995,
+      "warnings": []
+    },
+    {
+      "instance": "XNT",
+      "model": "sky130_fd_pr__nfet_01v8",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 26.051879999999997,
+      "warnings": []
+    },
+    {
+      "instance": "XNF",
+      "model": "sky130_fd_pr__nfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 58.01126,
+      "warnings": []
+    },
+    {
+      "instance": "XNR",
+      "model": "sky130_fd_pr__nfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 58.01126,
+      "warnings": []
+    },
+    {
+      "instance": "XPL",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 49.612438,
+      "warnings": []
+    },
+    {
+      "instance": "XPR",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 49.612438,
+      "warnings": []
+    },
+    {
+      "instance": "XRD1",
+      "model": "sky130_fd_pr__res_high_po",
+      "kind": "poly resistor",
+      "count": 1,
+      "area_um2": 206.97119999999998,
+      "warnings": [
+        "l=90 outside measured [2,10]"
+      ]
+    },
+    {
+      "instance": "XRD",
+      "model": "sky130_fd_pr__res_high_po",
+      "kind": "poly resistor",
+      "count": 1,
+      "area_um2": 175.0812,
+      "warnings": [
+        "l=60 outside measured [2,10]"
+      ]
+    },
+    {
+      "instance": "XNS",
+      "model": "sky130_fd_pr__nfet_01v8",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 43.816269999999996,
+      "warnings": []
+    },
+    {
+      "instance": "XPD",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 96.875903,
+      "warnings": []
+    },
+    {
+      "instance": "XCLN",
+      "model": "sky130_fd_pr__nfet_01v8",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 8.645116499999999,
+      "warnings": []
+    },
+    {
+      "instance": "XCLP",
+      "model": "sky130_fd_pr__pfet_01v8",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 8.834887349999999,
+      "warnings": []
+    },
+    {
+      "instance": "XCLON",
+      "model": "sky130_fd_pr__nfet_01v8",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 24.921426,
+      "warnings": []
+    },
+    {
+      "instance": "XCLOP",
+      "model": "sky130_fd_pr__pfet_01v8",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 25.2373314,
+      "warnings": []
+    },
+    {
+      "instance": "XPASS",
+      "model": "sky130_fd_pr__pfet_01v8",
+      "kind": "MOS",
+      "count": 150,
+      "area_um2": 3785.59971,
+      "warnings": []
+    }
+  ],
+  "note": "Published Magic PCell fitted bounding-box calculation; W_total/nf conversion, continuous resistor-width interpolation, no dimension snapping. Individual PCells include their own boundary, not shared-well placement. Extrapolation beyond measured geometry, not DRC-extracted layout; routing is a planning multiplier."
+}

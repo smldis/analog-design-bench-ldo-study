@@ -1,0 +1,1 @@
+dceb8b1b11eacabff7cdc1b29defc0fb8826d36a047d83f5b4b01be8ad87e3e2  circuit.spi

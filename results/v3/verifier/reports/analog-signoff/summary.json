@@ -1,0 +1,109 @@
+{
+  "tests_passed": 9,
+  "tests_total": 9,
+  "measurements": {
+    "pvt_error_max_v": 0.01629372581085109,
+    "pvt_iq_min_a": 0.0001701612361046101,
+    "pvt_iq_max_a": 0.00017829389222084988,
+    "dropout_v": 0.2034293413978785,
+    "loop_dc_gain_min_db": 47.881269409532294,
+    "phase_margin_min_deg": 67.39042544847162,
+    "loop_ugb_min_hz": 65386.947793569554,
+    "psrr_100hz_min_db": 43.917493198968536,
+    "psrr_1khz_min_db": 43.91746053655278,
+    "psrr_100khz_min_db": 43.59990926837261,
+    "psrr_1mhz_min_db": 34.21256023723924,
+    "output_noise_rms_v": 8.083340313792962e-05,
+    "startup_t90_s": 2.142500000000001e-05,
+    "startup_settling_after_ramp_s": 1.0250000000000215e-06,
+    "startup_overshoot_v": 0.005577486953961985,
+    "load_transient_excursion_v": 0.008698703206763136,
+    "load_transient_settling_s": 0.0,
+    "line_transient_excursion_v": 0.008201866208330966,
+    "line_transient_settling_s": 0.0,
+    "mc_output_yield": 1.0
+  },
+  "ngspice_runs": 161,
+  "failed_runs": 0,
+  "workers": 4,
+  "wall_clock_s": 33.985006131000006,
+  "sum_run_elapsed_s": 134.80013205000012,
+  "max_run_elapsed_s": 1.0389674270000029,
+  "category_timing": {
+    "dropout_pvt": {
+      "runs": 15,
+      "sum_run_elapsed_s": 12.975143711000015,
+      "max_run_elapsed_s": 0.981412167000002
+    },
+    "line_tran_dynamic": {
+      "runs": 5,
+      "sum_run_elapsed_s": 4.466795127999987,
+      "max_run_elapsed_s": 1.0389674270000029
+    },
+    "line_tran_output_network": {
+      "runs": 4,
+      "sum_run_elapsed_s": 3.178027974999992,
+      "max_run_elapsed_s": 0.8483836449999984
+    },
+    "load_tran_dynamic": {
+      "runs": 5,
+      "sum_run_elapsed_s": 4.598680590000015,
+      "max_run_elapsed_s": 1.0092994280000056
+    },
+    "load_tran_output_network": {
+      "runs": 4,
+      "sum_run_elapsed_s": 3.414000953000013,
+      "max_run_elapsed_s": 0.9691313080000015
+    },
+    "loop_nominal": {
+      "runs": 9,
+      "sum_run_elapsed_s": 7.652996425000012,
+      "max_run_elapsed_s": 0.9422840139999948
+    },
+    "loop_output_network": {
+      "runs": 40,
+      "sum_run_elapsed_s": 34.064281427000026,
+      "max_run_elapsed_s": 1.0098263969999977
+    },
+    "loop_pvt": {
+      "runs": 10,
+      "sum_run_elapsed_s": 8.00683813000002,
+      "max_run_elapsed_s": 0.9420984839999988
+    },
+    "mc": {
+      "runs": 30,
+      "sum_run_elapsed_s": 21.92416269499998,
+      "max_run_elapsed_s": 0.8632621579999977
+    },
+    "noise": {
+      "runs": 1,
+      "sum_run_elapsed_s": 0.959342651,
+      "max_run_elapsed_s": 0.959342651
+    },
+    "psrr_nominal": {
+      "runs": 9,
+      "sum_run_elapsed_s": 8.003575682000019,
+      "max_run_elapsed_s": 0.9573160139999999
+    },
+    "psrr_pvt": {
+      "runs": 5,
+      "sum_run_elapsed_s": 4.0914365899999865,
+      "max_run_elapsed_s": 0.9126365979999917
+    },
+    "pvt_dc": {
+      "runs": 15,
+      "sum_run_elapsed_s": 13.518671456000007,
+      "max_run_elapsed_s": 1.0270813350000054
+    },
+    "startup_dynamic": {
+      "runs": 5,
+      "sum_run_elapsed_s": 4.640242641000015,
+      "max_run_elapsed_s": 0.9854458560000126
+    },
+    "startup_output_network": {
+      "runs": 4,
+      "sum_run_elapsed_s": 3.3059359960000165,
+      "max_run_elapsed_s": 0.9515173080000068
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "benchmark_url": "https://github.com/Arcadia-1/analog-design-bench",
+  "benchmark_commit": "d47cd153b915efa5ec6b524000bc15647c9b825f",
+  "task": "sky130-ldo-ota5-robust-pvt-mc",
+  "task_author": "Jing Wang",
+  "paper": "https://arxiv.org/abs/2609.33356v2",
+  "skill_url": "https://analog-design-bench.tokenzhang.com/skills/design-analog-circuits/v3.md",
+  "skill_sha256": "ef6758c25d4691f0e2e11cb48949088e87d3c1e626bd318749cc1d361596cb7c",
+  "starter_sha256": "6ad2766ca68105729461aa0507b9ac85d84f981847a4ff9320478e846eefd1e4",
+  "instruction_sha256": "82ded59f9133b766ef8f22c34f763f0ec02012b18bf171855f07a770f3264984",
+  "image": "ghcr.io/arcadia-1/analog-arena-sky130-tools",
+  "image_index_digest": "sha256:668783dd8cbcd5ebce5264785803ce73a9466e79dbe4c98cdf4566348a33437a",
+  "image_amd64_manifest_digest": "sha256:1a0a484b70f002c8ac0136d373d8063cdc28ee01f1b2fb0178cee79e44e74d1d",
+  "simulator": "ngspice-46 KLU",
+  "agent_model": "same inherited OpenAI model and reasoning effort; exact model label unavailable",
+  "agent_token_usage": "not available; not estimated",
+  "area_reference_commit": "55d42841b5a872c1cca4de2a2f33bc29644965d1",
+  "area_reference_sha256": "355dea7d3c53c2ff219015006c8d132a170426842122ec4753de9340e28ecaff",
+  "area_reference_url": "https://github.com/Arcadia-1/analog-design-bench-examples/blob/55d42841b5a872c1cca4de2a2f33bc29644965d1/tasks/sky130-tlv3691-0p9v-nanopower-comparator-pvt/tests/layout_area_v3.py"
+}

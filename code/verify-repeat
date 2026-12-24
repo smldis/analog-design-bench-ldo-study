@@ -1,0 +1,8 @@
+#!/bin/bash
+set -eu
+ROOT=$(cd "$(dirname "$0")/.." && pwd)
+case "${1:-}" in 2_baseline|3_baseline|4_baseline) ARM=$1; CPUS=0-3;; 2_v3|3_v3|4_v3) ARM=$1; CPUS=4-7;; *) exit 2;; esac
+TASK="$ROOT/benchmark/tasks/sky130-ldo-ota5-robust-pvt-mc"; OUT="$ROOT/repeats/verify/$ARM"; mkdir -p "$OUT/app/analog_arena_tests" "$OUT/logs"
+cp "$ROOT/repeats/arms/$ARM/circuit.spi" "$OUT/app/circuit.spi"
+cp "$TASK/tests/verify.py" "$OUT/app/analog_arena_tests/"; cp -a "$TASK/tests/benches" "$OUT/app/analog_arena_tests/"
+exec taskset -c "$CPUS" unshare -Urn bwrap --die-with-parent --unshare-pid --ro-bind "$ROOT/rootfs" / --proc /proc --dev /dev --tmpfs /tmp --tmpfs /root --bind "$OUT/app" /app --bind "$OUT/logs" /logs --ro-bind "$TASK/tests" /tests --clearenv --setenv PATH /opt/ngspice/bin:/usr/bin:/bin --setenv HOME /root --setenv OMP_NUM_THREADS 1 --chdir /app /bin/bash /tests/test.sh

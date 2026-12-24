@@ -1,0 +1,85 @@
+{
+  "ngspice_runs": 161,
+  "failed_runs": 0,
+  "workers": 4,
+  "wall_clock_s": 41.13821609300004,
+  "sum_run_elapsed_s": 162.36377486200024,
+  "max_run_elapsed_s": 1.4036253639999927,
+  "category_timing": {
+    "dropout_pvt": {
+      "runs": 15,
+      "sum_run_elapsed_s": 13.883668379000028,
+      "max_run_elapsed_s": 1.0155097550000391
+    },
+    "line_tran_dynamic": {
+      "runs": 5,
+      "sum_run_elapsed_s": 6.465584193999973,
+      "max_run_elapsed_s": 1.4036253639999927
+    },
+    "line_tran_output_network": {
+      "runs": 4,
+      "sum_run_elapsed_s": 5.177436553000064,
+      "max_run_elapsed_s": 1.3320493460000193
+    },
+    "load_tran_dynamic": {
+      "runs": 5,
+      "sum_run_elapsed_s": 6.210472385000003,
+      "max_run_elapsed_s": 1.2863321760000304
+    },
+    "load_tran_output_network": {
+      "runs": 4,
+      "sum_run_elapsed_s": 4.942497655999944,
+      "max_run_elapsed_s": 1.3214010149999922
+    },
+    "loop_nominal": {
+      "runs": 9,
+      "sum_run_elapsed_s": 8.303757381000025,
+      "max_run_elapsed_s": 1.0368100950000212
+    },
+    "loop_output_network": {
+      "runs": 40,
+      "sum_run_elapsed_s": 36.84981977300015,
+      "max_run_elapsed_s": 1.1739994090000323
+    },
+    "loop_pvt": {
+      "runs": 10,
+      "sum_run_elapsed_s": 9.61541568900003,
+      "max_run_elapsed_s": 1.0934256319999918
+    },
+    "mc": {
+      "runs": 30,
+      "sum_run_elapsed_s": 29.220260365000115,
+      "max_run_elapsed_s": 1.0910084750000237
+    },
+    "noise": {
+      "runs": 1,
+      "sum_run_elapsed_s": 1.0505991460000246,
+      "max_run_elapsed_s": 1.0505991460000246
+    },
+    "psrr_nominal": {
+      "runs": 9,
+      "sum_run_elapsed_s": 8.191186347999917,
+      "max_run_elapsed_s": 0.9970009170000367
+    },
+    "psrr_pvt": {
+      "runs": 5,
+      "sum_run_elapsed_s": 4.9402385409998715,
+      "max_run_elapsed_s": 1.0459203989999537
+    },
+    "pvt_dc": {
+      "runs": 15,
+      "sum_run_elapsed_s": 15.813593800000092,
+      "max_run_elapsed_s": 1.1951765439999917
+    },
+    "startup_dynamic": {
+      "runs": 5,
+      "sum_run_elapsed_s": 6.475518153000053,
+      "max_run_elapsed_s": 1.381640821000019
+    },
+    "startup_output_network": {
+      "runs": 4,
+      "sum_run_elapsed_s": 5.223726498999952,
+      "max_run_elapsed_s": 1.395458480000002
+    }
+  }
+}

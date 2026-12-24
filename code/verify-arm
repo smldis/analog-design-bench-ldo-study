@@ -1,0 +1,10 @@
+#!/bin/bash
+set -eu
+ROOT=$(cd "$(dirname "$0")" && pwd)
+case "${1:-}" in baseline|v3|reference) ARM=$1;; *) echo 'usage: verify-arm baseline|v3|reference' >&2; exit 2;; esac
+TASK="$ROOT/benchmark/tasks/sky130-ldo-ota5-robust-pvt-mc"
+OUT="$ROOT/verify/$ARM"; mkdir -p "$OUT/app/analog_arena_tests" "$OUT/logs"
+if [ "$ARM" != reference ]; then cp "$ROOT/arms/$ARM/circuit.spi" "$OUT/app/circuit.spi"; fi
+cp "$TASK/tests/verify.py" "$OUT/app/analog_arena_tests/"
+cp -a "$TASK/tests/benches" "$OUT/app/analog_arena_tests/"
+exec unshare -Urn bwrap --die-with-parent --unshare-pid --ro-bind "$ROOT/rootfs" / --proc /proc --dev /dev --tmpfs /tmp --tmpfs /root --bind "$OUT/app" /app --bind "$OUT/logs" /logs --ro-bind "$TASK/tests" /tests --clearenv --setenv PATH /opt/ngspice/bin:/usr/bin:/bin --setenv HOME /root --setenv OMP_NUM_THREADS 1 --chdir /app /bin/bash /tests/test.sh

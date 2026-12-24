@@ -1,0 +1,24 @@
+.subckt ldo_ota5 vin vout vss vref ibias fb gate_drive gate
+* 5T NMOS input OTA with cascoded input branches and replica pass stage
+XNB ibias ibias vss vss sky130_fd_pr__nfet_01v8 l=0.6 w=10 nf=4
+XNT nt ibias vss vss sky130_fd_pr__nfet_01v8 l=0.6 w=8 nf=4
+XNI1 n1 vref nt vss sky130_fd_pr__nfet_01v8_lvt l=0.8 w=15 nf=6
+XNI2 n2 fb nt vss sky130_fd_pr__nfet_01v8_lvt l=0.8 w=15 nf=6
+XNC1 nd vref n1 n1 sky130_fd_pr__nfet_01v8_lvt l=0.5 w=60 nf=30
+XNC2 ea vref n2 n2 sky130_fd_pr__nfet_01v8_lvt l=0.5 w=60 nf=30
+XPL1 nd nd vin vin sky130_fd_pr__pfet_01v8_lvt l=6 w=60 nf=30 m=2
+XPL2 ea nd vin vin sky130_fd_pr__pfet_01v8_lvt l=6 w=60 nf=30 m=2
+XPD gate_drive gate_drive vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=6 nf=3
+XNS gate_drive ea ns vss sky130_fd_pr__nfet_01v8 l=0.8 w=5 nf=2
+XRS ns vss vss sky130_fd_pr__res_high_po w=1 l=2
+XBI vin ns vss sky130_fd_pr__res_xhigh_po w=1 l=14
+XAC ea ea ncomp vss sky130_fd_pr__nfet_01v8 l=1 w=1 nf=1
+XRC ncomp vss vss sky130_fd_pr__res_xhigh_po w=1 l=140
+XCC0 ncomp vss sky130_fd_pr__cap_mim_m3_1 w=50 l=50 mf=1
+XCC1 ncomp vss sky130_fd_pr__cap_mim_m3_1 w=50 l=50 mf=1
+XCC2 ncomp vss sky130_fd_pr__cap_mim_m3_1 w=50 l=50 mf=1
+XCC3 ncomp vss sky130_fd_pr__cap_mim_m3_1 w=50 l=50 mf=1
+XCC4 ncomp vss sky130_fd_pr__cap_mim_m3_1 w=50 l=50 mf=1
+XCC5 ncomp vss sky130_fd_pr__cap_mim_m3_1 w=50 l=50 mf=1
+XPS vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=6 nf=3 m=1100
+.ends ldo_ota5

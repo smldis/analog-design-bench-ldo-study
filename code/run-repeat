@@ -1,0 +1,12 @@
+#!/bin/bash
+set -eu
+ROOT=$(cd "$(dirname "$0")/.." && pwd)
+case "${1:-}" in 2_baseline|3_baseline|4_baseline) ARM=$1; cpus=0-3;; 2_v3|3_v3|4_v3) ARM=$1; cpus=4-7;; *) echo 'usage: run-arm <trial> <command> [args...]' >&2; exit 2;; esac
+shift
+R="$ROOT/repeats"; mkdir -p "$R/runtime/$ARM/logs"
+log=$(mktemp "$R/runtime/$ARM/logs/$(date -u +%Y%m%dT%H%M%S)-XXXXXX")
+{ printf 'timestamp=%s\n' "$(date -u +%FT%TZ)"; printf 'command:'; printf ' %q' "$@"; printf '\n'; } > "$log"
+set +e
+set -o pipefail
+taskset -c "$cpus" unshare -Urn bwrap --die-with-parent --unshare-pid --ro-bind "$ROOT/rootfs" / --proc /proc --dev /dev --bind "$R/runtime/$ARM/tmp" /tmp --bind "$R/runtime/$ARM/home" /root --bind "$R/arms/$ARM" /app --clearenv --setenv PATH /opt/ngspice/bin:/usr/bin:/bin --setenv HOME /root --setenv OMP_NUM_THREADS 1 --chdir /app "$@" 2>&1 | tee -a "$log"
+code=${PIPESTATUS[0]}; printf '\nexit=%s\n' "$code" >> "$log"; exit "$code"

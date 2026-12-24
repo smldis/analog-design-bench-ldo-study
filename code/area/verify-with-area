@@ -1,0 +1,12 @@
+#!/bin/bash
+# Same benchmark verifier, plus an independent area report. Unchanged reward/gates.
+set -u
+ROOT=$(cd "$(dirname "$0")/../.." && pwd)
+case ${1:-} in baseline|v3) RUN="$ROOT/verify-arm"; OUT="$ROOT/verify/$1"; SOURCE="$ROOT/arms/$1/circuit.spi";; 2_baseline|2_v3|3_baseline|3_v3|4_baseline|4_v3) RUN="$ROOT/repeats/verify-arm"; OUT="$ROOT/repeats/verify/$1"; SOURCE="$ROOT/repeats/arms/$1/circuit.spi";; *) echo 'usage: verify-with-area <arm>' >&2; exit 2;; esac
+# Always score the frozen input via the untouched verifier.
+"$RUN" "$1"; status=$?
+if [ -f "$OUT/app/circuit.spi" ] && cmp -s "$SOURCE" "$OUT/app/circuit.spi"; then
+  python3 "$ROOT/supplemental/area/pcell_compare.py" "$OUT/app/circuit.spi" --cache "$ROOT/supplemental/pcell-reference" --output "$OUT/logs/verifier/pcell-fit-area.json"
+  area_status=$?; if [ "$area_status" -ne 0 ]; then echo "Supplemental area estimate unavailable or partial (exit $area_status)" >&2; fi
+else echo 'Missing or mismatched frozen netlist; area estimate skipped' >&2; fi
+exit "$status"

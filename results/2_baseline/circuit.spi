@@ -1,0 +1,66 @@
+.subckt ldo_ota5 vin vout vss vref ibias fb gate_drive gate
+* 5T NMOS input OTA, PMOS load, source follower gate buffer
+XBI ibias ibias vss vss sky130_fd_pr__nfet_01v8 l=0.5 w=10 nf=2
+XTAIL ns ibias vss vss sky130_fd_pr__nfet_01v8 l=0.5 w=10 nf=2
+XN1 nmir fb ns vss sky130_fd_pr__nfet_01v8_lvt l=1.5 w=120 nf=24
+XN2 nao vref ns vss sky130_fd_pr__nfet_01v8_lvt l=1.5 w=120 nf=24
+XP1 nmir nmir vin vin sky130_fd_pr__pfet_01v8 l=1.5 w=90 nf=18
+XP2 nao nmir vin vin sky130_fd_pr__pfet_01v8 l=1.5 w=113 nf=18
+* complementary unity feedback transconductance buffer
+XBS pbi ibias vss vss sky130_fd_pr__nfet_01v8 l=0.5 w=3 nf=1
+XPB pbi pbi vin vin sky130_fd_pr__pfet_01v8 l=0.5 w=8 nf=2
+XNBT nbs ibias vss vss sky130_fd_pr__nfet_01v8 l=0.5 w=6 nf=2
+XNB1 nbm nao nbs vss sky130_fd_pr__nfet_01v8_lvt l=0.3 w=40 nf=8
+XNB2 gate_drive gate_drive nbs vss sky130_fd_pr__nfet_01v8_lvt l=0.3 w=40 nf=8
+XPBL1 nbm nbm vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=40 nf=8
+XPBL2 gate_drive nbm vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=40 nf=8
+XPBT pbs pbi vin vin sky130_fd_pr__pfet_01v8 l=0.5 w=15 nf=4
+XPB1 pbm nao pbs vin sky130_fd_pr__pfet_01v8_lvt l=0.35 w=80 nf=16
+XPB2 gate_drive gate_drive pbs vin sky130_fd_pr__pfet_01v8_lvt l=0.35 w=80 nf=16
+XNBL1 pbm pbm vss vss sky130_fd_pr__nfet_01v8 l=0.15 w=20 nf=4
+XNBL2 gate_drive pbm vss vss sky130_fd_pr__nfet_01v8 l=0.15 w=20 nf=4
+XPASS0 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+XPASS1 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+XPASS2 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+XPASS3 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+XPASS4 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+XPASS5 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+XPASS6 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+XPASS7 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+XPASS8 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+XPASS9 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+XPASS10 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+XPASS11 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+XPASS12 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+XPASS13 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+XPASS14 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+XPASS15 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+XPASS16 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+XPASS17 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+XPASS18 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+XPASS19 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+XPASS20 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+XPASS21 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+XPASS22 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+XPASS23 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+XPASS24 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+XPASS25 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+XPASS26 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+XPASS27 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+XPASS28 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+XPASS29 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+XPASS30 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+XPASS31 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+XPASS32 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+XPASS33 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+XPASS34 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+XPASS35 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+XPASS36 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+XPASS37 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+XPASS38 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+XPASS39 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+XPASS40 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+XPASS41 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+XPASS42 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=50 nf=10
+XR nao nmir vss sky130_fd_pr__res_xhigh_po w=0.35 l=60
+.ends ldo_ota5

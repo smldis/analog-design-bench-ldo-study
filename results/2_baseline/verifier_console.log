@@ -1,0 +1,11 @@
+/app/circuit.spi: netlist check passed
+runs=161 failed=0 workers=4 wall=42.025s sum_run=166.048s
+PASS complete_signoff: runs=161 PVT=15/15 DC-points=135
+PASS pvt_dc_regulation_and_iq: error=18.160mV Iq=129.424uA..197.372uA
+FAIL dropout: dropout=403.701mV
+FAIL loop_stability: gain_min=43.846dB PM_min=50.622deg UGB_min=41.970kHz
+PASS psrr_and_output_noise: PSRR_min(100Hz/1kHz/100kHz/1MHz)=43.688dB/43.687dB/40.017dB/21.471dB noise=74.131uVrms
+PASS startup: sustained_t90=21.475us settling_after_ramp=1.075us overshoot=5.124mV
+PASS load_transient: excursion=11.471mV settling=0.000us
+FAIL line_transient: excursion=21.266mV settling=0.533us
+PASS monte_carlo_output: samples=30/30 yield=100.000%

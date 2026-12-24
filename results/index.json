@@ -1,0 +1,79 @@
+[
+  {
+    "arm": "baseline",
+    "circuit_sha256": "c66099959e3acd154d9bb058c47d121b483c94901341ba01df1b8bbf9a01a06d",
+    "gates_passed": 5,
+    "gates_total": 9,
+    "reward": 0.5555555555555556,
+    "startup_t90_from_ramp_us": 23.525,
+    "startup_overshoot_pct": 1.3824,
+    "pcell_fit_area_um2": 10143.720890159999,
+    "token_count": null
+  },
+  {
+    "arm": "v3",
+    "circuit_sha256": "e5c87ae96fd8bd6c074a24dc80f154e42dd4beafcf93f3a205c6d767a025a544",
+    "gates_passed": 9,
+    "gates_total": 9,
+    "reward": 1.0,
+    "startup_t90_from_ramp_us": 20.425,
+    "startup_overshoot_pct": 0.4648,
+    "pcell_fit_area_um2": 6041.886500324999,
+    "token_count": null
+  },
+  {
+    "arm": "2_baseline",
+    "circuit_sha256": "b775935ba45e376cb9ab96263d760b55950735b751b8c948cc99b156de34a5e0",
+    "gates_passed": 6,
+    "gates_total": 9,
+    "reward": 0.6666666666666666,
+    "startup_t90_from_ramp_us": 20.475,
+    "startup_overshoot_pct": 0.427,
+    "pcell_fit_area_um2": 6754.162340047777,
+    "token_count": null
+  },
+  {
+    "arm": "2_v3",
+    "circuit_sha256": "d7fc9b0f4792dc28a8369216bf5d839f5cf426d4e95c71558444a4511d4786b7",
+    "gates_passed": 9,
+    "gates_total": 9,
+    "reward": 1.0,
+    "startup_t90_from_ramp_us": 17.7675,
+    "startup_overshoot_pct": 1.4306,
+    "pcell_fit_area_um2": 16231.386042611999,
+    "token_count": null
+  },
+  {
+    "arm": "3_baseline",
+    "circuit_sha256": "6f71d37a3a8d447bb694e17a5e7a2accfaad9f2379a7ae40540e9f733c602e91",
+    "gates_passed": 9,
+    "gates_total": 9,
+    "reward": 1.0,
+    "startup_t90_from_ramp_us": 19.5104,
+    "startup_overshoot_pct": 0.7239,
+    "pcell_fit_area_um2": 3635.9230037142106,
+    "token_count": null
+  },
+  {
+    "arm": "3_v3",
+    "circuit_sha256": "d09fa3c35624e4bb1a96df75dfe7e36f97ab6a2382a7695b4a324f4ee81ee892",
+    "gates_passed": 9,
+    "gates_total": 9,
+    "reward": 1.0,
+    "startup_t90_from_ramp_us": 27.925,
+    "startup_overshoot_pct": 0.815,
+    "pcell_fit_area_um2": 43956.201851237,
+    "token_count": null
+  },
+  {
+    "arm": "4_baseline",
+    "circuit_sha256": "dceb8b1b11eacabff7cdc1b29defc0fb8826d36a047d83f5b4b01be8ad87e3e2",
+    "gates_passed": 9,
+    "gates_total": 9,
+    "reward": 1.0,
+    "startup_t90_from_ramp_us": 19.305,
+    "startup_overshoot_pct": 1.2455,
+    "pcell_fit_area_um2": 4216.43559974,
+    "token_count": null
+  }
+]

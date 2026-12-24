@@ -1,0 +1,41 @@
+.subckt ldo_ota5 vin vout vss vref ibias fb gate_drive gate
+Xb ibias ibias vss vss sky130_fd_pr__nfet_01v8_lvt l=0.5 w=20 nf=10
+Xt tail ibias vss vss sky130_fd_pr__nfet_01v8_lvt l=0.5 w=30 nf=15
+Xin1 nd fb tail vss sky130_fd_pr__nfet_01v8_lvt l=0.8 w=64 nf=32
+Xin2 gate_drive vref tail vss sky130_fd_pr__nfet_01v8_lvt l=0.8 w=64 nf=32
+Xmp1 nd nd vin vin sky130_fd_pr__pfet_01v8 l=0.8 w=64 nf=32
+Xmp2 gate_drive nd vin vin sky130_fd_pr__pfet_01v8 l=0.8 w=64 nf=32
+Xp1 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+Xp2 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+Xp3 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+Xp4 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+Xp5 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+Xp6 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+Xp7 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+Xp8 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+Xp9 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+Xp10 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+Xp11 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+Xp12 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+Xp13 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+Xp14 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+Xp15 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+Xp16 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+Xp17 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+Xp18 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+Xp19 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+Xp20 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+
+Xp21 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+Xp22 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+Xp23 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+Xp24 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+Xp25 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+Xp26 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+Xp27 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+Xp28 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+Xp29 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+Xp30 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+Xp31 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+Xp32 vout gate vin vin sky130_fd_pr__pfet_01v8 l=0.15 w=100 nf=20
+.ends ldo_ota5
