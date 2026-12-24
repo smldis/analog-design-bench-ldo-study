@@ -1,0 +1,65 @@
+.subckt ldo_ota5 vin vout vss vref ibias fb gate_drive gate
+XNB ibias ibias vss vss sky130_fd_pr__nfet_01v8_lvt w=80 l=1 nf=20
+XNT s ibias vss vss sky130_fd_pr__nfet_01v8_lvt w=40 l=1 nf=10
+XNR d vref s vss sky130_fd_pr__nfet_01v8_lvt w=184 l=6 nf=36
+XNF z fb s vss sky130_fd_pr__nfet_01v8_lvt w=180 l=6 nf=36
+XPR d d vin vin sky130_fd_pr__pfet_01v8_lvt w=150 l=6 nf=30
+XPF z d vin vin sky130_fd_pr__pfet_01v8_lvt w=150 l=6 nf=30
+XNP p ibias vss vss sky130_fd_pr__nfet_01v8_lvt w=40 l=1 nf=10
+XPD p p vin vin sky130_fd_pr__pfet_01v8_lvt w=100 l=1 nf=20
+XPU gate_drive p vin vin sky130_fd_pr__pfet_01v8_lvt w=100 l=4 nf=20
+XND gate_drive a vss vss sky130_fd_pr__nfet_01v8_lvt w=30 l=4 nf=6
+XCA ca vss sky130_fd_pr__cap_mim_m3_1 w=300 l=300 mf=1
+XRA a ca vss sky130_fd_pr__res_high_po w=1 l=175
+XCG cg vin sky130_fd_pr__cap_mim_m3_1 w=500 l=500 mf=1
+XRG gate_drive cg vss sky130_fd_pr__res_high_po w=1 l=70
+XCF fb vout sky130_fd_pr__cap_mim_m3_1 w=105 l=105 mf=1
+XNT2 s2 ibias vss vss sky130_fd_pr__nfet_01v8_lvt w=16 l=1 nf=4
+XNZ d2 z s2 vss sky130_fd_pr__nfet_01v8_lvt w=60 l=2 nf=12
+XNV a vref s2 vss sky130_fd_pr__nfet_01v8_lvt w=60 l=2 nf=12
+XPZ d2 d2 vin vin sky130_fd_pr__pfet_01v8_lvt w=60 l=2 nf=12
+XPV a d2 vin vin sky130_fd_pr__pfet_01v8_lvt w=60 l=2 nf=12
+XRZ z cz vss sky130_fd_pr__res_high_po w=1 l=35
+XCZ cz vss sky130_fd_pr__cap_mim_m3_1 w=800 l=800 mf=1
+XSTP st vout vin vin sky130_fd_pr__pfet_01v8 w=2 l=0.15 nf=2
+XSTN st vout vss vss sky130_fd_pr__nfet_01v8_lvt w=40 l=0.15 nf=8
+XSTZ cz st vref vss sky130_fd_pr__nfet_01v8_lvt w=100 l=0.15 nf=20
+XSTA ca st vref vss sky130_fd_pr__nfet_01v8_lvt w=50 l=0.15 nf=10
+XSTG cg st vref vss sky130_fd_pr__nfet_01v8_lvt w=50 l=0.15 nf=10
+XSBP stb st vin vin sky130_fd_pr__pfet_01v8 w=20 l=0.15 nf=4
+XSBN stb st vss vss sky130_fd_pr__nfet_01v8_lvt w=20 l=0.15 nf=4
+XSPZ cz stb vref vin sky130_fd_pr__pfet_01v8_lvt w=200 l=0.35 nf=40
+XSPA ca stb vref vin sky130_fd_pr__pfet_01v8_lvt w=100 l=0.35 nf=20
+XSPG cg stb vref vin sky130_fd_pr__pfet_01v8_lvt w=100 l=0.35 nf=20
+XFF z vin ffsource vss sky130_fd_pr__nfet_01v8_lvt w=0.42 l=20 nf=1
+XRFF ffsource vss vss sky130_fd_pr__res_xhigh_po w=1 l=200
+XMP1 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=400 l=0.5 nf=80
+XMP2 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=400 l=0.5 nf=80
+XMP3 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=400 l=0.5 nf=80
+XMP4 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=400 l=0.5 nf=80
+XMP5 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=400 l=0.5 nf=80
+XMP6 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=400 l=0.5 nf=80
+XMP7 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=400 l=0.5 nf=80
+XMP8 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=400 l=0.5 nf=80
+XMP9 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=400 l=0.5 nf=80
+XMP10 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=400 l=0.5 nf=80
+XMP11 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=400 l=0.5 nf=80
+XMP12 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=400 l=0.5 nf=80
+XMP13 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=400 l=0.5 nf=80
+XMP14 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=400 l=0.5 nf=80
+XMP15 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=400 l=0.5 nf=80
+XMP16 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=400 l=0.5 nf=80
+XMP17 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=400 l=0.5 nf=80
+XMP18 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=400 l=0.5 nf=80
+XMP19 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=400 l=0.5 nf=80
+XMP20 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=400 l=0.5 nf=80
+XMP21 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=400 l=0.5 nf=80
+XMP22 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=400 l=0.5 nf=80
+XCL vss vss vout vss sky130_fd_pr__nfet_01v8 w=100 l=0.15 nf=20
+XDCZ z vref vss sky130_fd_pr__res_xhigh_po w=1 l=100
+XSTART gate_drive st vss vss sky130_fd_pr__nfet_01v8_lvt w=10 l=0.15 nf=2
+XAD gate_drive vin cg vss sky130_fd_pr__nfet_01v8_lvt w=5 l=1 nf=1
+XHUP gate_drive a hp vin sky130_fd_pr__pfet_01v8_hvt w=120 l=0.15 nf=2
+XHL hp p vin vin sky130_fd_pr__pfet_01v8_lvt w=300 l=1 nf=60
+XHDN gate_drive a vss vss sky130_fd_pr__nfet_01v8 w=3 l=0.15 nf=1
+.ends ldo_ota5
