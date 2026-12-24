@@ -1,0 +1,67 @@
+schema_version = 2
+[device]
+reference_current_a = 50e-6
+reference_voltage_v = 0.5333333333333333
+target_output_v = 0.8
+feedback_top_ohm = 300e3
+feedback_bottom_ohm = 600e3
+[operating_grid]
+corners = ["tt", "ff", "ss", "fs", "sf"]
+input_voltages_v = [1.08, 1.20, 1.32]
+load_currents_a = [1e-3, 10e-3, 30e-3]
+temperatures_c = [-40, 27, 125]
+[output_network]
+nominal_capacitance_f = 1e-6
+nominal_esr_ohm = 50e-3
+signoff_capacitances_f = [0.8e-6, 1.2e-6]
+signoff_esr_ohm = [20e-3, 100e-3]
+[dynamic_conditions]
+corners = ["tt", "ss", "ff", "sf", "fs"]
+temperatures_c = [27, 125, -40, 125, -40]
+input_voltages_v = [1.20, 1.08, 1.32, 1.08, 1.32]
+output_network_stress_index = 1
+[monte_carlo]
+runs = 30
+first_seed = 72000
+output_voltage_v_min = 0.78
+output_voltage_v_max = 0.82
+yield_min = 0.90
+[limits]
+dc_output_error_v_max = 0.013333333333333333
+dropout_v_max_at_30ma = 0.16666666666666666
+quiescent_current_a_max = 200e-6
+quiescent_current_a_min = 0.0
+loop_dc_gain_db_min = 90.0
+phase_margin_deg_min = 60.0
+loop_ugb_hz_min = 50e3
+psrr_1khz_db_min = 40.0
+psrr_100hz_db_min = 40.0
+psrr_100khz_db_min = 20.0
+psrr_1mhz_db_min = 10.0
+output_noise_rms_v_max = 100e-6
+startup_t90_s_max = 30e-6
+startup_settling_after_ramp_s_max = 10e-6
+startup_overshoot_v_max = 0.033333333333333333
+load_transient_excursion_v_max = 0.013333333333333333
+line_transient_excursion_v_max = 0.013333333333333333
+transient_settling_time_s_max = 5e-6
+transient_settling_error_v_max = 10e-3
+[large_line_transient]
+input_high_v = 1.8
+start_s = 20e-6
+rise_s = 200e-9
+stop_s = 70e-6
+overshoot_pct_max = 10.0
+pre_window_start_s = 15e-6
+post_window_start_s = 65e-6
+
+[loop_measurement]
+method = "middlebrook_dual"
+sweep_start_hz = 1.0
+sweep_stop_hz = 100e6
+points_per_decade = 100
+max_cumulative_rise_db = 0.001
+held_high_supply_v = 1.8
+normal_conditions = 59
+held_high_conditions = 18
+require_one_downward_crossing = true
