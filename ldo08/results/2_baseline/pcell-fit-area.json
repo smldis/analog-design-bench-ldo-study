@@ -1,0 +1,157 @@
+{
+  "source": "https://github.com/chennakeshavadasa/SCH_AREA_ESTIMATOR/tree/a2e3a042dccc55041b1346c87e394354a4585343/sky130",
+  "commit": "a2e3a042dccc55041b1346c87e394354a4585343",
+  "file_sha256": {
+    "sky130_area_estimator.py": "723c75ddc4a968d55685b6b1cf32a5d7c4abe8427d35d70e44111a65dfd7aa04",
+    "device_db.json": "948b70fc3e94e00b9753c840fc6130e57c9a985ed1adf8bd35949642e6c1b89a"
+  },
+  "status": "complete",
+  "device_area_um2": 43838.81094872,
+  "total_area_um2": 56990.454233336,
+  "routing_multiplier": 1.3,
+  "costed": 16,
+  "errors": [],
+  "extrapolation_warnings": 4,
+  "per_device": [
+    {
+      "instance": "XNB",
+      "model": "sky130_fd_pr__nfet_01v8",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 58.32579,
+      "warnings": []
+    },
+    {
+      "instance": "XN1",
+      "model": "sky130_fd_pr__nfet_01v8",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 20.98831,
+      "warnings": []
+    },
+    {
+      "instance": "XPB",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 42.712238,
+      "warnings": []
+    },
+    {
+      "instance": "XPT",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 75.26420999999999,
+      "warnings": []
+    },
+    {
+      "instance": "XPR",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 2,
+      "area_um2": 306.521372,
+      "warnings": []
+    },
+    {
+      "instance": "XPF",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 2,
+      "area_um2": 306.521372,
+      "warnings": []
+    },
+    {
+      "instance": "XNM",
+      "model": "sky130_fd_pr__nfet_01v8",
+      "kind": "MOS",
+      "count": 2,
+      "area_um2": 145.59828,
+      "warnings": []
+    },
+    {
+      "instance": "XNO",
+      "model": "sky130_fd_pr__nfet_01v8",
+      "kind": "MOS",
+      "count": 2,
+      "area_um2": 145.59828,
+      "warnings": []
+    },
+    {
+      "instance": "XND",
+      "model": "sky130_fd_pr__nfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 2,
+      "area_um2": 46.48654,
+      "warnings": []
+    },
+    {
+      "instance": "XPD",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 23.537902999999996,
+      "warnings": []
+    },
+    {
+      "instance": "XPP",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1000,
+      "area_um2": 23537.902999999995,
+      "warnings": []
+    },
+    {
+      "instance": "XR",
+      "model": "sky130_fd_pr__res_xhigh_po",
+      "kind": "poly resistor",
+      "count": 1,
+      "area_um2": 414.4812,
+      "warnings": [
+        "l=150 outside measured [2,10]"
+      ]
+    },
+    {
+      "instance": "XC",
+      "model": "sky130_fd_pr__cap_mim_m3_1",
+      "kind": "MIM capacitor",
+      "count": 1,
+      "area_um2": 5812.81206724,
+      "warnings": [
+        "w=75 outside measured [5,20]",
+        "l=75 outside measured [5,20]"
+      ]
+    },
+    {
+      "instance": "XFB",
+      "model": "sky130_fd_pr__cap_mim_m3_1",
+      "kind": "MIM capacitor",
+      "count": 1,
+      "area_um2": 10249.90206724,
+      "warnings": [
+        "w=100 outside measured [5,20]",
+        "l=100 outside measured [5,20]"
+      ]
+    },
+    {
+      "instance": "XPU",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 26.436251999999996,
+      "warnings": []
+    },
+    {
+      "instance": "XBC",
+      "model": "sky130_fd_pr__cap_mim_m3_1",
+      "kind": "MIM capacitor",
+      "count": 1,
+      "area_um2": 2625.72206724,
+      "warnings": [
+        "w=50 outside measured [5,20]",
+        "l=50 outside measured [5,20]"
+      ]
+    }
+  ],
+  "note": "Published Magic PCell fitted bounding-box calculation; W_total/nf conversion, continuous resistor-width interpolation, no dimension snapping. Individual PCells include their own boundary, not shared-well placement. Extrapolation beyond measured geometry, not DRC-extracted layout; routing is a planning multiplier."
+}

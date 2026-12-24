@@ -1,6 +1,6 @@
 # Independent 0.8 V LDO challenge
 
-This variant preserves the original 1.2 V study and its results. It adapts the pinned original task without redistributing the verifier or hidden decks. [Task specification](TASK.md) and [machine-readable electrical limits](spec.toml).
+This variant preserves the original 1.2 V study and its results. It adapts the pinned original task without redistributing the verifier or hidden decks. [Task specification](TASK.md) and [machine-readable electrical limits](spec.toml). See [four blind design results](RESULTS.md), [discussion](DISCUSSION.md), and [feedback-assisted refinements](REFINEMENTS.md).
 
 ## Changes
 

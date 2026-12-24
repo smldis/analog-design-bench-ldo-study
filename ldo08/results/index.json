@@ -112,5 +112,121 @@
       "model_input_words": null,
       "model_output_words": null
     }
+  },
+  {
+    "arm": "2_baseline",
+    "sha256": "a4706cbbf291b79013edfbd099cbd0dc855fe09b1547516bd41d14a7650a9d9b",
+    "gates_passed": 8,
+    "gates_total": 10,
+    "measurements": {
+      "pvt_error_max_v": 0.010506301761984416,
+      "pvt_iq_min_a": 6.555297016797089e-05,
+      "pvt_iq_max_a": 0.00011834424764714177,
+      "dropout_v": 0.15150232933705754,
+      "loop_dc_gain_min_db": 54.55384482342556,
+      "phase_margin_min_deg": -180.0,
+      "loop_ugb_min_hz": 0.0,
+      "psrr_100hz_min_db": 41.353829110589984,
+      "psrr_1khz_min_db": 41.35897369879106,
+      "psrr_100khz_min_db": 37.87968951224849,
+      "psrr_1mhz_min_db": 29.240510940599588,
+      "output_noise_rms_v": 4.5146477819732495e-05,
+      "startup_t90_s": 2.427500000000008e-05,
+      "startup_settling_after_ramp_s": 1.2325000000000303e-05,
+      "startup_overshoot_v": 0.0021817411021313182,
+      "load_transient_excursion_v": 0.008227297842399062,
+      "load_transient_settling_s": 0.0,
+      "line_transient_excursion_v": 0.005436843342043862,
+      "line_transient_settling_s": 0.0,
+      "mc_output_yield": 1.0
+    },
+    "large_line": {
+      "passed": true,
+      "conditions": 18,
+      "failed_runs": 0,
+      "peak_v": 0.8041677009989496,
+      "peak_overshoot_pct": 0.5209626248686983
+    },
+    "area_um2": 56990.454233336,
+    "area_warnings": 4,
+    "groups": {
+      "complete_signoff": "passed",
+      "pvt_dc_regulation_and_iq": "passed",
+      "dropout": "passed",
+      "loop_stability": "failed",
+      "psrr_and_output_noise": "passed",
+      "startup": "failed",
+      "load_transient": "passed",
+      "line_transient": "passed",
+      "monte_carlo_output": "passed",
+      "large_signal_line_transient": "passed"
+    },
+    "observed_trace_counts": {
+      "commands": 26,
+      "command_words": 3521,
+      "tool_result_words": 13220,
+      "journal_words": 879,
+      "model_input_words": null,
+      "model_output_words": null,
+      "coverage": "partial after cloud reset"
+    }
+  },
+  {
+    "arm": "2_v3",
+    "sha256": "650f7c525132d554bc4330476b2a3dbbb37c4d14342febafc3969f5a55cd0cae",
+    "gates_passed": 6,
+    "gates_total": 10,
+    "measurements": {
+      "pvt_error_max_v": 4343.723357123715,
+      "pvt_iq_min_a": 0.00010340080068924496,
+      "pvt_iq_max_a": 11.79279490774484,
+      "dropout_v": 0.2169157131111259,
+      "loop_dc_gain_min_db": 123.13283164118708,
+      "phase_margin_min_deg": 45.268336110880966,
+      "loop_ugb_min_hz": 53488.16817747656,
+      "psrr_100hz_min_db": 44.19243681299768,
+      "psrr_1khz_min_db": 43.71153408336581,
+      "psrr_100khz_min_db": 32.32325685917838,
+      "psrr_1mhz_min_db": 31.209062834310316,
+      "output_noise_rms_v": 3.014006233067296e-05,
+      "startup_t90_s": 2.307500000000005e-05,
+      "startup_settling_after_ramp_s": 8.275000000000201e-06,
+      "startup_overshoot_v": 0.0029682585639372316,
+      "load_transient_excursion_v": 0.014389623766497217,
+      "load_transient_settling_s": 2.477500000000059e-05,
+      "line_transient_excursion_v": 0.006786903625259022,
+      "line_transient_settling_s": 0.0,
+      "mc_output_yield": 1.0
+    },
+    "large_line": {
+      "passed": true,
+      "conditions": 18,
+      "failed_runs": 0,
+      "peak_v": 0.8163818482566716,
+      "peak_overshoot_pct": 2.0477310320839437
+    },
+    "area_um2": 1822420.2458215782,
+    "area_warnings": 46,
+    "groups": {
+      "complete_signoff": "passed",
+      "pvt_dc_regulation_and_iq": "failed",
+      "dropout": "failed",
+      "loop_stability": "failed",
+      "psrr_and_output_noise": "passed",
+      "startup": "passed",
+      "load_transient": "failed",
+      "line_transient": "passed",
+      "monte_carlo_output": "passed",
+      "large_signal_line_transient": "passed"
+    },
+    "observed_trace_counts": {
+      "commands": 29,
+      "command_words": 2510,
+      "tool_result_words": 6942,
+      "journal_words": 514,
+      "model_input_words": null,
+      "model_output_words": null,
+      "coverage": "partial after cloud reset"
+    }
   }
 ]
