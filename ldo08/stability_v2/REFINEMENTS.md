@@ -4,7 +4,7 @@ The [four fresh blind scores](RESULTS.md) remain immutable. Per the user's reque
 
 | Arm | Blind score | Feedback status |
 |---|---:|---|
-| 1 baseline | 6/10 | [Round 1: 7/10](refinements/1_baseline/round1/); [Round 2: 8/10](refinements/1_baseline/round2/); [Round 3: 9/10](refinements/1_baseline/round3/); [Round 4: 9/10](refinements/1_baseline/round4/); [Round 5: 9/10](refinements/1_baseline/round5/); [Round 6: 9/10](refinements/1_baseline/round6/); round 7 running |
+| 1 baseline | 6/10 | [Round 1: 7/10](refinements/1_baseline/round1/); [Round 2: 8/10](refinements/1_baseline/round2/); [Round 3: 9/10](refinements/1_baseline/round3/); [Round 4: 9/10](refinements/1_baseline/round4/); [Round 5: 9/10](refinements/1_baseline/round5/); [Round 6: 9/10](refinements/1_baseline/round6/); [Round 7: 10/10](refinements/1_baseline/round7/); complete |
 | 1 V3 | 4/10 | [Round 1: 7/10](refinements/1_v3/round1/); [Round 2: 8/10](refinements/1_v3/round2/); [Round 3: retained Round 2](refinements/1_v3/round3/design_decisions.md); [Round 4: retained Round 2](refinements/1_v3/round4/design_decisions.md); paused (no demonstrated improvement) |
 | 2 baseline | 10/10 | Complete, no changes |
 | 2 V3 | 2/10 | [Round 1: 6/10](refinements/2_v3/round1/); [Round 2: 8/10](refinements/2_v3/round2/); [Round 3: 10/10](refinements/2_v3/round3/); complete |
@@ -26,6 +26,7 @@ Subsequent frozen revisions will be retained separately and scored with the same
 | [1 baseline / round 5](refinements/1_baseline/round5/) | 9/10 | 62/77 | 72/77 | 102.56 dB | 37.68° | 74.52 kHz | 3.7243 dB | 0.2324 mm² |
 | [2 V3 / round 3](refinements/2_v3/round3/) | **10/10** | 77/77 | 77/77 | 98.30 dB | 61.64° | 93.21 kHz | 0.0000 dB | 0.7142 mm² |
 | [1 baseline / round 6](refinements/1_baseline/round6/) | 9/10 | 74/77 | 74/77 | 102.51 dB | 66.41° | 68.34 kHz | 1.4474 dB | 0.2326 mm² |
+| [1 baseline / round 7](refinements/1_baseline/round7/) | **10/10** | 77/77 | 77/77 | 102.51 dB | 66.47° | 68.34 kHz | 0.0000 dB | 0.2326 mm² |
 
 - Baseline #1 repaired dropout (independent worst 119.607 mV), preserving DC, PSRR/noise, normal/large line and all MC samples; it regressed strict loop closure and retains startup/load failures. Earlier monotonic blind version is preserved as a possible rollback.
 - V3 #1 repaired startup, load and large-line gates using physical soft-start, mixed pass bank, gate isolation and bias diffusion changes. Dropout is 167.543 mV versus ≤166.667 mV; normal line excursion 13.704 mV versus ≤13.333 mV. Loop response now has a unique crossing in all 77 cases and all 18 held-high magnitudes monotonic, but gain, PM and normal monotonicity remain open.
@@ -53,3 +54,16 @@ Baseline #1 round 5 preserved all nine non-loop gates and modestly improved over
 Baseline #1 round 6 made substantial architectural progress using a current-limited compensation shunt with independent bias and a physical negative-output clamp. Independently all 77 cases meet gain, phase, UGB and unique-crossing criteria; only magnitude monotonicity fails in three cases (max 1.4474 dB rise), 74/77 total. All other gates retained, load 9.979 mV excursion, startup overshoot 14.419 mV, dropout 157.932 mV, MC30/30. All 274 invocations and 197 condition rows completed with no execution errors. A further bounded round addresses these three cases.
 
 V3 #1 round 4 completed a bounded architecture investigation without promoting a new circuit. Its journal documents a continuous current mirror that suppresses the local FS cold transient oscillation but sacrifices cold dropout headroom; LVT restores drive but fails hot-light-load regulation. A current-steering alternative meets selected DC, dropout and transient checks but seriously regresses loop phase margin and magnitude monotonicity. Adaptive lead, degeneration and transient-assist alternatives likewise introduce DC/Iq, stability or line failures. The practical blocker is simultaneously achieving cold gate drive, hot-light-load shutoff and wide-PVT stability. The exact independently scored round-2 circuit (SHA256 `0f30f6e6ba37cd306e00170ac8e16f0d55b30cda6fb8f3fa24ca5273db82dcc5`, 8/10) remains the strongest demonstrated candidate. This arm is paused; no duplicate score is claimed.
+
+**Baseline #1 round 7 independently closes all 10 gates.** The only netlist delta from round 6 is the pass-gate series xhigh poly resistor geometry, W/L 0.35/0.075 µm to 1/0.14 µm; the larger effective body length and modified parasitic/head-resistance partition are plausible explanations, not proven causality. All 77 corrected loop conditions now have zero cumulative magnitude rise, min gain 102.508 dB, PM 66.474°, UGB 68.335 kHz. Held-1.8 V minimum PM 67.708°. DC error 8.291 mV, Iq 192.006 µA, dropout 157.932 mV, startup overshoot 14.419 mV; load 9.979 mV and normal line 6.622 mV, both never exceed the settling band. Large-line peak +1.210%; independent mismatch yield 29/30 (96.667%), differing from local 30/30. All 197 condition rows and 274 simulator calls completed with zero execution errors. Area estimate 0.2326 mm² (45 device extrapolation warnings). Exact SHA `312830e50ffbb0eacef9fbff14c3fb07ce053d014c7dca6e90f22b0de5ab1f2a`. Freeze this arm.
+
+## Final outcomes
+
+| Arm | Blind | After own-feedback continuation | Min gain | Min PM | Min UGB | Est. area |
+|---|---:|---:|---:|---:|---:|---:|
+| 1 baseline | 6/10 | [10/10](refinements/1_baseline/round7/) | 102.51 dB | 66.47° | 68.34 kHz | 0.2326 mm² |
+| 1 V3 | 4/10 | [8/10](refinements/1_v3/round2/) | 91.09 dB | 61.58° | 52.41 kHz | 0.3365 mm² |
+| 2 baseline | 10/10 | [10/10](results/2_baseline/) (blind, unchanged) | 90.69 dB | 61.28° | 60.91 kHz | 0.1517 mm² |
+| 2 V3 | 2/10 | [10/10](refinements/2_v3/round3/) | 98.30 dB | 61.64° | 93.21 kHz | 0.7142 mm² |
+
+Baseline blind 1/2 full passes versus V3 0/2. With unequal own-feedback continuation, baseline 2/2 versus V3 1/2. These four runs do not establish a general skill benefit or penalty; the feedback round counts and unknown total model-token usage prevent a compute-matched comparison. The first baseline pass has the supplemental weak compensation bias concern documented in [discussion](DISCUSSION.md); an electrical pass is not equivalent to layout or silicon signoff. No additional unscored design has been promoted. All agents are stopped; the unresolved V3 #1 remains preserved for future research.
