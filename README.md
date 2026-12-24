@@ -17,7 +17,7 @@ Earlier designs and scores are superseded, not carried forward. The original sna
 
 ## Additional exploratory run
 
-- [Astra 6.3 High, single fresh product-oriented baseline](ldo08/stability_v2/astra-high-product-baseline/README.md): 10/10 independent signoff, 0.0744 mm² estimated area. Includes a separate preliminary AD5770R supply concept. Not part of the matched-pair results.
+- [Astra 6.3 High, single fresh product-oriented baseline](ldo08/stability_v2/astra-high-product-baseline/README.md): 10/10 independent signoff, 0.0744 mm² estimated area. Includes a [transistor schematic](ldo08/stability_v2/astra-high-product-baseline/schematic/README.md) and a separate preliminary AD5770R supply concept. Not part of the matched-pair results.
 
 ## Experiment
 

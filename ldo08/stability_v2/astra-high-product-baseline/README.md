@@ -2,6 +2,7 @@
 
 **Outcome: 10/10 independent gates passed.** Fresh isolated baseline, no V3 or previous candidate, GPT-6.3-Astra High confirmed at admission. Web research and normal analog engineering workflow were permitted; one design trajectory only. This exploratory experiment is not a matched comparison with the earlier native-agent pairs. The engineering goal additionally included a preliminary real-product component concept, with no assigned product or architecture. No independent-verifier feedback was given before freeze.
 
+- [Astra Low transistor schematic](schematic/README.md), with reproduction source and connectivity validation.
 - [Exact frozen circuit](circuit.spi), [design journal](design_decisions.md), [independent verification](verifier/), [area estimate](pcell-fit-area.json)
 - [Product concept: 0.85 V PVDD3 companion supply for AD5770R](product_concept.md), [product-only measurements](product_sweep.csv), [product circuit and fixtures](product-fixtures/)
 - [Local public loop measurements](loop_results.jsonl), [selected traces](verification.svg), [observable trace counts](trace-counts.json)

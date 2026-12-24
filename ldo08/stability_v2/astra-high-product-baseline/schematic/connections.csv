@@ -1,0 +1,26 @@
+SPICE ID,Symbol,Model,D or terminal 1,G or terminal 2,S,B,Parallel banks,W (um),L (um),Fingers per bank
+Xrc,Xrc,sky130_fd_pr__res_generic_po,ibias,nb,,,1,0.5,56.19087,
+Xbias,Xbias,sky130_fd_pr__nfet_01v8_lvt,nb,nb,vss,vss,1,75,0.5,15
+Xt1,Xt1,sky130_fd_pr__nfet_01v8_lvt,t1,nb,vss,vss,1,2.1,0.5,1
+Xap,Xap,sky130_fd_pr__nfet_01v8_lvt,an,fb,t1,vss,1,30,2.4,6
+Xan,Xan,sky130_fd_pr__nfet_01v8_lvt,yn,vref,t1,vss,1,30,2.4,6
+Xam,Xam,sky130_fd_pr__pfet_01v8_lvt,au,a,vin,vin,1,15,3.5,3
+Xao,Xao,sky130_fd_pr__pfet_01v8_lvt,yu,a,vin,vin,1,15,3.5,3
+Xnc1,Xnc1,sky130_fd_pr__nfet_01v8_lvt,a,ibias,an,vss,1,3.6,0.55,1
+Xnc2,Xnc2,sky130_fd_pr__nfet_01v8_lvt,y,ibias,yn,vss,1,3.6,0.55,1
+Xpc1,Xpc1,sky130_fd_pr__pfet_01v8_lvt,a,a,au,au,1,12,0.35,3
+Xpc2,Xpc2,sky130_fd_pr__pfet_01v8_lvt,y,a,yu,yu,1,12,0.35,3
+Xlv,Xlv,sky130_fd_pr__cap_mim_m3_1,vin,y,,,1,48.98979,48.98979,
+Xff,Xff,sky130_fd_pr__cap_mim_m3_1,vout,y,,,1,164.31677,164.31677,
+Xgr,Xgr,sky130_fd_pr__cap_mim_m3_1,y,vss,,,1,38.72983,38.72983,
+Xt,Xt,sky130_fd_pr__cap_mim_m3_1,y,t1,,,1,109.54451,109.54451,
+Xb,Xb,sky130_fd_pr__cap_mim_m3_1,fb,vout,,,1,52.44044,52.44044,
+Xt2,Xt2,sky130_fd_pr__nfet_01v8_lvt,t2,nb,vss,vss,1,67,0.5,14
+Xbp,Xbp,sky130_fd_pr__nfet_01v8_lvt,z,vref,t2,vss,1,200,0.35,40
+Xbn,Xbn,sky130_fd_pr__nfet_01v8_lvt,x,y,t2,vss,1,200,0.35,40
+Xbm,Xbm,sky130_fd_pr__pfet_01v8_lvt,z,z,vin,vin,1,28,0.35,6
+Xbo,Xbo,sky130_fd_pr__pfet_01v8_lvt,x,z,vin,vin,1,28,0.35,6
+Xsink,Xsink,sky130_fd_pr__nfet_01v8_lvt,gate_drive,x,vss,vss,1,20,0.35,4
+Xr,Xr,sky130_fd_pr__res_generic_po,vin,gate_drive,,,1,0.5,195.28631,
+Xdi,Xdi,sky130_fd_pr__pfet_01v8_lvt,gate_drive,gate_drive,vin,vin,1,10.6,0.46,3
+Xpass,Xpass ×12,sky130_fd_pr__pfet_01v8_lvt,vout,gate,vin,vin,12,640,0.46,128

@@ -1,0 +1,36 @@
+* 0.8 V PMOS LDO with charge feedforward and cascoded precision servo.
+* Continuous SKY130. W is total width per bank in um.
+* AD/AS/PD/PS estimate shared 0.29 um diffusions, before layout extraction.
+.subckt ldo_ota5 vin vout vss vref ibias fb gate_drive gate
+* 50 uA mirror and resistively raised NMOS cascode bias.
+Xrc ibias nb sky130_fd_pr__res_generic_po w=0.5 l=56.19087
+Xbias nb nb vss vss sky130_fd_pr__nfet_01v8_lvt w=75 l=0.5 nf=15 ad=11.60000 as=11.60000 pd=84.64000 ps=84.64000
+* Precision path. Long-channel differential pair with self-biased PMOS cascodes.
+Xt1 t1 nb vss vss sky130_fd_pr__nfet_01v8_lvt w=2.1 l=0.5 nf=1 ad=0.60900 as=0.60900 pd=4.78000 ps=4.78000
+Xap an fb t1 vss sky130_fd_pr__nfet_01v8_lvt w=30 l=2.4 nf=6 ad=4.35000 as=5.80000 pd=31.74000 ps=42.32000
+Xan yn vref t1 vss sky130_fd_pr__nfet_01v8_lvt w=30 l=2.4 nf=6 ad=4.35000 as=5.80000 pd=31.74000 ps=42.32000
+Xam au a vin vin sky130_fd_pr__pfet_01v8_lvt w=15 l=3.5 nf=3 ad=2.90000 as=2.90000 pd=21.16000 ps=21.16000
+Xao yu a vin vin sky130_fd_pr__pfet_01v8_lvt w=15 l=3.5 nf=3 ad=2.90000 as=2.90000 pd=21.16000 ps=21.16000
+Xnc1 a ibias an vss sky130_fd_pr__nfet_01v8_lvt w=3.6 l=0.55 nf=1 ad=1.04400 as=1.04400 pd=7.78000 ps=7.78000
+Xnc2 y ibias yn vss sky130_fd_pr__nfet_01v8_lvt w=3.6 l=0.55 nf=1 ad=1.04400 as=1.04400 pd=7.78000 ps=7.78000
+Xpc1 a a au au sky130_fd_pr__pfet_01v8_lvt w=12 l=0.35 nf=3 ad=2.32000 as=2.32000 pd=17.16000 ps=17.16000
+Xpc2 y a yu yu sky130_fd_pr__pfet_01v8_lvt w=12 l=0.35 nf=3 ad=2.32000 as=2.32000 pd=17.16000 ps=17.16000
+* Line correction, output feedforward, charge division, tail coupling and FB bypass.
+Xlv vin y sky130_fd_pr__cap_mim_m3_1 w=48.98979 l=48.98979
+Xff vout y sky130_fd_pr__cap_mim_m3_1 w=164.31677 l=164.31677
+Xgr y vss sky130_fd_pr__cap_mim_m3_1 w=38.72983 l=38.72983
+Xt y t1 sky130_fd_pr__cap_mim_m3_1 w=109.54451 l=109.54451
+Xb fb vout sky130_fd_pr__cap_mim_m3_1 w=52.44044 l=52.44044
+* Wideband Y-to-X inversion. Reference and error devices share the same geometry.
+Xt2 t2 nb vss vss sky130_fd_pr__nfet_01v8_lvt w=67 l=0.5 nf=14 ad=9.71500 as=11.10286 pd=71.06000 ps=81.21143
+Xbp z vref t2 vss sky130_fd_pr__nfet_01v8_lvt w=200 l=0.35 nf=40 ad=29.00000 as=30.45000 pd=211.60000 ps=222.18000
+Xbn x y t2 vss sky130_fd_pr__nfet_01v8_lvt w=200 l=0.35 nf=40 ad=29.00000 as=30.45000 pd=211.60000 ps=222.18000
+Xbm z z vin vin sky130_fd_pr__pfet_01v8_lvt w=28 l=0.35 nf=6 ad=4.06000 as=5.41333 pd=29.74000 ps=39.65333
+Xbo x z vin vin sky130_fd_pr__pfet_01v8_lvt w=28 l=0.35 nf=6 ad=4.06000 as=5.41333 pd=29.74000 ps=39.65333
+* Adaptive pull-up plus NMOS sink. Only the bench connects gate_drive to gate.
+Xsink gate_drive x vss vss sky130_fd_pr__nfet_01v8_lvt w=20 l=0.35 nf=4 ad=2.90000 as=4.35000 pd=21.16000 ps=31.74000
+Xr vin gate_drive sky130_fd_pr__res_generic_po w=0.5 l=195.28631
+Xdi gate_drive gate_drive vin vin sky130_fd_pr__pfet_01v8_lvt w=10.6 l=0.46 nf=3 ad=2.04933 as=2.04933 pd=15.29333 ps=15.29333
+* 12 banks of 128 fingers at 5 um each. Total W = 7680 um.
+Xpass vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=640 l=0.46 nf=128 ad=92.80000 as=94.25000 pd=677.12000 ps=687.70000 m=12
+.ends ldo_ota5
