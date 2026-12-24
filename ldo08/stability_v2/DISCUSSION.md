@@ -18,3 +18,19 @@ The sole blind pass uses neither the smallest nor largest estimated area. No are
 Recorded command/tool-result/journal word counts in [results](RESULTS.md) are incomplete proxies rather than actual model input/output accounting. Some command logs were interrupted by cloud reattachment; no exact model token usage is available. The comparison does not imply a token-efficiency result.
 
 See the individual chronological journals and exact verifier output for each candidate.
+
+## Post-signoff review: compensation-island common-mode bias
+
+The winning baseline's C1 and C2 block DC between the first-stage/driver nodes and the internal c1/c2 compensation island. RM connects c1/c2 and BR1/BR2 have their PMOS gate, source and bulk tied to VIN, so the island is only weakly biased through nominally off devices; this is not a robust intentional bias conductance. In the exact frozen circuit's simulator DC solution c1, c2, c4 and cx settle close to VIN over TT/27 °C/1.2 V/10 mA, FS/−40 °C/1.32 V/30 mA, SS/125 °C/1.08 V/30 mA and SF/125 °C/1.8 V/1 mA, including GMIN varied from 10⁻¹⁵ to 10⁻⁹ S.
+
+Supplemental diagnostic: inject a small DC sink from the local c1 node to VSS (testbench perturbation, not part of the DUT or original specification), hold original VREF/bias/load and measure the DC nodes. At TT and cold FS, the results are:
+
+| Diagnostic sink current | TT c1 (V) | FS cold c1 (V) |
+|---|---:|---:|
+| 0 | 1.2000 | 1.3200 |
+| 1 pA | 1.0846 | 1.2049 |
+| 10 pA | −0.2726 | −0.1376 |
+| 100 pA | −1.4507 | −1.3444 |
+| 1 nA | −2.3011 | −2.2076 |
+
+VOUT remains approximately 0.79993 V in TT and 0.80058 V in FS, so ordinary DC output regulation does not detect the island-bias weakness. Negative internal values are diagnostic model outcomes and may leave the valid model domain, not claimed achievable silicon voltages. The sensitivity is sufficient to warrant a deliberately defined weak DC bias path and a full regression on any repaired revision. The original 10/10 score and exact frozen netlist are preserved; the added leakage sensitivity diagnostic is not in the existing scoring protocol.
