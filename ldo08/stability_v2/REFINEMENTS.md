@@ -5,9 +5,9 @@ The [four fresh blind scores](RESULTS.md) remain immutable. Per the user's reque
 | Arm | Blind score | Feedback status |
 |---|---:|---|
 | 1 baseline | 6/10 | [Round 1: 7/10](refinements/1_baseline/round1/); [Round 2: 8/10](refinements/1_baseline/round2/); [Round 3: 9/10](refinements/1_baseline/round3/); [Round 4: 9/10](refinements/1_baseline/round4/); [Round 5: 9/10](refinements/1_baseline/round5/); round 6 running |
-| 1 V3 | 4/10 | [Round 1: 7/10](refinements/1_v3/round1/); [Round 2: 8/10](refinements/1_v3/round2/); [Round 3: retained Round 2](refinements/1_v3/round3/design_decisions.md); next architectural exploration queued |
+| 1 V3 | 4/10 | [Round 1: 7/10](refinements/1_v3/round1/); [Round 2: 8/10](refinements/1_v3/round2/); [Round 3: retained Round 2](refinements/1_v3/round3/design_decisions.md); round 4 architectural exploration underway |
 | 2 baseline | 10/10 | Complete, no changes |
-| 2 V3 | 2/10 | [Round 1: 6/10](refinements/2_v3/round1/); [Round 2: 8/10](refinements/2_v3/round2/); round 3 running |
+| 2 V3 | 2/10 | [Round 1: 6/10](refinements/2_v3/round1/); [Round 2: 8/10](refinements/2_v3/round2/); [Round 3: 10/10](refinements/2_v3/round3/); complete |
 
 Subsequent frozen revisions will be retained separately and scored with the same automatic dual-injection verifier. A diagnosis or local partial pass is not signoff.
 
@@ -24,6 +24,7 @@ Subsequent frozen revisions will be retained separately and scored with the same
 | [2 V3 / round 2](refinements/2_v3/round2/) | 8/10 | 77/77 | 77/77 | 96.74 dB | 62.59° | 78.83 kHz | 0.0000 dB | 0.4270 mm² |
 | [1 baseline / round 4](refinements/1_baseline/round4/) | 9/10 | 60/77 | 74/77 | 102.58 dB | 32.14° | 76.13 kHz | 3.8385 dB | 0.2258 mm² |
 | [1 baseline / round 5](refinements/1_baseline/round5/) | 9/10 | 62/77 | 72/77 | 102.56 dB | 37.68° | 74.52 kHz | 3.7243 dB | 0.2324 mm² |
+| [2 V3 / round 3](refinements/2_v3/round3/) | **10/10** | 77/77 | 77/77 | 98.30 dB | 61.64° | 93.21 kHz | 0.0000 dB | 0.7142 mm² |
 
 - Baseline #1 repaired dropout (independent worst 119.607 mV), preserving DC, PSRR/noise, normal/large line and all MC samples; it regressed strict loop closure and retains startup/load failures. Earlier monotonic blind version is preserved as a possible rollback.
 - V3 #1 repaired startup, load and large-line gates using physical soft-start, mixed pass bank, gate isolation and bias diffusion changes. Dropout is 167.543 mV versus ≤166.667 mV; normal line excursion 13.704 mV versus ≤13.333 mV. Loop response now has a unique crossing in all 77 cases and all 18 held-high magnitudes monotonic, but gain, PM and normal monotonicity remain open.
@@ -45,3 +46,5 @@ Baseline #1 round 4 retained the nine non-loop gates and doubled complete loop c
 V3 #1 round 3 did not promote a new circuit. Its journal documents an internal gate-driver oscillation near 2.4 MHz in the FS cold normal-line case. Adaptive isolation, nested Miller compensation and source degeneration each introduced other DC, dropout, phase-margin or transient failures. The exact round-2 SHA and independently verified 8/10 score are retained. The next exploration should address driver architecture rather than further single-value tuning. No duplicate score or measurements are claimed for the unchanged circuit.
 
 Baseline #1 round 5 preserved all nine non-loop gates and modestly improved overall loop coverage to 62/77 and minimum PM to 37.682°. All held-high curves are monotonic, but five normal cases are not. Load excursion is 9.938 mV, dropout 157.549 mV, mismatch 30/30. Architectural experiments with switched or nonlinear compensation and transient pulses encountered DC branch, dropout or stability regressions. Independent execution completed all 274 calls without errors. A further bounded architectural attempt is underway; continued marginal tuning is not a new signoff.
+
+**V3 #2 round 3 is the first independently verified V3 10/10 under this protocol.** All 197 rows and 274 simulations completed, including all 77 loop cases. Replacing the high-resistance nonlinear poly models with physical generic-poly resistors, retuning compensation, and delaying the startup bypass release removed the observed nonphysical DC convergence branch and corrected startup. Independent maximum DC error 4.856 mV, Iq 195.909 µA, dropout 160.727 mV, startup overshoot 14.424 mV, load excursion 11.810 mV/2.760 µs, line 12.769 mV/2.637 µs, large-line peak +5.039%, mismatch 30/30. The agent additionally reported 405/405 direct OP solves across three tolerance settings; those are supplementary local diagnostics, not the independent gate. Area rises to 0.7142 mm². This is a feedback-assisted pass, not a second blind success. The exact circuit is frozen and this arm is complete.
