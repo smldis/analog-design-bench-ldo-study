@@ -4,7 +4,7 @@
 
 ## Experiment
 
-**Complete:** eight independently verified runs. See [results and process critique](RESULTS.md) and [machine-readable results](results/index.csv).
+**Complete:** eight independently verified runs. See [results and process critique](RESULTS.md) [machine-readable results](results/index.csv), and [all eight circuit schematics](RESULTS.md#circuit-schematics).
 
 One early pilot and three independent paired repeats: no-skill baseline vs published design-analog-circuits V3 (paper skill #6). Both arms of each pair use identical task/starter, simulator, resources and same inherited OpenAI agent model/effort; only V3 receives the skill. Repeats include identical explicit minimal component guidance in both arms (no ideal components inside DUT). The pilot therefore should be shown separately. Four CPU affinity slots per arm, ~20-minute cap, network-isolated simulator, no hidden verifier or reference available to solvers. Agents report their own chronological design decisions; the coordinator freezes artifacts and then scores with the original verifier. Cloud connection interruptions occurred. Do not equate this with the paper's six-hour DeepSeek V4 Pro experiments, claim causal effect from a few stochastic runs, or infer token consumption from tool calls. Exact inherited model identity and token totals were not exposed; the nested CLI telemetry probe could not initialize in the cloud sandbox. Machine-scoped conversation/system instructions are not exported. The workflow and score replay are reproducible; new solver sessions are inherently stochastic and cannot promise identical trajectories without an explicit equivalent agent/model configuration.
 

@@ -28,6 +28,17 @@ All eight frozen circuits were evaluated using the original 161-simulation elect
 
 Startup t90 is sustained 90% of the commanded 1.2 V target (1.08 V), referenced to input ramp start. The verifier's load/line settling time is to a fixed ±15 mV target band; zero means the signal remained inside the band, not instantaneous response. Area uses the selected published Magic-PCell fit with a per-finger W conversion, continuous resistor interpolation and 30% routing allowance; extrapolation warnings are included per candidate. Individual PCell estimates need not reflect shared wells or final layout.
 
+## Circuit schematics
+
+Datasheet-style transistor schematics, independently redrawn from the eight frozen SPICE netlists by GPT-6.3 Astra (medium reasoning effort). The drawing agent received anonymized netlists and the visual reference only, with no scores, arm identities or previous drawings. The style reference is [TI TLC2262, equivalent schematic, page 4](https://www.ti.com/lit/ds/symlink/tlc2262.pdf#page=4). Identical parallel devices are grouped by multiplicity; the original netlists remain authoritative for device dimensions and connectivity. `GATE` and `GATE_DRIVE` are separate testbench interface pins. Click an image for full resolution.
+
+| Pair | Baseline | V3 |
+|---|---|---|
+| Pilot | [![Pilot baseline](results/baseline/schematic.png)](results/baseline/schematic.png) | [![Pilot V3](results/v3/schematic.png)](results/v3/schematic.png) |
+| Repeat 1 | [![Repeat 1 baseline](results/2_baseline/schematic.png)](results/2_baseline/schematic.png) | [![Repeat 1 V3](results/2_v3/schematic.png)](results/2_v3/schematic.png) |
+| Repeat 2 | [![Repeat 2 baseline](results/3_baseline/schematic.png)](results/3_baseline/schematic.png) | [![Repeat 2 V3](results/3_v3/schematic.png)](results/3_v3/schematic.png) |
+| Repeat 3 | [![Repeat 3 baseline](results/4_baseline/schematic.png)](results/4_baseline/schematic.png) | [![Repeat 3 V3](results/4_v3/schematic.png)](results/4_v3/schematic.png) |
+
 ## Matched outcomes and process
 
 - **Pilot (different common guidance):** baseline 5/9; V3 9/9. V3 resolved PSRR with a supply-referenced driver then targeted stability corners. Baseline had a late illegal-primitive discovery and extra cloud outages. Treat the pilot separately.
