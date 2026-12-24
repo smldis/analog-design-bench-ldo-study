@@ -1,0 +1,502 @@
+{
+  "source": "https://github.com/chennakeshavadasa/SCH_AREA_ESTIMATOR/tree/a2e3a042dccc55041b1346c87e394354a4585343/sky130",
+  "commit": "a2e3a042dccc55041b1346c87e394354a4585343",
+  "file_sha256": {
+    "sky130_area_estimator.py": "723c75ddc4a968d55685b6b1cf32a5d7c4abe8427d35d70e44111a65dfd7aa04",
+    "device_db.json": "948b70fc3e94e00b9753c840fc6130e57c9a985ed1adf8bd35949642e6c1b89a"
+  },
+  "status": "complete",
+  "device_area_um2": 91323.24234861185,
+  "total_area_um2": 118720.21505319541,
+  "routing_multiplier": 1.3,
+  "costed": 51,
+  "errors": [],
+  "extrapolation_warnings": 37,
+  "per_device": [
+    {
+      "instance": "Xb",
+      "model": "sky130_fd_pr__nfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 101.51354,
+      "warnings": []
+    },
+    {
+      "instance": "Xt",
+      "model": "sky130_fd_pr__nfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 44.64326,
+      "warnings": []
+    },
+    {
+      "instance": "Xn1",
+      "model": "sky130_fd_pr__nfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 196.29734,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xn2",
+      "model": "sky130_fd_pr__nfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 196.29734,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xp1",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 103.741886,
+      "warnings": []
+    },
+    {
+      "instance": "Xp2",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 103.741886,
+      "warnings": []
+    },
+    {
+      "instance": "Xp3",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 312.597126,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xn3",
+      "model": "sky130_fd_pr__nfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 57.67476,
+      "warnings": []
+    },
+    {
+      "instance": "XCv",
+      "model": "sky130_fd_pr__cap_mim_m3_1",
+      "kind": "MIM capacitor",
+      "count": 1,
+      "area_um2": 10249.902067239997,
+      "warnings": [
+        "w=100 outside measured [5,20]",
+        "l=100 outside measured [5,20]"
+      ]
+    },
+    {
+      "instance": "Xnc1",
+      "model": "sky130_fd_pr__nfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 474.70764,
+      "warnings": []
+    },
+    {
+      "instance": "Xnc2",
+      "model": "sky130_fd_pr__nfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 474.70764,
+      "warnings": []
+    },
+    {
+      "instance": "Xpc1",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 61.96339599999999,
+      "warnings": []
+    },
+    {
+      "instance": "Xpc2",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 61.96339599999999,
+      "warnings": []
+    },
+    {
+      "instance": "Xpb",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 9.429959,
+      "warnings": []
+    },
+    {
+      "instance": "Xnb",
+      "model": "sky130_fd_pr__nfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 25.686499999999995,
+      "warnings": []
+    },
+    {
+      "instance": "XCm",
+      "model": "sky130_fd_pr__cap_mim_m3_1",
+      "kind": "MIM capacitor",
+      "count": 1,
+      "area_um2": 50556.89191013185,
+      "warnings": [
+        "w=223.607 outside measured [5,20]",
+        "l=223.607 outside measured [5,20]"
+      ]
+    },
+    {
+      "instance": "XRm1",
+      "model": "sky130_fd_pr__res_xhigh_po",
+      "kind": "poly resistor",
+      "count": 1,
+      "area_um2": 26.7732,
+      "warnings": []
+    },
+    {
+      "instance": "XRm2",
+      "model": "sky130_fd_pr__res_xhigh_po",
+      "kind": "poly resistor",
+      "count": 1,
+      "area_um2": 177.52319999999997,
+      "warnings": [
+        "l=82.5 outside measured [2,10]"
+      ]
+    },
+    {
+      "instance": "Xadapt",
+      "model": "sky130_fd_pr__nfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 17.448604999999997,
+      "warnings": []
+    },
+    {
+      "instance": "XCpar",
+      "model": "sky130_fd_pr__cap_mim_m3_1",
+      "kind": "MIM capacitor",
+      "count": 1,
+      "area_um2": 126.37806724,
+      "warnings": []
+    },
+    {
+      "instance": "XRpg",
+      "model": "sky130_fd_pr__res_xhigh_po",
+      "kind": "poly resistor",
+      "count": 1,
+      "area_um2": 11.84895,
+      "warnings": [
+        "l=0.075 outside measured [2,10]"
+      ]
+    },
+    {
+      "instance": "Xstd0",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 931.050356,
+      "warnings": [
+        "nf=120 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xstd1",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 931.050356,
+      "warnings": [
+        "nf=120 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xstd2",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 931.050356,
+      "warnings": [
+        "nf=120 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xstd3",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 931.050356,
+      "warnings": [
+        "nf=120 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xstd4",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 931.050356,
+      "warnings": [
+        "nf=120 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xstd5",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 931.050356,
+      "warnings": [
+        "nf=120 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xstd6",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 931.050356,
+      "warnings": [
+        "nf=120 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xstd7",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 931.050356,
+      "warnings": [
+        "nf=120 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xstd8",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 931.050356,
+      "warnings": [
+        "nf=120 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xstd9",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 931.050356,
+      "warnings": [
+        "nf=120 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xstd10",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 931.050356,
+      "warnings": [
+        "nf=120 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xstd11",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 931.050356,
+      "warnings": [
+        "nf=120 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xstd12",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 931.050356,
+      "warnings": [
+        "nf=120 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xstd13",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 931.050356,
+      "warnings": [
+        "nf=120 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xstd14",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 931.050356,
+      "warnings": [
+        "nf=120 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xstd15",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 931.050356,
+      "warnings": [
+        "nf=120 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xstd16",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 931.050356,
+      "warnings": [
+        "nf=120 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xstd17",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 931.050356,
+      "warnings": [
+        "nf=120 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xstd18",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 931.050356,
+      "warnings": [
+        "nf=120 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xstd19",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 931.050356,
+      "warnings": [
+        "nf=120 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xstd20",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 931.050356,
+      "warnings": [
+        "nf=120 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xstd21",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 931.050356,
+      "warnings": [
+        "nf=120 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xstd22",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 931.050356,
+      "warnings": [
+        "nf=120 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xstd23",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 931.050356,
+      "warnings": [
+        "nf=120 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xstd24",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 931.050356,
+      "warnings": [
+        "nf=120 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xstd25",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 931.050356,
+      "warnings": [
+        "nf=120 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xstd26",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 931.050356,
+      "warnings": [
+        "nf=120 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xstd27",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 931.050356,
+      "warnings": [
+        "nf=120 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xstd28",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 931.050356,
+      "warnings": [
+        "nf=120 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xstd29",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 931.050356,
+      "warnings": [
+        "nf=120 outside measured [1,10]"
+      ]
+    }
+  ],
+  "note": "Published Magic PCell fitted bounding-box calculation; W_total/nf conversion, continuous resistor-width interpolation, no dimension snapping. Individual PCells include their own boundary, not shared-well placement. Extrapolation beyond measured geometry, not DRC-extracted layout; routing is a planning multiplier."
+}

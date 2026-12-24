@@ -1,0 +1,222 @@
+{
+  "1_baseline": {
+    "sha256": "7655b2d19516920d2e05700caea8352c794a3b09bd86b20901b24a59cef6d5bd",
+    "reward": {
+      "protocol": "stability_v2",
+      "reward": 0.6,
+      "tests_total": 10,
+      "tests_passed": 6,
+      "partial": 0.6
+    },
+    "run": {
+      "protocol": "stability_v2",
+      "condition_rows": 197,
+      "ngspice_runs": 274,
+      "failed_condition_rows": 0,
+      "normal_loop_rows": 59,
+      "held_high_loop_rows": 18,
+      "wall_clock_s": 75.27960703400004
+    },
+    "metrics": {
+      "pvt_error_max_v": 0.0018777682738633228,
+      "pvt_iq_min_a": 0.00012189614642225954,
+      "pvt_iq_max_a": 0.00015336045173896108,
+      "dropout_v": 0.1689690113722202,
+      "loop_dc_gain_min_db": 98.89041768736482,
+      "phase_margin_min_deg": 63.00522626055597,
+      "loop_ugb_min_hz": 46758.36514353913,
+      "psrr_100hz_min_db": 70.8386446059016,
+      "psrr_1khz_min_db": 56.95234043055968,
+      "psrr_100khz_min_db": 29.585402022537608,
+      "psrr_1mhz_min_db": 44.47140841664047,
+      "output_noise_rms_v": 4.765423879431305e-05,
+      "startup_t90_s": 2.052320069315178e-05,
+      "startup_settling_after_ramp_s": 1.2825000000000308e-05,
+      "startup_overshoot_v": 0.09615569129295332,
+      "load_transient_excursion_v": 0.044615208143237384,
+      "load_transient_settling_s": 1.8525000000000437e-05,
+      "line_transient_excursion_v": 0.0015930644905910452,
+      "line_transient_settling_s": 0.0,
+      "mc_output_yield": 1.0
+    },
+    "loops": {
+      "normal": {
+        "conditions": 59,
+        "successful_measurements": 59,
+        "conditions_passed": 57,
+        "monotonic_conditions": 59,
+        "minimum_gain_db": 98.89041768736482,
+        "minimum_phase_margin_deg": 63.00522626055597,
+        "minimum_ugb_hz": 46758.36514353913,
+        "maximum_rise_db": 0.0,
+        "minimum_return_difference": 0.6633833566963476,
+        "single_downward_crossing": 59
+      },
+      "held_1p8v": {
+        "conditions": 18,
+        "successful_measurements": 18,
+        "conditions_passed": 17,
+        "monotonic_conditions": 18,
+        "minimum_gain_db": 106.47522355296977,
+        "minimum_phase_margin_deg": -2.037303431939108,
+        "minimum_ugb_hz": 86700.95387669568,
+        "maximum_rise_db": 0.0,
+        "minimum_return_difference": 0.029716551392029895,
+        "single_downward_crossing": 18
+      },
+      "all": {
+        "conditions": 77,
+        "successful_measurements": 77,
+        "conditions_passed": 74,
+        "monotonic_conditions": 77,
+        "minimum_gain_db": 98.89041768736482,
+        "minimum_phase_margin_deg": -2.037303431939108,
+        "minimum_ugb_hz": 46758.36514353913,
+        "maximum_rise_db": 0.0,
+        "minimum_return_difference": 0.029716551392029895,
+        "single_downward_crossing": 77
+      }
+    },
+    "surge": {
+      "passed": true,
+      "conditions": 18,
+      "failed_runs": 0,
+      "peak_v": 0.8051987851065905,
+      "peak_overshoot_pct": 0.6498481383238053
+    },
+    "gates": {
+      "complete_signoff": "passed",
+      "pvt_dc_regulation_and_iq": "passed",
+      "dropout": "failed",
+      "loop_stability": "failed",
+      "psrr_and_output_noise": "passed",
+      "startup": "failed",
+      "load_transient": "failed",
+      "line_transient": "passed",
+      "monte_carlo_output": "passed",
+      "large_signal_line_transient": "passed"
+    },
+    "area_um2": 118720.21505319541,
+    "area_extrapolation_warnings": 37,
+    "trace": {
+      "recorded_commands": 91,
+      "command_words": 5467,
+      "recorded_tool_output_words": 20860,
+      "unclosed_logs": 1,
+      "design_journal_words": 465,
+      "model_input_words": null,
+      "model_output_words": null,
+      "model_tokens": null
+    }
+  },
+  "1_v3": {
+    "sha256": "29550e91dddc6aaffa6c7a9f3d1e34260f759d1786eb49ddb252d429e64860d4",
+    "reward": {
+      "protocol": "stability_v2",
+      "reward": 0.4,
+      "tests_total": 10,
+      "tests_passed": 4,
+      "partial": 0.4
+    },
+    "run": {
+      "protocol": "stability_v2",
+      "condition_rows": 197,
+      "ngspice_runs": 274,
+      "failed_condition_rows": 0,
+      "normal_loop_rows": 59,
+      "held_high_loop_rows": 18,
+      "wall_clock_s": 82.88976145000015
+    },
+    "metrics": {
+      "pvt_error_max_v": 0.007788718792920646,
+      "pvt_iq_min_a": 0.00015567749356329495,
+      "pvt_iq_max_a": 0.00019279817742695257,
+      "dropout_v": 0.19913107093622362,
+      "loop_dc_gain_min_db": 90.17471983507697,
+      "phase_margin_min_deg": 64.27583201245076,
+      "loop_ugb_min_hz": 53759.96978569563,
+      "psrr_100hz_min_db": 59.5694200389829,
+      "psrr_1khz_min_db": 59.59624967121688,
+      "psrr_100khz_min_db": 40.77060853638466,
+      "psrr_1mhz_min_db": 27.12135805382762,
+      "output_noise_rms_v": 6.999926841044404e-05,
+      "startup_t90_s": 2.222500000000003e-05,
+      "startup_settling_after_ramp_s": 9.238470514471913e-06,
+      "startup_overshoot_v": 0.09034948076748672,
+      "load_transient_excursion_v": 0.014970718927889592,
+      "load_transient_settling_s": 5.279092885523988e-06,
+      "line_transient_excursion_v": 0.02200157542239145,
+      "line_transient_settling_s": 1.7170496304049568e-06,
+      "mc_output_yield": 0.9666666666666667
+    },
+    "loops": {
+      "normal": {
+        "conditions": 59,
+        "successful_measurements": 59,
+        "conditions_passed": 39,
+        "monotonic_conditions": 39,
+        "minimum_gain_db": 90.17471983507697,
+        "minimum_phase_margin_deg": 64.27583201245076,
+        "minimum_ugb_hz": 53759.96978569563,
+        "maximum_rise_db": 16.53297146414779,
+        "minimum_return_difference": 0.513819031154962,
+        "single_downward_crossing": 59
+      },
+      "held_1p8v": {
+        "conditions": 18,
+        "successful_measurements": 18,
+        "conditions_passed": 0,
+        "monotonic_conditions": 0,
+        "minimum_gain_db": 95.63746626967432,
+        "minimum_phase_margin_deg": 67.32881836646226,
+        "minimum_ugb_hz": 52716.65715084829,
+        "maximum_rise_db": 23.43873358860326,
+        "minimum_return_difference": 0.8789909111845704,
+        "single_downward_crossing": 12
+      },
+      "all": {
+        "conditions": 77,
+        "successful_measurements": 77,
+        "conditions_passed": 39,
+        "monotonic_conditions": 39,
+        "minimum_gain_db": 90.17471983507697,
+        "minimum_phase_margin_deg": 64.27583201245076,
+        "minimum_ugb_hz": 52716.65715084829,
+        "maximum_rise_db": 23.43873358860326,
+        "minimum_return_difference": 0.513819031154962,
+        "single_downward_crossing": 71
+      }
+    },
+    "surge": {
+      "passed": false,
+      "conditions": 18,
+      "failed_runs": 0,
+      "peak_v": 0.8938473095950108,
+      "peak_overshoot_pct": 11.730913699376343
+    },
+    "gates": {
+      "complete_signoff": "passed",
+      "pvt_dc_regulation_and_iq": "passed",
+      "dropout": "failed",
+      "loop_stability": "failed",
+      "psrr_and_output_noise": "passed",
+      "startup": "failed",
+      "load_transient": "failed",
+      "line_transient": "failed",
+      "monte_carlo_output": "passed",
+      "large_signal_line_transient": "failed"
+    },
+    "area_um2": 71330.055054024,
+    "area_extrapolation_warnings": 36,
+    "trace": {
+      "recorded_commands": 73,
+      "command_words": 3268,
+      "recorded_tool_output_words": 65039,
+      "unclosed_logs": 2,
+      "design_journal_words": 689,
+      "model_input_words": null,
+      "model_output_words": null,
+      "model_tokens": null
+    }
+  }
+}
