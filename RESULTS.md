@@ -4,29 +4,56 @@ All eight frozen circuits were evaluated using the original 161-simulation elect
 
 ## Electrical signoff and selected area estimate
 
-| Run | Gates | DC error mV | Iq max µA | Dropout mV | Gain dB | PM ° | UGB kHz | LF PSRR dB | Noise µVrms | PCell fit area µm² |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| baseline | 5/9 | 25.73 | 177.88 | 175.41 | 45.38 | 59.45 | 54.86 | 39.68 | 72.93 | 10144 |
-| v3 | 9/9 | 16.29 | 178.29 | 203.43 | 47.88 | 67.39 | 65.39 | 43.92 | 80.83 | 6042 |
-| 2_baseline | 6/9 | 18.16 | 197.37 | 403.70 | 43.85 | 50.62 | 41.97 | 43.69 | 74.13 | 6754 |
-| 2_v3 | 9/9 | 11.40 | 175.36 | 73.43 | 48.19 | 64.41 | 53.54 | 40.69 | 81.24 | 16231 |
-| 3_baseline | 9/9 | 11.81 | 139.47 | 129.41 | 47.67 | 85.89 | 56.58 | 43.07 | 90.21 | 3636 |
-| 3_v3 | 9/9 | 4.77 | 181.94 | 218.73 | 51.04 | 72.54 | 56.39 | 42.35 | 70.78 | 43956 |
-| 4_baseline | 9/9 | 13.64 | 122.81 | 174.50 | 48.31 | 75.27 | 62.47 | 51.42 | 99.23 | 4216 |
-| 4_v3 | 6/9 | 750.50 | 187.63 | 357.32 | 44.13 | 73.39 | 32.89 | 43.55 | 78.98 | 6374 |
+**Legend:** ✅ within spec; ❌ outside spec; no marker = no applicable specification. B = baseline; R1–R3 = matched repeats (repository runs `2_*` through `4_*`). Limits are from the [pinned original verifier](https://github.com/Arcadia-1/analog-design-bench/blob/d47cd153b915efa5ec6b524000bc15647c9b825f/tasks/sky130-ldo-ota5-robust-pvt-mc/tests/verify.py). Comparisons use unrounded measurements. Individual metric flags do not change the original nine grouped signoff gates.
 
-| Run | Startup t90 from ramp (µs) | Startup overshoot % | Load excursion mV | Load settling µs | Line excursion mV | Line settling µs | MC yield |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| baseline | 23.52 | 1.382 | 16.75 | 14.325 | 15.95 | 0.432 | 100% |
-| v3 | 20.43 | 0.465 | 8.70 | 0.000 | 8.20 | 0.000 | 100% |
-| 2_baseline | 20.48 | 0.427 | 11.47 | 0.000 | 21.27 | 0.533 | 100% |
-| 2_v3 | 17.77 | 1.431 | 9.42 | 0.000 | 15.45 | 0.331 | 100% |
-| 3_baseline | 19.51 | 0.724 | 8.22 | 0.000 | 9.05 | 0.000 | 100% |
-| 3_v3 | 27.93 | 0.815 | 18.82 | 2.275 | 2.20 | 0.000 | 100% |
-| 4_baseline | 19.30 | 1.246 | 10.97 | 0.000 | 11.84 | 0.000 | 100% |
-| 4_v3 | 17.50 | 0.773 | 13.12 | 0.000 | 18.08 | 0.384 | 100% |
+### DC and AC performance
 
-Startup t90 is sustained 90% of the commanded 1.2 V target (1.08 V), referenced to input ramp start. The verifier's load/line settling time is to a fixed ±15 mV target band; zero means the signal remained inside the band, not instantaneous response. Area uses the selected published Magic-PCell fit with a per-finger W conversion, continuous resistor interpolation and 30% routing allowance; extrapolation warnings are included per candidate. Individual PCell estimates need not reflect shared wells or final layout.
+| Metric | Specification | Pilot B | Pilot V3 | R1 B | R1 V3 | R2 B | R2 V3 | R3 B | R3 V3 |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Signoff gates | 9/9 | 5/9 ❌ | 9/9 ✅ | 6/9 ❌ | 9/9 ✅ | 9/9 ✅ | 9/9 ✅ | 9/9 ✅ | 6/9 ❌ |
+| DC output error max (mV) | ≤ 20 mV | 25.73 ❌ | 16.29 ✅ | 18.16 ✅ | 11.40 ✅ | 11.81 ✅ | 4.77 ✅ | 13.64 ✅ | 750.50 ❌ |
+| Iq min (µA) | ≥ 0 µA | 88.32 ✅ | 170.16 ✅ | 129.42 ✅ | 162.05 ✅ | 133.60 ✅ | 139.44 ✅ | 115.38 ✅ | 147.45 ✅ |
+| Iq max (µA) | ≤ 200 µA | 177.88 ✅ | 178.29 ✅ | 197.37 ✅ | 175.36 ✅ | 139.47 ✅ | 181.94 ✅ | 122.81 ✅ | 187.63 ✅ |
+| Dropout max at 30 mA (mV) | ≤ 250 mV | 175.41 ✅ | 203.43 ✅ | 403.70 ❌ | 73.43 ✅ | 129.41 ✅ | 218.73 ✅ | 174.50 ✅ | 357.32 ❌ |
+| Loop DC gain min (dB) | ≥ 40 dB | 45.38 ✅ | 47.88 ✅ | 43.85 ✅ | 48.19 ✅ | 47.67 ✅ | 51.04 ✅ | 48.31 ✅ | 44.13 ✅ |
+| Phase margin min (°) | ≥ 60 ° | 59.45 ❌ | 67.39 ✅ | 50.62 ❌ | 64.41 ✅ | 85.89 ✅ | 72.54 ✅ | 75.27 ✅ | 73.39 ✅ |
+| UGB min (kHz) | ≥ 50 kHz | 54.86 ✅ | 65.39 ✅ | 41.97 ❌ | 53.54 ✅ | 56.58 ✅ | 56.39 ✅ | 62.47 ✅ | 32.89 ❌ |
+| PSRR 100 Hz min (dB) | ≥ 40 dB | 39.68 ❌ | 43.92 ✅ | 43.69 ✅ | 40.69 ✅ | 43.07 ✅ | 42.35 ✅ | 51.42 ✅ | 43.55 ✅ |
+| PSRR 1 kHz min (dB) | ≥ 40 dB | 39.68 ❌ | 43.92 ✅ | 43.69 ✅ | 40.69 ✅ | 43.07 ✅ | 42.34 ✅ | 51.42 ✅ | 43.55 ✅ |
+| PSRR 100 kHz min (dB) | ≥ 20 dB | 37.03 ✅ | 43.60 ✅ | 40.02 ✅ | 39.34 ✅ | 44.49 ✅ | 37.58 ✅ | 48.10 ✅ | 42.27 ✅ |
+| PSRR 1 MHz min (dB) | ≥ 10 dB | 25.64 ✅ | 34.21 ✅ | 21.47 ✅ | 22.11 ✅ | 29.65 ✅ | 46.09 ✅ | 25.41 ✅ | 29.07 ✅ |
+| Output noise (µVrms) | ≤ 150 µVrms | 72.93 ✅ | 80.83 ✅ | 74.13 ✅ | 81.24 ✅ | 90.21 ✅ | 70.78 ✅ | 99.23 ✅ | 78.98 ✅ |
+| PCell fit area (µm²) | No limit | 10144 | 6042 | 6754 | 16231 | 3636 | 43956 | 4216 | 6374 |
+
+### Transient response and mismatch
+
+| Metric | Specification | Pilot B | Pilot V3 | R1 B | R1 V3 | R2 B | R2 V3 | R3 B | R3 V3 |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Startup t90, from sim start (µs) | ≤ 30 µs | 24.525 ✅ | 21.425 ✅ | 21.475 ✅ | 18.767 ✅ | 20.510 ✅ | 28.925 ✅ | 20.305 ✅ | 18.505 ✅ |
+| Startup t90, from input ramp (µs) | ≤ 29 µs (equiv.) | 23.525 ✅ | 20.425 ✅ | 20.475 ✅ | 17.767 ✅ | 19.510 ✅ | 27.925 ✅ | 19.305 ✅ | 17.505 ✅ |
+| Startup settling after ramp (µs) | ≤ 10 µs | 4.775 ✅ | 1.025 ✅ | 1.075 ✅ | 0.000 ✅ | 0.225 ✅ | 9.425 ✅ | 0.035 ✅ | 0.000 ✅ |
+| Startup overshoot (%) | ≤ 4.167 % | 1.382 ✅ | 0.465 ✅ | 0.427 ✅ | 1.431 ✅ | 0.724 ✅ | 0.815 ✅ | 1.245 ✅ | 0.773 ✅ |
+| Load excursion max (mV) | ≤ 20 mV | 16.75 ✅ | 8.70 ✅ | 11.47 ✅ | 9.42 ✅ | 8.22 ✅ | 18.82 ✅ | 10.97 ✅ | 13.12 ✅ |
+| Load settling max (µs) | ≤ 5 µs | 14.325 ❌ | 0.000 ✅ | 0.000 ✅ | 0.000 ✅ | 0.000 ✅ | 2.275 ✅ | 0.000 ✅ | 0.000 ✅ |
+| Line excursion max (mV) | ≤ 20 mV | 15.95 ✅ | 8.20 ✅ | 21.27 ❌ | 15.45 ✅ | 9.05 ✅ | 2.20 ✅ | 11.84 ✅ | 18.08 ✅ |
+| Line settling max (µs) | ≤ 5 µs | 0.432 ✅ | 0.000 ✅ | 0.533 ✅ | 0.331 ✅ | 0.000 ✅ | 0.000 ✅ | 0.000 ✅ | 0.384 ✅ |
+| Monte Carlo yield (%) | ≥ 90 % | 100 ✅ | 100 ✅ | 100 ✅ | 100 ✅ | 100 ✅ | 100 ✅ | 100 ✅ | 100 ✅ |
+
+Startup t90 requires the output to reach and remain above 90% of the commanded 1.2 V (1.08 V), not 90% of the peak. The original limit is 30 µs from simulation start; since the input ramp starts at 1 µs, the equivalent from-ramp limit is 29 µs. Startup settling is within ±2% of target after ramp end. Overshoot limit is 50 mV, equivalent to 4.1667% of 1.2 V. Load/line settling uses a fixed ±15 mV target band; zero means the signal remained inside the band, not instantaneous response. Monte Carlo yield counts samples within 1.17–1.23 V (30 trials). Area has no benchmark limit and uses the selected published Magic-PCell fit with a per-finger W conversion, continuous resistor interpolation and 30% routing allowance; extrapolation warnings are included per candidate. Individual PCell estimates need not reflect shared wells or final layout.
+
+### Original grouped signoff gates
+
+| Metric | Specification | Pilot B | Pilot V3 | R1 B | R1 V3 | R2 B | R2 V3 | R3 B | R3 V3 |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Complete simulations | 161 runs, no failures; full PVT coverage | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| DC and Iq | All DC/Iq metrics in spec | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| Dropout | Dropout in spec | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| Loop stability | Gain, PM and UGB in spec | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| Rejection and noise | All four PSRR limits and noise in spec | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Startup | All three original startup limits in spec | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Load transient | Excursion and settling in spec | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Line transient | Excursion and settling in spec | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Monte Carlo | Yield ≥ 90% | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 ## Circuit schematics
 
