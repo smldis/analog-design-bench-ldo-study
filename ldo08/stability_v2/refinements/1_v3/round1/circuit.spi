@@ -1,0 +1,61 @@
+* Candidate B: NMOS input mirror, PMOS source-follower, pass
+.subckt ldo_ota5 vin vout vss vref ibias fb gate_drive gate
+Xib ibias ibias vss vss sky130_fd_pr__nfet_01v8_lvt w=40 l=1 nf=20
+Xib2 pb ibias vss vss sky130_fd_pr__nfet_01v8_lvt w=24 l=1 nf=12
+Xpb pb pb vin vin sky130_fd_pr__pfet_01v8_lvt w=40 l=1 nf=20
+Xtail nt ibias vss vss sky130_fd_pr__nfet_01v8_lvt w=16 l=1 nf=8
+Xi1 n1 vr nt vss sky130_fd_pr__nfet_01v8_lvt w=100 l=.5 nf=50
+Xi2 a fb nt vss sky130_fd_pr__nfet_01v8_lvt w=100 l=.5 nf=50
+Xp1 n1 n1 vin vin sky130_fd_pr__pfet_01v8_lvt w=40 l=4 nf=20
+Xp2 a n1 vin vin sky130_fd_pr__pfet_01v8_lvt w=40 l=4 nf=20
+Xpu drv pb vin vin sky130_fd_pr__pfet_01v8_lvt w=80 l=1 nf=40
+Xsf vss b drv drv sky130_fd_pr__pfet_01v8_lvt w=40 l=.35 nf=20
+Xpass0 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=500 l=.6 nf=250
+Xpass1 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=500 l=.6 nf=250
+Xpass2 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=500 l=.6 nf=250
+Xpass3 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=500 l=.6 nf=250
+Xpass4 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=500 l=.6 nf=250
+Xpass5 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=500 l=.6 nf=250
+Xpass6 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=500 l=.6 nf=250
+Xpass7 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=500 l=.6 nf=250
+Xpass8 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=500 l=.6 nf=250
+Xpass9 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=500 l=.6 nf=250
+Xpass10 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=500 l=.6 nf=250
+Xpass11 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=500 l=.6 nf=250
+Xpass12 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=500 l=.6 nf=250
+Xpass13 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=500 l=.6 nf=250
+Xpass14 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=500 l=.6 nf=250
+Xpass15 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=500 l=.6 nf=250
+Xpass16 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=500 l=.6 nf=250
+Xpass17 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=500 l=.6 nf=250
+Xpass18 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=500 l=.6 nf=250
+Xpass19 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt w=500 l=.6 nf=250
+Xc3 gate vin sky130_fd_pr__cap_mim_m3_1 w=100 l=100
+Xn2 b ibias vss vss sky130_fd_pr__nfet_01v8_lvt w=8 l=1 nf=4
+Xp3 b a vin vin sky130_fd_pr__pfet_01v8_lvt w=40 l=4 nf=20
+Xcc drv cm sky130_fd_pr__cap_mim_m3_1 w=125 l=125
+Xrc cm a vss sky130_fd_pr__res_xhigh_po w=1 l=110
+Xboost drv xb vss vss sky130_fd_pr__nfet_01v8_lvt w=120 l=.5 nf=60
+Xsw xb b nb nb sky130_fd_pr__pfet_01v8_lvt w=40 l=.35 nf=20 ad=1 as=1 pd=4 ps=4
+Xrb xb vss vss sky130_fd_pr__res_xhigh_po w=1 l=350
+Xnb nb nb vss vss sky130_fd_pr__nfet_01v8_lvt w=6 l=1 nf=3 ad=1 as=1 pd=4 ps=4
+Xnp nb pb vin vin sky130_fd_pr__pfet_01v8_lvt w=20 l=1 nf=10
+Xisog drv gate_drive vss sky130_fd_pr__res_xhigh_po w=5 l=2.5
+Xstd0 vout gate vin vin sky130_fd_pr__pfet_01v8 w=500 l=.15 nf=250
+Xstd1 vout gate vin vin sky130_fd_pr__pfet_01v8 w=500 l=.15 nf=250
+Xstd2 vout gate vin vin sky130_fd_pr__pfet_01v8 w=500 l=.15 nf=250
+Xstd3 vout gate vin vin sky130_fd_pr__pfet_01v8 w=500 l=.15 nf=250
+Xstd4 vout gate vin vin sky130_fd_pr__pfet_01v8 w=500 l=.15 nf=250
+Xstd5 vout gate vin vin sky130_fd_pr__pfet_01v8 w=500 l=.15 nf=250
+Xstd6 vout gate vin vin sky130_fd_pr__pfet_01v8 w=500 l=.15 nf=250
+Xstd7 vout gate vin vin sky130_fd_pr__pfet_01v8 w=500 l=.15 nf=250
+Xstd8 vout gate vin vin sky130_fd_pr__pfet_01v8 w=500 l=.15 nf=250
+Xstd9 vout gate vin vin sky130_fd_pr__pfet_01v8 w=500 l=.15 nf=250
+Xref vp vin vref vss sky130_fd_pr__nfet_01v8_lvt w=300 l=.5 nf=150
+
+XsoftS vp vr vss sky130_fd_pr__res_xhigh_po w=1 l=2
+XsoftC vr vss sky130_fd_pr__cap_mim_m3_1 w=500 l=500
+Xenp enb vin vref vref sky130_fd_pr__pfet_01v8_lvt w=20 l=.6 nf=10
+Xenn enb vin vss vss sky130_fd_pr__nfet_01v8_lvt w=10 l=.5 nf=5
+Xreset vr enb vss vss sky130_fd_pr__nfet_01v8 w=8 l=.5 nf=4
+.ends ldo_ota5
