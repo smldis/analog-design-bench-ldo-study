@@ -1,0 +1,772 @@
+[
+  {
+    "group": "loop_nominal",
+    "corner": "tt",
+    "temp": "27",
+    "vin": "1.08",
+    "load": "0.001",
+    "cap": "1e-06",
+    "esr": "0.05",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_nominal",
+    "corner": "tt",
+    "temp": "27",
+    "vin": "1.08",
+    "load": "0.01",
+    "cap": "1e-06",
+    "esr": "0.05",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_nominal",
+    "corner": "tt",
+    "temp": "27",
+    "vin": "1.08",
+    "load": "0.03",
+    "cap": "1e-06",
+    "esr": "0.05",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_nominal",
+    "corner": "tt",
+    "temp": "27",
+    "vin": "1.2",
+    "load": "0.001",
+    "cap": "1e-06",
+    "esr": "0.05",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_nominal",
+    "corner": "tt",
+    "temp": "27",
+    "vin": "1.2",
+    "load": "0.01",
+    "cap": "1e-06",
+    "esr": "0.05",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_nominal",
+    "corner": "tt",
+    "temp": "27",
+    "vin": "1.2",
+    "load": "0.03",
+    "cap": "1e-06",
+    "esr": "0.05",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_nominal",
+    "corner": "tt",
+    "temp": "27",
+    "vin": "1.32",
+    "load": "0.001",
+    "cap": "1e-06",
+    "esr": "0.05",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_nominal",
+    "corner": "tt",
+    "temp": "27",
+    "vin": "1.32",
+    "load": "0.01",
+    "cap": "1e-06",
+    "esr": "0.05",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_nominal",
+    "corner": "tt",
+    "temp": "27",
+    "vin": "1.32",
+    "load": "0.03",
+    "cap": "1e-06",
+    "esr": "0.05",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_output_network",
+    "corner": "ff",
+    "temp": "-40",
+    "vin": "1.32",
+    "load": "0.001",
+    "cap": "8e-07",
+    "esr": "0.02",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_output_network",
+    "corner": "ff",
+    "temp": "-40",
+    "vin": "1.32",
+    "load": "0.001",
+    "cap": "8e-07",
+    "esr": "0.1",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_output_network",
+    "corner": "ff",
+    "temp": "-40",
+    "vin": "1.32",
+    "load": "0.001",
+    "cap": "1.2e-06",
+    "esr": "0.02",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_output_network",
+    "corner": "ff",
+    "temp": "-40",
+    "vin": "1.32",
+    "load": "0.001",
+    "cap": "1.2e-06",
+    "esr": "0.1",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_output_network",
+    "corner": "ff",
+    "temp": "-40",
+    "vin": "1.32",
+    "load": "0.03",
+    "cap": "8e-07",
+    "esr": "0.02",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_output_network",
+    "corner": "ff",
+    "temp": "-40",
+    "vin": "1.32",
+    "load": "0.03",
+    "cap": "8e-07",
+    "esr": "0.1",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_output_network",
+    "corner": "ff",
+    "temp": "-40",
+    "vin": "1.32",
+    "load": "0.03",
+    "cap": "1.2e-06",
+    "esr": "0.02",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_output_network",
+    "corner": "ff",
+    "temp": "-40",
+    "vin": "1.32",
+    "load": "0.03",
+    "cap": "1.2e-06",
+    "esr": "0.1",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_output_network",
+    "corner": "fs",
+    "temp": "-40",
+    "vin": "1.32",
+    "load": "0.001",
+    "cap": "8e-07",
+    "esr": "0.02",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_output_network",
+    "corner": "fs",
+    "temp": "-40",
+    "vin": "1.32",
+    "load": "0.001",
+    "cap": "8e-07",
+    "esr": "0.1",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_output_network",
+    "corner": "fs",
+    "temp": "-40",
+    "vin": "1.32",
+    "load": "0.001",
+    "cap": "1.2e-06",
+    "esr": "0.02",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_output_network",
+    "corner": "fs",
+    "temp": "-40",
+    "vin": "1.32",
+    "load": "0.001",
+    "cap": "1.2e-06",
+    "esr": "0.1",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_output_network",
+    "corner": "fs",
+    "temp": "-40",
+    "vin": "1.32",
+    "load": "0.03",
+    "cap": "8e-07",
+    "esr": "0.02",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_output_network",
+    "corner": "fs",
+    "temp": "-40",
+    "vin": "1.32",
+    "load": "0.03",
+    "cap": "8e-07",
+    "esr": "0.1",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_output_network",
+    "corner": "fs",
+    "temp": "-40",
+    "vin": "1.32",
+    "load": "0.03",
+    "cap": "1.2e-06",
+    "esr": "0.02",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_output_network",
+    "corner": "fs",
+    "temp": "-40",
+    "vin": "1.32",
+    "load": "0.03",
+    "cap": "1.2e-06",
+    "esr": "0.1",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_output_network",
+    "corner": "sf",
+    "temp": "125",
+    "vin": "1.08",
+    "load": "0.001",
+    "cap": "8e-07",
+    "esr": "0.02",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_output_network",
+    "corner": "sf",
+    "temp": "125",
+    "vin": "1.08",
+    "load": "0.001",
+    "cap": "8e-07",
+    "esr": "0.1",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_output_network",
+    "corner": "sf",
+    "temp": "125",
+    "vin": "1.08",
+    "load": "0.001",
+    "cap": "1.2e-06",
+    "esr": "0.02",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_output_network",
+    "corner": "sf",
+    "temp": "125",
+    "vin": "1.08",
+    "load": "0.001",
+    "cap": "1.2e-06",
+    "esr": "0.1",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_output_network",
+    "corner": "sf",
+    "temp": "125",
+    "vin": "1.08",
+    "load": "0.03",
+    "cap": "8e-07",
+    "esr": "0.02",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_output_network",
+    "corner": "sf",
+    "temp": "125",
+    "vin": "1.08",
+    "load": "0.03",
+    "cap": "8e-07",
+    "esr": "0.1",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_output_network",
+    "corner": "sf",
+    "temp": "125",
+    "vin": "1.08",
+    "load": "0.03",
+    "cap": "1.2e-06",
+    "esr": "0.02",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_output_network",
+    "corner": "sf",
+    "temp": "125",
+    "vin": "1.08",
+    "load": "0.03",
+    "cap": "1.2e-06",
+    "esr": "0.1",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_output_network",
+    "corner": "ss",
+    "temp": "125",
+    "vin": "1.08",
+    "load": "0.001",
+    "cap": "8e-07",
+    "esr": "0.02",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_output_network",
+    "corner": "ss",
+    "temp": "125",
+    "vin": "1.08",
+    "load": "0.001",
+    "cap": "8e-07",
+    "esr": "0.1",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_output_network",
+    "corner": "ss",
+    "temp": "125",
+    "vin": "1.08",
+    "load": "0.001",
+    "cap": "1.2e-06",
+    "esr": "0.02",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_output_network",
+    "corner": "ss",
+    "temp": "125",
+    "vin": "1.08",
+    "load": "0.001",
+    "cap": "1.2e-06",
+    "esr": "0.1",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_output_network",
+    "corner": "ss",
+    "temp": "125",
+    "vin": "1.08",
+    "load": "0.03",
+    "cap": "8e-07",
+    "esr": "0.02",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_output_network",
+    "corner": "ss",
+    "temp": "125",
+    "vin": "1.08",
+    "load": "0.03",
+    "cap": "8e-07",
+    "esr": "0.1",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_output_network",
+    "corner": "ss",
+    "temp": "125",
+    "vin": "1.08",
+    "load": "0.03",
+    "cap": "1.2e-06",
+    "esr": "0.02",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_output_network",
+    "corner": "ss",
+    "temp": "125",
+    "vin": "1.08",
+    "load": "0.03",
+    "cap": "1.2e-06",
+    "esr": "0.1",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_output_network",
+    "corner": "tt",
+    "temp": "27",
+    "vin": "1.2",
+    "load": "0.001",
+    "cap": "8e-07",
+    "esr": "0.02",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_output_network",
+    "corner": "tt",
+    "temp": "27",
+    "vin": "1.2",
+    "load": "0.001",
+    "cap": "8e-07",
+    "esr": "0.1",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_output_network",
+    "corner": "tt",
+    "temp": "27",
+    "vin": "1.2",
+    "load": "0.001",
+    "cap": "1.2e-06",
+    "esr": "0.02",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_output_network",
+    "corner": "tt",
+    "temp": "27",
+    "vin": "1.2",
+    "load": "0.001",
+    "cap": "1.2e-06",
+    "esr": "0.1",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_output_network",
+    "corner": "tt",
+    "temp": "27",
+    "vin": "1.2",
+    "load": "0.03",
+    "cap": "8e-07",
+    "esr": "0.02",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_output_network",
+    "corner": "tt",
+    "temp": "27",
+    "vin": "1.2",
+    "load": "0.03",
+    "cap": "8e-07",
+    "esr": "0.1",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_output_network",
+    "corner": "tt",
+    "temp": "27",
+    "vin": "1.2",
+    "load": "0.03",
+    "cap": "1.2e-06",
+    "esr": "0.02",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_output_network",
+    "corner": "tt",
+    "temp": "27",
+    "vin": "1.2",
+    "load": "0.03",
+    "cap": "1.2e-06",
+    "esr": "0.1",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_pvt",
+    "corner": "ff",
+    "temp": "-40",
+    "vin": "1.32",
+    "load": "0.001",
+    "cap": "1e-06",
+    "esr": "0.05",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_pvt",
+    "corner": "ff",
+    "temp": "-40",
+    "vin": "1.32",
+    "load": "0.03",
+    "cap": "1e-06",
+    "esr": "0.05",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_pvt",
+    "corner": "fs",
+    "temp": "-40",
+    "vin": "1.32",
+    "load": "0.001",
+    "cap": "1e-06",
+    "esr": "0.05",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_pvt",
+    "corner": "fs",
+    "temp": "-40",
+    "vin": "1.32",
+    "load": "0.03",
+    "cap": "1e-06",
+    "esr": "0.05",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_pvt",
+    "corner": "sf",
+    "temp": "125",
+    "vin": "1.08",
+    "load": "0.001",
+    "cap": "1e-06",
+    "esr": "0.05",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_pvt",
+    "corner": "sf",
+    "temp": "125",
+    "vin": "1.08",
+    "load": "0.03",
+    "cap": "1e-06",
+    "esr": "0.05",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_pvt",
+    "corner": "ss",
+    "temp": "125",
+    "vin": "1.08",
+    "load": "0.001",
+    "cap": "1e-06",
+    "esr": "0.05",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_pvt",
+    "corner": "ss",
+    "temp": "125",
+    "vin": "1.08",
+    "load": "0.03",
+    "cap": "1e-06",
+    "esr": "0.05",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_pvt",
+    "corner": "tt",
+    "temp": "27",
+    "vin": "1.2",
+    "load": "0.001",
+    "cap": "1e-06",
+    "esr": "0.05",
+    "arm": "1_v3"
+  },
+  {
+    "group": "loop_pvt",
+    "corner": "tt",
+    "temp": "27",
+    "vin": "1.2",
+    "load": "0.03",
+    "cap": "1e-06",
+    "esr": "0.05",
+    "arm": "1_v3"
+  },
+  {
+    "group": "supplemental_1p8v_large_line_transient_dynamic",
+    "corner": "ff",
+    "temp": "-40",
+    "load": "0.001",
+    "cap": "1e-06",
+    "esr": "0.05",
+    "vin": 1.8,
+    "arm": "1_v3"
+  },
+  {
+    "group": "supplemental_1p8v_large_line_transient_dynamic",
+    "corner": "ff",
+    "temp": "-40",
+    "load": "0.03",
+    "cap": "1e-06",
+    "esr": "0.05",
+    "vin": 1.8,
+    "arm": "1_v3"
+  },
+  {
+    "group": "supplemental_1p8v_large_line_transient_dynamic",
+    "corner": "fs",
+    "temp": "-40",
+    "load": "0.001",
+    "cap": "1e-06",
+    "esr": "0.05",
+    "vin": 1.8,
+    "arm": "1_v3"
+  },
+  {
+    "group": "supplemental_1p8v_large_line_transient_dynamic",
+    "corner": "fs",
+    "temp": "-40",
+    "load": "0.03",
+    "cap": "1e-06",
+    "esr": "0.05",
+    "vin": 1.8,
+    "arm": "1_v3"
+  },
+  {
+    "group": "supplemental_1p8v_large_line_transient_dynamic",
+    "corner": "sf",
+    "temp": "125",
+    "load": "0.001",
+    "cap": "1e-06",
+    "esr": "0.05",
+    "vin": 1.8,
+    "arm": "1_v3"
+  },
+  {
+    "group": "supplemental_1p8v_large_line_transient_dynamic",
+    "corner": "sf",
+    "temp": "125",
+    "load": "0.03",
+    "cap": "1e-06",
+    "esr": "0.05",
+    "vin": 1.8,
+    "arm": "1_v3"
+  },
+  {
+    "group": "supplemental_1p8v_large_line_transient_dynamic",
+    "corner": "ss",
+    "temp": "125",
+    "load": "0.001",
+    "cap": "1e-06",
+    "esr": "0.05",
+    "vin": 1.8,
+    "arm": "1_v3"
+  },
+  {
+    "group": "supplemental_1p8v_large_line_transient_dynamic",
+    "corner": "ss",
+    "temp": "125",
+    "load": "0.03",
+    "cap": "1e-06",
+    "esr": "0.05",
+    "vin": 1.8,
+    "arm": "1_v3"
+  },
+  {
+    "group": "supplemental_1p8v_large_line_transient_dynamic",
+    "corner": "tt",
+    "temp": "27",
+    "load": "0.001",
+    "cap": "1e-06",
+    "esr": "0.05",
+    "vin": 1.8,
+    "arm": "1_v3"
+  },
+  {
+    "group": "supplemental_1p8v_large_line_transient_dynamic",
+    "corner": "tt",
+    "temp": "27",
+    "load": "0.03",
+    "cap": "1e-06",
+    "esr": "0.05",
+    "vin": 1.8,
+    "arm": "1_v3"
+  },
+  {
+    "group": "supplemental_1p8v_large_line_transient_output_network",
+    "corner": "ss",
+    "temp": "125",
+    "load": "0.001",
+    "cap": "8e-07",
+    "esr": "0.02",
+    "vin": 1.8,
+    "arm": "1_v3"
+  },
+  {
+    "group": "supplemental_1p8v_large_line_transient_output_network",
+    "corner": "ss",
+    "temp": "125",
+    "load": "0.001",
+    "cap": "8e-07",
+    "esr": "0.1",
+    "vin": 1.8,
+    "arm": "1_v3"
+  },
+  {
+    "group": "supplemental_1p8v_large_line_transient_output_network",
+    "corner": "ss",
+    "temp": "125",
+    "load": "0.001",
+    "cap": "1.2e-06",
+    "esr": "0.02",
+    "vin": 1.8,
+    "arm": "1_v3"
+  },
+  {
+    "group": "supplemental_1p8v_large_line_transient_output_network",
+    "corner": "ss",
+    "temp": "125",
+    "load": "0.001",
+    "cap": "1.2e-06",
+    "esr": "0.1",
+    "vin": 1.8,
+    "arm": "1_v3"
+  },
+  {
+    "group": "supplemental_1p8v_large_line_transient_output_network",
+    "corner": "ss",
+    "temp": "125",
+    "load": "0.03",
+    "cap": "8e-07",
+    "esr": "0.02",
+    "vin": 1.8,
+    "arm": "1_v3"
+  },
+  {
+    "group": "supplemental_1p8v_large_line_transient_output_network",
+    "corner": "ss",
+    "temp": "125",
+    "load": "0.03",
+    "cap": "8e-07",
+    "esr": "0.1",
+    "vin": 1.8,
+    "arm": "1_v3"
+  },
+  {
+    "group": "supplemental_1p8v_large_line_transient_output_network",
+    "corner": "ss",
+    "temp": "125",
+    "load": "0.03",
+    "cap": "1.2e-06",
+    "esr": "0.02",
+    "vin": 1.8,
+    "arm": "1_v3"
+  },
+  {
+    "group": "supplemental_1p8v_large_line_transient_output_network",
+    "corner": "ss",
+    "temp": "125",
+    "load": "0.03",
+    "cap": "1.2e-06",
+    "esr": "0.1",
+    "vin": 1.8,
+    "arm": "1_v3"
+  }
+]

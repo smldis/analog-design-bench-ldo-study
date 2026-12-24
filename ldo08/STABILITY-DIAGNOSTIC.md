@@ -42,3 +42,33 @@ Reference: [R. D. Middlebrook, Measurement of loop gain in feedback systems, 197
 ## Interpretation for the study
 
 The current voltage-only first-crossing gate is optimistic in this measured example, even within the ordinary VIN range. A robust revised stability assessment should evaluate a validated dual-injection return ratio with appropriate crossing/Nyquist checks and a held 1.8 V operating point, plus transient and output-impedance diagnostics. It should be a separately versioned scoring protocol; keep historical results identifiable.
+
+## Expanded screen of the three voltage-only passing designs
+
+All 231 cases (59 original loop conditions and 18 supplemental held-1.8 V conditions per design) returned finite measurements and exactly one downward crossover. These are supplemental screens, not substituted official scores. The PM threshold used for comparison is the original 60° requirement; applying it at 1.8 V is supplementary because the original normal AC grid excludes that supply.
+
+| Frozen passing design | Normal PM ≥60° | Worst normal PM | VIN=1.8 V PM ≥60° | Worst 1.8 V PM | Min. normal \|1+T\| | Min. 1.8 V \|1+T\| |
+|---|---:|---:|---:|---:|---:|---:|
+| [1 baseline / round 1](refinements/1_baseline/round1/) | 33/59 | 4.69° | 9/18 | 8.77° | 0.0678 | 0.1369 |
+| [1 V3 / round 2](refinements/1_v3/round2/) | 50/59 | 35.99° | 14/18 | 41.49° | 0.4871 | 0.5347 |
+| [2 baseline / round 2](refinements/2_baseline/round2/) | 34/59 | 46.43° | 8/18 | 40.79° | 0.6359 | 0.5938 |
+
+All 59 normal DC loop-gain samples per design exceed 100 dB under dual injection. The worst normal PM points are FS −40°C/1.32 V/30 mA/0.8 µF/20 mΩ (1 baseline); FF −40°C/1.32 V/30 mA/0.8 µF/20 mΩ (1 V3); FS −40°C/1.32 V/1 mA/0.8 µF/20 mΩ (2 baseline). Thus none of the three designs meets the original 60° margin requirement when measured using dual injection; the earlier ten-gate results describe the original voltage-only scorer. No formal full-loop Nyquist proof is claimed.
+
+[Exact screen script, operating-case manifests, per-case results and summary](stability-screen/). From the repository root, after running `bash ldo08/recover-simulator.sh`, replay with:
+
+```sh
+R=$PWD
+O=$(mktemp -d)
+cp ldo08/stability-screen/{screen.py,1_baseline.json,1_v3.json,2_baseline.json} "$O"
+cp ldo08/refinements/1_baseline/round1/circuit.spi "$O/1_baseline.spi"
+cp ldo08/refinements/1_v3/round2/circuit.spi "$O/1_v3.spi"
+cp ldo08/refinements/2_baseline/round2/circuit.spi "$O/2_baseline.spi"
+taskset -c 0-3 unshare -Urn bwrap --die-with-parent --unshare-pid \\
+  --ro-bind "$R/rootfs" / --proc /proc --dev /dev --tmpfs /tmp --tmpfs /root \\
+  --bind "$O" /app --ro-bind "$R/benchmark/tasks/sky130-ldo-ota5-robust-pvt-mc/tests" /tests \\
+  --clearenv --setenv PATH /opt/ngspice/bin:/usr/bin:/bin --setenv HOME /root \\
+  --setenv OMP_NUM_THREADS 1 --chdir /app /bin/bash -c \\
+  'printf "%s\\n" "set num_threads=1" > /root/.spiceinit; exec /usr/bin/python3 /app/screen.py'
+# 231 measurement rows in "$O/progress.jsonl"
+```
