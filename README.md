@@ -2,6 +2,11 @@
 
 **Acknowledgements.** This is noncommercial independent research, made possible by [Zhishuai (Token) Zhang / Arcadia-1](https://github.com/Arcadia-1) and the [Analog Design Bench Team](https://analog-design-bench.tokenzhang.com/). We particularly acknowledge **Jing Wang**, author of the `sky130-ldo-ota5-robust-pvt-mc` task. The benchmark, reference solution, original electrical verifier, and V3 design skill are their work, not ours. Cite *Analog Design Bench Team, Long-Horizon Analog Design Bench: Benchmarking Agents on Hours-Long Analog and Mixed-Signal Circuit Design Tasks*, [arXiv:2609.33356v2](https://arxiv.org/abs/2609.33356v2), Dec 17, 2026. Project source: [Arcadia-1/analog-design-bench](https://github.com/Arcadia-1/analog-design-bench); [Experiment Skills](https://analog-design-bench.tokenzhang.com/skills). Also thanks to SkyWater/open-source PDK and ngspice contributors, and OpenPDKs developers for published rules and layout generators.
 
+## Studies
+
+- **New 0.8 V high-gain challenge:** [specification, verifier and replay instructions](ldo08/README.md); baseline versus V3 experiments are in progress. [Earlier-design validation](ldo08/VALIDATION.md).
+- **Completed 1.2 V study:** eight independently verified LDO designs; the original snapshot is preserved on [archive/ldo-1p2v](https://github.com/smldis/analog-design-bench-ldo-study/tree/archive/ldo-1p2v). The results below are for this original study.
+
 ## Overview
 
 Eight independently verified LDO designs compare agents with and without the published V3 analog-design skill.
