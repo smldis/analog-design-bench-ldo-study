@@ -1,0 +1,11 @@
+{
+  "recorded_commands": 80,
+  "command_words": 8506,
+  "recorded_tool_output_words": 19497,
+  "unclosed_logs": 0,
+  "design_journal_words": 2212,
+  "model_input_words": null,
+  "model_output_words": null,
+  "model_tokens": null,
+  "cutoff_utc": "2026-12-24T21:49:30.515000+00:00"
+}

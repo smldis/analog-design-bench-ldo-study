@@ -15,6 +15,10 @@ This fresh study compares baseline agents against the published V3 analog-design
 
 Earlier designs and scores are superseded, not carried forward. The original snapshots remain accessible only as historical studies: [0.8 V voltage-only experiment](https://github.com/smldis/analog-design-bench-ldo-study/tree/archive/ldo08-voltage-only), [1.2 V experiment](https://github.com/smldis/analog-design-bench-ldo-study/tree/archive/ldo-1p2v).
 
+## Additional exploratory run
+
+- [Astra 6.3 High, single fresh product-oriented baseline](ldo08/stability_v2/astra-high-product-baseline/README.md): 10/10 independent signoff, 0.0744 mm² estimated area. Includes a separate preliminary AD5770R supply concept. Not part of the matched-pair results.
+
 ## Experiment
 
 Two fresh independent matched pairs: no-skill baseline and [design-analog-circuits V3](https://analog-design-bench.tokenzhang.com/skills/design-analog-circuits/v3.md). The arms have the same starter, simulator, operating conditions, public dual-injection diagnostic tool, resource allocation, and inherited agent model/effort; only the V3 arm receives the V3 skill. No previous candidate or results are supplied. Freeze and score candidate bytes independently. Feedback-assisted continuation, if needed, is tracked separately from blind attempts.

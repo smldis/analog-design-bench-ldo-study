@@ -1,0 +1,38 @@
+{
+  "normal": {
+    "conditions": 59,
+    "successful_measurements": 59,
+    "conditions_passed": 59,
+    "monotonic_conditions": 59,
+    "minimum_gain_db": 95.87300527692464,
+    "minimum_phase_margin_deg": 66.91734255267716,
+    "minimum_ugb_hz": 69036.60434619177,
+    "maximum_rise_db": 0.0,
+    "minimum_return_difference": 0.8240322696602203,
+    "single_downward_crossing": 59
+  },
+  "held_1p8v": {
+    "conditions": 18,
+    "successful_measurements": 18,
+    "conditions_passed": 18,
+    "monotonic_conditions": 18,
+    "minimum_gain_db": 118.57828901518738,
+    "minimum_phase_margin_deg": 68.13913840594584,
+    "minimum_ugb_hz": 85039.29892552728,
+    "maximum_rise_db": 0.0,
+    "minimum_return_difference": 0.8288961527797893,
+    "single_downward_crossing": 18
+  },
+  "all": {
+    "conditions": 77,
+    "successful_measurements": 77,
+    "conditions_passed": 77,
+    "monotonic_conditions": 77,
+    "minimum_gain_db": 95.87300527692464,
+    "minimum_phase_margin_deg": 66.91734255267716,
+    "minimum_ugb_hz": 69036.60434619177,
+    "maximum_rise_db": 0.0,
+    "minimum_return_difference": 0.8240322696602203,
+    "single_downward_crossing": 77
+  }
+}
