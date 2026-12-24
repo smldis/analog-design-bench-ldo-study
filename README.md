@@ -2,11 +2,25 @@
 
 **Acknowledgements.** This is noncommercial independent research, made possible by [Zhishuai (Token) Zhang / Arcadia-1](https://github.com/Arcadia-1) and the [Analog Design Bench Team](https://analog-design-bench.tokenzhang.com/). We particularly acknowledge **Jing Wang**, author of the `sky130-ldo-ota5-robust-pvt-mc` task. The benchmark, reference solution, original electrical verifier, and V3 design skill are their work, not ours. Cite *Analog Design Bench Team, Long-Horizon Analog Design Bench: Benchmarking Agents on Hours-Long Analog and Mixed-Signal Circuit Design Tasks*, [arXiv:2609.33356v2](https://arxiv.org/abs/2609.33356v2), Dec 17, 2026. Project source: [Arcadia-1/analog-design-bench](https://github.com/Arcadia-1/analog-design-bench); [Experiment Skills](https://analog-design-bench.tokenzhang.com/skills). Also thanks to SkyWater/open-source PDK and ngspice contributors, and OpenPDKs developers for published rules and layout generators.
 
+## Overview
+
+Eight independently verified LDO designs compare agents with and without the published V3 analog-design skill.
+
+- [Results and specifications](RESULTS.md) — electrical measurements, pass/fail indicators and area estimates.
+- [Circuit schematics](RESULTS.md#circuit-schematics) — eight transistor-level diagrams.
+- [Discussion](DISCUSSION.md) — engineering-process observations, tradeoffs and study limitations.
+- [Machine-readable results](results/index.csv) — run index.
+
 ## Experiment
 
-**Complete:** eight independently verified runs. See [results and process critique](RESULTS.md), [machine-readable results](results/index.csv), and [all eight circuit schematics](RESULTS.md#circuit-schematics).
+The experiment consists of one pilot and three independent paired repeats: a no-skill baseline and [design-analog-circuits V3](https://analog-design-bench.tokenzhang.com/skills/design-analog-circuits/v3.md) (paper skill #6).
 
-One early pilot and three independent paired repeats: no-skill baseline vs published design-analog-circuits V3 (paper skill #6). Both arms of each pair use identical task/starter, simulator, resources and same inherited OpenAI agent model/effort; only V3 receives the skill. Repeats include identical explicit minimal component guidance in both arms (no ideal components inside DUT). The pilot therefore should be shown separately. Four CPU affinity slots per arm, ~20-minute cap, network-isolated simulator, no hidden verifier or reference available to solvers. Agents report their own chronological design decisions; the coordinator freezes artifacts and then scores with the original verifier. Cloud connection interruptions occurred. Do not equate this with the paper's six-hour DeepSeek V4 Pro experiments, claim causal effect from a few stochastic runs, or infer token consumption from tool calls. Exact inherited model identity and token totals were not exposed; the nested CLI telemetry probe could not initialize in the cloud sandbox. Machine-scoped conversation/system instructions are not exported. The workflow and score replay are reproducible; new solver sessions are inherently stochastic and cannot promise identical trajectories without an explicit equivalent agent/model configuration.
+- Identical task, starter netlist, simulator, resources and inherited OpenAI agent model/effort within each pair; V3 is the treatment.
+- The three repeats include the same minimal component guidance in both arms (no ideal components inside the DUT). The pilot is reported separately.
+- Four CPU-affinity slots per arm, approximately 20-minute cap, network-isolated simulator, no hidden verifier or reference available to solvers.
+- Each agent recorded a chronological design journal. Candidates were frozen and independently evaluated using the original 161-simulation electrical verifier. No area gate was added.
+
+See [Discussion](DISCUSSION.md) for interpretation of the comparison and telemetry constraints.
 
 ## Benchmark operating conditions
 
@@ -36,7 +50,7 @@ See the [per-metric specifications and pass/fail results](RESULTS.md#electrical-
 - `metadata/pins.json`: benchmark commit, exact V3 file checksum, starter checksum and pinned AMD64 simulator OCI digest. The image includes SKY130 models and ngspice 46 KLU.
 - `prompts/`: repeat prompt template, pilot protocol notes. The original task and V3 material are retrieved from their published sources with pinned checksums.
 - `code/`: the original rootless simulator wrapper, independent verifier wrapper, supplemental measured-PCell estimator adapter, optional transient measurement script. The supplemental wrapper preserves the original 9-gate score; no area penalty, discrete W/L snapping or extra legality condition.
-- `results/index.json` and `index.csv`: completed, independently verified runs only. Each run folder contains frozen circuit, hash, unchanged verifier output/reports, design journal and (in the private archive) command/result logs. Public repository omits raw command logs containing upstream material; running arms are omitted until final results exist. The private command logs are execution traces rather than full private model transcripts. The retained simulator outputs are not proof that all solver hypotheses are correct.
+- `results/index.json` and `index.csv`: completed, independently verified runs only. Each run folder contains the frozen circuit, hash, schematic PNG, unchanged verifier output/reports and design journal. Raw command/result logs are retained only in the private archive.
 
 ## Replay the original electrical score and area estimate
 
@@ -53,11 +67,13 @@ Replay backs up the destination candidate then checks out the selected archived 
 python3 code/area/pcell_compare.py results/3_baseline/circuit.spi --cache upstream-cache/pcell --output area.json
 ```
 
-We credit [Chennakeshavadasa's SCH_AREA_ESTIMATOR](https://github.com/chennakeshavadasa/SCH_AREA_ESTIMATOR/tree/a2e3a042dccc55041b1346c87e394354a4585343/sky130) for the measured Magic PCell fits. Our adapter makes the SKY130 total-width to per-finger-width conversion, uses continuous resistor-width interpolation rather than snapping, and handles hierarchy/multiplicity on literal geometry. The estimator's default 30% routing allowance is retained. It reports per-device PCell bounding boxes including border/terminal geometry, not DRC, LVS or routed area. The measured sweep only covers a limited geometry range; large finger banks and capacitors are extrapolations and warnings are emitted. Common-well placement could lower the actual area relative to individual PCell boxes. This is the only area metric used in the published comparison. No area gate or extra design restriction is introduced. Startup t90 is the sustained 90% of 1.2 V target (1.08 V), measured from ramp beginning (i.e. original t90 minus 1 µs); overshoot percentage is relative to the 1.2 V target. Load/line t90 at this absolute threshold is zero if all samples start and remain above 1.08 V. Do not confuse these with optional peak-relative recovery metrics in the supplemental transient script, which were considered but not adopted for the target-based comparison.
+The selected area estimate uses [Chennakeshavadasa's SCH_AREA_ESTIMATOR](https://github.com/chennakeshavadasa/SCH_AREA_ESTIMATOR/tree/a2e3a042dccc55041b1346c87e394354a4585343/sky130) and its measured Magic PCell fits. The adapter converts total to per-finger MOS width, continuously interpolates resistor fits, and handles hierarchy and multiplicity. The original 30% routing allowance is retained. The comparison uses this one estimate only, with no dimensions snapped to a discrete grid.
+
+Measurement definitions and the area estimate are documented in [Results](RESULTS.md).
 
 ## Fresh solver repeats
 
-After `prepare.sh`, launch two independent agents with no inherited circuit history and identical prompts (use `prompts/repeat-template.txt`; remove the V3-only clause for baseline). Adjust root and arm names and set a common deadline. They should use `repeats/run-arm <arm> <command>` and only their own solver sandbox. The direct host shell can have broader filesystem access, so enforce this boundary with your chosen harness; no hidden files should be visible to the model. The wrapper logs command, stdout/stderr and status automatically. Score only after freezing both candidates, with `supplemental/area/verify-with-area <arm>`. It is preferable for future studies to use an explicit agent model and token-metered runner; no token-extrapolation is used here.
+After `prepare.sh`, launch two independent agents with no inherited circuit history and identical prompts (use `prompts/repeat-template.txt`; remove the V3-only clause for baseline). Adjust root and arm names and set a common deadline. They should use `repeats/run-arm <arm> <command>` and only their own solver sandbox. The direct host shell can have broader filesystem access, so enforce this boundary with your chosen harness; no hidden files should be visible to the model. The wrapper logs command, stdout/stderr and status automatically. Score only after freezing both candidates, with `supplemental/area/verify-with-area <arm>`.
 
 ## License and publication boundary
 

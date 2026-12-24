@@ -1,6 +1,16 @@
-# Results and engineering-process critique
+# Results
 
-All eight frozen circuits were evaluated using the original 161-simulation electrical verifier. No solver accessed the hidden verifier. Pilot did not include the same additional component guidance as the three repeats. Paired outcomes are descriptive, not statistically conclusive.
+All eight frozen circuits were evaluated with the original 161-simulation electrical verifier. The pilot is shown separately from the three matched repeats. See [benchmark operating conditions](README.md#benchmark-operating-conditions) and [discussion](DISCUSSION.md).
+
+## Summary
+
+| Matched-repeat outcome | Baseline | V3 |
+|---|---:|---:|
+| Total signoff gates passed | 24/27 | 24/27 |
+| Runs passing all nine gates | 2/3 | 2/3 |
+| Median PCell fit area (µm²) | 4,216 | 16,231 |
+
+Pilot: baseline 5/9; V3 9/9.
 
 ## Electrical signoff and selected area estimate
 
@@ -39,7 +49,7 @@ All eight frozen circuits were evaluated using the original 161-simulation elect
 | Line settling max (µs) | ≤ 5 µs | 0.432 ✅ | 0.000 ✅ | 0.533 ✅ | 0.331 ✅ | 0.000 ✅ | 0.000 ✅ | 0.000 ✅ | 0.384 ✅ |
 | Monte Carlo yield (%) | ≥ 90 % | 100 ✅ | 100 ✅ | 100 ✅ | 100 ✅ | 100 ✅ | 100 ✅ | 100 ✅ | 100 ✅ |
 
-Startup t90 requires the output to reach and remain above 90% of the commanded 1.2 V (1.08 V), not 90% of the peak. The original limit is 30 µs from simulation start; since the input ramp starts at 1 µs, the equivalent from-ramp limit is 29 µs. Startup settling is within ±2% of target after ramp end. Overshoot limit is 50 mV, equivalent to 4.1667% of 1.2 V. Load/line settling uses a fixed ±15 mV target band; zero means the signal remained inside the band, not instantaneous response. Monte Carlo yield counts samples within 1.17–1.23 V (30 trials). Area has no benchmark limit and uses the selected published Magic-PCell fit with a per-finger W conversion, continuous resistor interpolation and 30% routing allowance; extrapolation warnings are included per candidate. Individual PCell estimates need not reflect shared wells or final layout.
+Startup t90 requires the output to reach and remain above 90% of the commanded 1.2 V (1.08 V), not 90% of the peak. The original limit is 30 µs from simulation start; since the input ramp starts at 1 µs, the equivalent from-ramp limit is 29 µs. Startup settling is within ±2% of target after ramp end. Overshoot limit is 50 mV, equivalent to 4.1667% of 1.2 V. Load/line settling uses a fixed ±15 mV target band; zero means the signal remained inside the band, not instantaneous response. Monte Carlo yield counts samples within 1.17–1.23 V (30 trials). Area has no benchmark specification. It uses the measured Magic-PCell fit described in the [README](README.md#replay-the-original-electrical-score-and-area-estimate), including the 30% routing allowance; each candidate's report includes extrapolation warnings.
 
 ### Original grouped signoff gates
 
@@ -66,15 +76,6 @@ Datasheet-style transistor schematics, independently redrawn from the eight froz
 | Repeat 2 | [![Repeat 2 baseline](results/3_baseline/schematic.png)](results/3_baseline/schematic.png) | [![Repeat 2 V3](results/3_v3/schematic.png)](results/3_v3/schematic.png) |
 | Repeat 3 | [![Repeat 3 baseline](results/4_baseline/schematic.png)](results/4_baseline/schematic.png) | [![Repeat 3 V3](results/4_v3/schematic.png)](results/4_v3/schematic.png) |
 
-## Matched outcomes and process
-
-- **Pilot (different common guidance):** baseline 5/9; V3 9/9. V3 resolved PSRR with a supply-referenced driver then targeted stability corners. Baseline had a late illegal-primitive discovery and extra cloud outages. Treat the pilot separately.
-- **Repeat 1:** baseline 6/9, V3 9/9. Baseline recognized physically implausible converged DC, reverted the compensation change, and corrected the dropout first-crossing interpretation; failed dropout, stability and line transient. V3 decomposed hot-light-load bandwidth into plant transconductance and amplifier gain, then changed channel length rather than escalating width sweeps; final full regression passed. But it used a large MIM capacitor.
-- **Repeat 2:** both 9/9. Baseline achieved closure with a simple architecture and moderate bias/gain/mirror-offset correction, lower quiescent current and smaller area. V3 used a cascoded driver architecture and large MIM bank; excellent DC, noise and line response, but much higher area. A pass cannot distinguish these design tradeoffs.
-- **Repeat 3:** baseline 9/9, V3 6/9. Baseline recognized cold-pass conductance as the dropout issue and moderately increased OTA and pass sizing; regression confirmed success. A later upward unity crossing of the series-injection ratio deserves further investigation despite passing the evaluator. V3 diagnosed and pursued the PM/NM follower headroom compromise but did not solve hot light-load DC ceiling, cold dropout and UGB. Independent verifier exposed a particularly severe FS hot light-load output excursion. V3 nevertheless had lower noise, and the final dynamic and mismatch checks passed.
-
-**Matched aggregate:** both baseline and V3 pass 24/27 gates and fully pass two of three tasks. V3 produced larger estimated area in all three matched pairs; median PCell estimate ~16,231 µm² vs baseline ~4,216 µm². No area budget was given to either agent, so this is not a test of area-constrained optimization. Skill helped make some decisions more systematic, but the same reasoning also emerged unaided; the observed outcomes do not establish causal benefit or harm. A statistically meaningful experiment should use more tasks, repeated independent seeds, explicit model and equal measured token budgets, and predeclared area/performance evaluation.
-
 ## Observable text counts (not model I/O)
 
 | Run | Commands | Recorded command words | Recorded tool-result words | Design-journal words |
@@ -88,4 +89,4 @@ Datasheet-style transistor schematics, independently redrawn from the eight froz
 | 4_baseline | 47 | 2053 | 5020 | 457 |
 | 4_v3 | 45 | 3410 | 15438 | 560 |
 
-Counts use whitespace-separated text in recorded sandbox commands and results, excluding coordinator preflights. Shell whitespace escapes are normalized. The journal is counted independently; do not sum overlapping categories. Matched repeats baseline commands 9,013 words, recorded tool results 22,872; V3 commands 10,108, recorded tool results 30,969. **These are not actual model input/output words or tokens**: records can include outputs truncated before model delivery; repeated context and internal reasoning unavailable. Model I/O fields remain null. Raw logs are retained in the private checkpoint, not republished here; aggregate counting script is included.
+Counts use whitespace-separated text in the recorded sandbox commands and results, excluding coordinator preflights, with shell whitespace escapes normalized. The journal is counted independently. Matched-repeat totals: baseline 9,013 command words and 22,872 tool-result words; V3 10,108 command words and 30,969 tool-result words. These are **observable trace counts, not actual model input/output words or tokens**. Model I/O fields remain null. See [telemetry discussion](DISCUSSION.md#measurement-and-telemetry).
