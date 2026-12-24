@@ -10,6 +10,7 @@ def dump(p,d):p.write_text(json.dumps(d,indent=2,allow_nan=False)+"\n")
 def collect(study,out):
  out.mkdir(parents=True,exist_ok=True)
  records=[]
+ previous={x["arm"]:x for x in json.loads((out/"index.json").read_text())} if (out/"index.json").exists() else {}
  for a in names:
   src=study/"verified"/a
   if not (src/"verifier/reward.json").is_file() or not (src/"pcell-fit-area.json").is_file():continue
@@ -36,7 +37,10 @@ def collect(study,out):
   rec=dict(arm=a,sha256=sha,gates_passed=score["tests_passed"],gates_total=score["tests_total"],measurements=data["measurements"],
            large_line=line,area_um2=area.get("total_area_um2") if area.get("status")=="complete" else None,
            area_warnings=area.get("extrapolation_warnings"),groups={g["name"]:g["status"] for g in groups},
-           observed_trace_counts={"commands":calls,"command_words":cmd,"tool_result_words":outwords,"journal_words":len((dest/"design_decisions.md").read_text().split()),"model_input_words":None,"model_output_words":None})
+           observed_trace_counts={"commands":calls,"command_words":cmd,"tool_result_words":outwords,"journal_words":len((dest/"design_decisions.md").read_text().split()),"model_input_words":None,"model_output_words":None,"coverage":"partial after cloud reset" if a.startswith("2_") and (study/"incident.md").exists() else "recorded wrapper logs"})
+  if a in previous and previous[a]["sha256"]==sha:
+   # Blind results are immutable; preserve previously captured trace counts on workspace recovery.
+   rec=previous[a]
   records.append(rec)
  dump(out/"index.json",records)
  return records
@@ -77,7 +81,7 @@ def report(records,out):
   lines.append(plain(k.replace("_"," "),"Pass",["✅" if r["groups"][k]=="passed" else "❌" for r in records]))
  lines+=["","## Observable trace counts","",header]
  for key,label in [("commands","Executed commands"),("command_words","Recorded command words"),("tool_result_words","Recorded result words"),("journal_words","Design journal words")]:lines.append(plain(label,"No limit",[str(r["observed_trace_counts"][key]) for r in records]))
- lines+=["","These counts are not actual model input/output words or tokens. Recorded output may exceed delivered tool output; context replay and internal reasoning are unavailable. Model I/O fields remain null. Counts are separate, overlapping categories, not summed.","","## Individual candidates",""]
+ lines+=["","These counts are not actual model input/output words or tokens. Second-pair counts are partial when the recorded cloud reset applies. Recorded output may exceed delivered tool output; context replay and internal reasoning are unavailable. Model I/O fields remain null. Counts are separate, overlapping categories, not summed.","","## Individual candidates",""]
  for r in records:
   a=r["arm"];lines.append(f"- {labels[a]}: [circuit](results/{a}/circuit.spi), [measurements](results/{a}/base-summary.json), [line transient](results/{a}/large-line-transient-measures.csv), [design journal](results/{a}/design_decisions.md), [area](results/{a}/pcell-fit-area.json).")
  out.write_text("\n".join(lines)+"\n")

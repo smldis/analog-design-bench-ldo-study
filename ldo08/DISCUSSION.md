@@ -12,3 +12,7 @@ The baseline passes 9/10 gates, V3 passes 7/10; both complete all 179 independen
 - Native agents used the same inherited model/effort with separate workspaces. Exact model input/output token and word telemetry was not exposed. The observable command/result/journal counts are therefore not model usage.
 
 The second independent pair is in progress under the same conditions. No causal inference about the skill is warranted from this pair alone.
+
+## Execution interruption
+
+The second independent pair experienced a cloud temporary-filesystem reset around 13:16 UTC on Dec 24. The exact upstream benchmark and simulator image were restored from pinned sources, and the two agents reconstructed their own candidates and notes from retained context. Both deadlines were extended equally. Pre-reset raw wrapper logs for this pair are unavailable; observable counts are partial, not model input/output statistics. First-pair published measurements and trace totals were unaffected.
