@@ -4,10 +4,10 @@ The [four fresh blind scores](RESULTS.md) remain immutable. Per the user's reque
 
 | Arm | Blind score | Feedback status |
 |---|---:|---|
-| 1 baseline | 6/10 | [Round 1: 7/10](refinements/1_baseline/round1/); round 2 running |
-| 1 V3 | 4/10 | [Round 1: 7/10](refinements/1_v3/round1/); round 2 queued |
+| 1 baseline | 6/10 | [Round 1: 7/10](refinements/1_baseline/round1/); [Round 2: 8/10](refinements/1_baseline/round2/); round 3 running |
+| 1 V3 | 4/10 | [Round 1: 7/10](refinements/1_v3/round1/); round 2 running |
 | 2 baseline | 10/10 | Complete, no changes |
-| 2 V3 | 2/10 | Round 1 running |
+| 2 V3 | 2/10 | [Round 1: 6/10](refinements/2_v3/round1/); round 2 queued |
 
 Subsequent frozen revisions will be retained separately and scored with the same automatic dual-injection verifier. A diagnosis or local partial pass is not signoff.
 
@@ -17,8 +17,14 @@ Subsequent frozen revisions will be retained separately and scored with the same
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | [1 baseline / round 1](refinements/1_baseline/round1/) | 7/10 | 64/77 | 65/77 | 103.98 dB | −31.07° | 58.93 kHz | 1.7557 dB | 0.1237 mm² |
 | [1 V3 / round 1](refinements/1_v3/round1/) | 7/10 | 51/77 | 60/77 | 89.02 dB | 46.49° | 52.01 kHz | 14.8925 dB | 0.3980 mm² |
+| [1 baseline / round 2](refinements/1_baseline/round2/) | 8/10 | 57/77 | 71/77 | 103.68 dB | 40.51° | 56.40 kHz | 1.9729 dB | 0.1760 mm² |
+| [2 V3 / round 1](refinements/2_v3/round1/) | 6/10 | 77/77 | 77/77 | 102.51 dB | 60.66° | 61.52 kHz | 0.0000 dB | 1.0460 mm² |
 
 - Baseline #1 repaired dropout (independent worst 119.607 mV), preserving DC, PSRR/noise, normal/large line and all MC samples; it regressed strict loop closure and retains startup/load failures. Earlier monotonic blind version is preserved as a possible rollback.
 - V3 #1 repaired startup, load and large-line gates using physical soft-start, mixed pass bank, gate isolation and bias diffusion changes. Dropout is 167.543 mV versus ≤166.667 mV; normal line excursion 13.704 mV versus ≤13.333 mV. Loop response now has a unique crossing in all 77 cases and all 18 held-high magnitudes monotonic, but gain, PM and normal monotonicity remain open.
 
 Both revisions independently completed all 274 simulator calls with no execution errors. The blind scores and word counts remain separate.
+
+Baseline #1 round 2 independently fixed startup and retained dropout (166.105 mV); load excursion 22.259 mV and loop shape/phase still fail. Both prior stronger-loop alternatives are preserved.
+
+V3 #2 round 1 repaired the nonphysical operating points through branch-tracked bias and a starvation auxiliary, then added a small gate damping capacitor. The frozen result independently passes all 77 loop conditions with exactly zero cumulative rise, DC/Iq, startup, large line and mismatch. Remaining failures are dropout 170.155 mV, PSRR at 100 kHz 15.81 dB, load 31.818 mV/18.775 µs and normal line 26.020 mV/14.862 µs. Area estimate 1.046 mm². Both rounds completed all 274 calls without execution errors. Continue to score later revisions separately.
