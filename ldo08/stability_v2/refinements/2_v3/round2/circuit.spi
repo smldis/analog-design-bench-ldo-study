@@ -1,0 +1,66 @@
+* Three stage error amplifier and PMOS pass
+.subckt ldo_ota5 vin vout vss vref ibias fb gate_drive gate
+XNB ibias ibias vss vss sky130_fd_pr__nfet_01v8 w=20 l=1 nf=2
+XNM pb ibias vss vss sky130_fd_pr__nfet_01v8 w=10 l=1 nf=1
+XPB pb pb vin vin sky130_fd_pr__pfet_01v8_lvt w=40 l=1 nf=20
+XPT tail pb vin vin sky130_fd_pr__pfet_01v8_lvt w=56 l=1 nf=28
+XP1 d fb tail tail sky130_fd_pr__pfet_01v8_lvt w=900 l=0.6 nf=180
+XP2 a vref tail tail sky130_fd_pr__pfet_01v8_lvt w=900 l=0.6 nf=180
+XN1 d d vss vss sky130_fd_pr__nfet_01v8_lvt w=75 l=5 nf=15
+XN2 a d vss vss sky130_fd_pr__nfet_01v8_lvt w=75 l=5 nf=15
+XP3 b pb3 vin vin sky130_fd_pr__pfet_01v8_lvt w=320 l=4 nf=64
+XN3 b a vss vss sky130_fd_pr__nfet_01v8_lvt w=75 l=5 nf=15
+XP4 gate_drive pb vin vin sky130_fd_pr__pfet_01v8_lvt w=300 l=4 nf=60
+XN4 gate_drive b vss vss sky130_fd_pr__nfet_01v8_lvt w=150 l=2 nf=30
+XRA a za vss sky130_fd_pr__res_xhigh_po w=1 l=35.0
+XCA za ibias sky130_fd_pr__cap_mim_m3_1 w=223.60679774997897 l=223.60679774997897
+XRB b zb vss sky130_fd_pr__res_xhigh_po w=1 l=17.5
+XCB zb gate_drive sky130_fd_pr__cap_mim_m3_1 w=353.5533905932738 l=353.5533905932738
+XCF vout fb sky130_fd_pr__cap_mim_m3_1 w=38.72983346207417 l=38.72983346207417
+XREP sense gate_drive vin vin sky130_fd_pr__pfet_01v8_lvt w=2 l=0.42 nf=1
+XRS sense vss vss sky130_fd_pr__res_xhigh_po w=1 l=625.0
+XCS sense vss sky130_fd_pr__cap_mim_m3_1 w=158.11388300841898 l=158.11388300841898
+XAR za sense a vss sky130_fd_pr__nfet_01v8_lvt w=2.2 l=.5 nf=1
+XRVM1 vin vmon vss sky130_fd_pr__res_xhigh_po w=1 l=75.0
+XRVM2 vmon vss vss sky130_fd_pr__res_xhigh_po w=1 l=200.0
+XRCL sense sc vss sky130_fd_pr__res_xhigh_po w=1 l=50.0
+XCL sc vmon vref vref sky130_fd_pr__nfet_01v8 w=4 l=.5 nf=2
+XPST startup pb vin vin sky130_fd_pr__pfet_01v8_lvt w=4 l=1 nf=1
+XNST startup vout vss vss sky130_fd_pr__nfet_01v8 w=1 l=1 nf=1
+XSTA za startup d vss sky130_fd_pr__nfet_01v8_lvt w=50 l=.5 nf=10
+XRDEL vin vdelay vss sky130_fd_pr__res_xhigh_po w=1 l=50.0
+XCDEL vdelay vss sky130_fd_pr__cap_mim_m3_1 w=316.22776601683796 l=316.22776601683796
+XRESET startup vdelay vss vss sky130_fd_pr__nfet_01v8 w=2 l=1 nf=1
+XPL0 vout gpass vin vin sky130_fd_pr__pfet_01v8_lvt w=500 l=0.42 nf=100
+XPL1 vout gpass vin vin sky130_fd_pr__pfet_01v8_lvt w=500 l=0.42 nf=100
+XPL2 vout gpass vin vin sky130_fd_pr__pfet_01v8_lvt w=500 l=0.42 nf=100
+XPL3 vout gpass vin vin sky130_fd_pr__pfet_01v8_lvt w=500 l=0.42 nf=100
+XPL4 vout gpass vin vin sky130_fd_pr__pfet_01v8_lvt w=500 l=0.42 nf=100
+XPL5 vout gpass vin vin sky130_fd_pr__pfet_01v8_lvt w=500 l=0.42 nf=100
+XPL6 vout gpass vin vin sky130_fd_pr__pfet_01v8_lvt w=500 l=0.42 nf=100
+XPL7 vout gpass vin vin sky130_fd_pr__pfet_01v8_lvt w=500 l=0.42 nf=100
+XPL8 vout gpass vin vin sky130_fd_pr__pfet_01v8_lvt w=500 l=0.42 nf=100
+XPL9 vout gpass vin vin sky130_fd_pr__pfet_01v8_lvt w=500 l=0.42 nf=100
+XPL10 vout gpass vin vin sky130_fd_pr__pfet_01v8_lvt w=500 l=0.42 nf=100
+XPL11 vout gpass vin vin sky130_fd_pr__pfet_01v8_lvt w=500 l=0.42 nf=100
+XRAD a d vss sky130_fd_pr__res_xhigh_po w=1 l=150.0
+XRGD gate_drive vin vss sky130_fd_pr__res_xhigh_po w=1 l=150.0
+XRBR b bref vss sky130_fd_pr__res_xhigh_po w=1 l=150.0
+XPBR bref pb vin vin sky130_fd_pr__pfet_01v8_lvt w=12 l=4 nf=2
+XNBR bref bref vss vss sky130_fd_pr__nfet_01v8_lvt w=6 l=2 nf=1
+XNM3 pb3 d vss vss sky130_fd_pr__nfet_01v8_lvt w=37.5 l=5 nf=7
+XPB3 pb3 pb3 vin vin sky130_fd_pr__pfet_01v8_lvt w=40 l=1 nf=20
+XDNREF pdref vref vss vss sky130_fd_pr__nfet_01v8_lvt w=.5 l=2 nf=1
+XDPREF pdref pdref vin vin sky130_fd_pr__pfet_01v8_lvt w=4 l=1 nf=1
+XDNFB dfb fb vss vss sky130_fd_pr__nfet_01v8_lvt w=.5 l=2 nf=1
+XDPFB dfb pdref vin vin sky130_fd_pr__pfet_01v8_lvt w=4.5 l=1 nf=1
+XPSENS psens vref tail tail sky130_fd_pr__pfet_01v8_lvt w=102.85714285714286 l=0.6 nf=20
+XNSENS psens psens vss vss sky130_fd_pr__nfet_01v8_lvt w=5 l=2 nf=1
+XENP en pb vin vin sky130_fd_pr__pfet_01v8_lvt w=0.5 l=1 nf=1
+XENN en psens vss vss sky130_fd_pr__nfet_01v8_lvt w=10 l=2 nf=2
+XDSL gate_drive en midaux vss sky130_fd_pr__nfet_01v8_lvt w=100 l=.5 nf=20
+XDSF midaux dfb vss vss sky130_fd_pr__nfet_01v8_lvt w=100 l=.5 nf=20
+XRMIDA midaux vss vss sky130_fd_pr__res_xhigh_po w=1 l=500.0
+XCMD gate_drive vss sky130_fd_pr__cap_mim_m3_1 w=44.72135954999579 l=44.72135954999579
+XRISO gate gpass sky130_fd_pr__res_generic_po w=1 l=20.746887966804977
+.ends ldo_ota5

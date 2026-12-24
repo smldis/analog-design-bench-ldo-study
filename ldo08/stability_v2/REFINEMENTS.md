@@ -5,9 +5,9 @@ The [four fresh blind scores](RESULTS.md) remain immutable. Per the user's reque
 | Arm | Blind score | Feedback status |
 |---|---:|---|
 | 1 baseline | 6/10 | [Round 1: 7/10](refinements/1_baseline/round1/); [Round 2: 8/10](refinements/1_baseline/round2/); [Round 3: 9/10](refinements/1_baseline/round3/); round 4 running |
-| 1 V3 | 4/10 | [Round 1: 7/10](refinements/1_v3/round1/); [Round 2: 8/10](refinements/1_v3/round2/); round 3 queued |
+| 1 V3 | 4/10 | [Round 1: 7/10](refinements/1_v3/round1/); [Round 2: 8/10](refinements/1_v3/round2/); round 3 running |
 | 2 baseline | 10/10 | Complete, no changes |
-| 2 V3 | 2/10 | [Round 1: 6/10](refinements/2_v3/round1/); round 2 running |
+| 2 V3 | 2/10 | [Round 1: 6/10](refinements/2_v3/round1/); [Round 2: 8/10](refinements/2_v3/round2/); round 3 queued |
 
 Subsequent frozen revisions will be retained separately and scored with the same automatic dual-injection verifier. A diagnosis or local partial pass is not signoff.
 
@@ -21,6 +21,7 @@ Subsequent frozen revisions will be retained separately and scored with the same
 | [2 V3 / round 1](refinements/2_v3/round1/) | 6/10 | 77/77 | 77/77 | 102.51 dB | 60.66° | 61.52 kHz | 0.0000 dB | 1.0460 mm² |
 | [1 baseline / round 3](refinements/1_baseline/round3/) | 9/10 | 30/77 | 67/77 | 102.58 dB | −1.89° | 95.29 kHz | 0.6839 dB | 0.2199 mm² |
 | [1 V3 / round 2](refinements/1_v3/round2/) | 8/10 | 57/77 | 57/77 | 91.09 dB | 61.58° | 52.41 kHz | 2.8348 dB | 0.3365 mm² |
+| [2 V3 / round 2](refinements/2_v3/round2/) | 8/10 | 77/77 | 77/77 | 96.74 dB | 62.59° | 78.83 kHz | 0.0000 dB | 0.4270 mm² |
 
 - Baseline #1 repaired dropout (independent worst 119.607 mV), preserving DC, PSRR/noise, normal/large line and all MC samples; it regressed strict loop closure and retains startup/load failures. Earlier monotonic blind version is preserved as a possible rollback.
 - V3 #1 repaired startup, load and large-line gates using physical soft-start, mixed pass bank, gate isolation and bias diffusion changes. Dropout is 167.543 mV versus ≤166.667 mV; normal line excursion 13.704 mV versus ≤13.333 mV. Loop response now has a unique crossing in all 77 cases and all 18 held-high magnitudes monotonic, but gain, PM and normal monotonicity remain open.
@@ -34,3 +35,5 @@ V3 #2 round 1 repaired the nonphysical operating points through branch-tracked b
 Baseline #1 round 3 independently repaired the remaining load gate (8.570 mV maximum excursion). It passes all nine non-loop gates, but its worst measured phase margin is −1.889°; 30/77 loop cases pass. The physical feedback feed-forward and compensation changes improved the transient response but substantially worsened loop closure. Retain the prior better-loop candidates for further refinement.
 
 V3 #1 round 2 independently repaired dropout (163.978 mV), supplies at least 91.088 dB gain, 61.579° phase margin and 52.405 kHz UGB across all 77 cases. The remaining loop failure is magnitude monotonicity (20/77 cases fail, maximum rise 2.835 dB); the normal-line transient still fails at 14.960 mV versus ≤13.333 mV. Both rounds completed all 197 condition rows and 274 simulator calls with no execution errors. The blind scores remain unchanged.
+
+V3 #2 round 2 retained perfect loop monotonicity and repaired dropout (160.728 mV), PSRR (minimum at 100 kHz 22.959 dB), load (10.605 mV, 3.031 µs) and normal-line (12.930 mV, 2.811 µs). Its estimated area fell from 1.0460 to 0.4270 mm². The independent scorer found a nonphysical FS −40 °C, VIN 1.2 V, low-load DC solution (361.55 V error and 14.88 A apparent Iq), although the local sweep had reported a clean grid. Startup at SF 125 °C, VIN 1.08 V also overshoots 37.189 mV versus ≤33.333 mV. Do not interpret that nonphysical DC branch as a plausible silicon operating point; it is a reproducibility/operating-point robustness failure. All 274 invocations and 197 condition rows completed with zero execution errors. The revision is therefore 8/10, not the local anticipated 9/10.
