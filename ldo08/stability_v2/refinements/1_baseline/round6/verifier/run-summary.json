@@ -1,0 +1,9 @@
+{
+  "protocol": "stability_v2",
+  "condition_rows": 197,
+  "ngspice_runs": 274,
+  "failed_condition_rows": 0,
+  "normal_loop_rows": 59,
+  "held_high_loop_rows": 18,
+  "wall_clock_s": 76.68168798199986
+}
