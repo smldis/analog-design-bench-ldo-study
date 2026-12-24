@@ -75,5 +75,16 @@
     "startup_overshoot_pct": 1.2455,
     "pcell_fit_area_um2": 4216.43559974,
     "token_count": null
+  },
+  {
+    "arm": "4_v3",
+    "circuit_sha256": "d7483da2e13cb84c3baf9f53b38ef22dd55c47fba0479cdd26f3a932c94d3877",
+    "gates_passed": 6,
+    "gates_total": 9,
+    "reward": 0.6666666666666666,
+    "startup_t90_from_ramp_us": 17.5048,
+    "startup_overshoot_pct": 0.7727,
+    "pcell_fit_area_um2": 6374.32711968,
+    "token_count": null
   }
 ]

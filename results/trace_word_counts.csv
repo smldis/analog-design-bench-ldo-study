@@ -1,0 +1,9 @@
+arm,logged_commands,recorded_command_words,recorded_tool_result_words,design_journal_words,model_input_words,model_output_words
+2_baseline,41,4618,10151,1263,,
+2_v3,38,2428,8156,670,,
+3_baseline,31,2342,7701,527,,
+3_v3,54,4270,7375,794,,
+4_baseline,47,2053,5020,457,,
+4_v3,45,3410,15438,560,,
+baseline,60,2882,11070,444,,
+v3,50,2593,10995,416,,

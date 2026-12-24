@@ -14,7 +14,7 @@ for a in ['baseline','v3','2_baseline','2_v3','3_baseline','3_v3','4_baseline','
  journal=source/'tmp/design_decisions.md'
  if journal.exists():shutil.copy2(journal,dst/'design_decisions.md')
  digest=hashlib.sha256(circ.read_bytes()).hexdigest();(dst/'SHA256.txt').write_text(digest+'  circuit.spi\n')
- r=json.loads(reward.read_text());ar=report/'area-estimate.json';area=json.loads(ar.read_text()) if ar.exists() else {}
+ r=json.loads(reward.read_text())
  rows=list(csv.DictReader((report/'reports/analog-signoff/timings-and-measures.csv').open())); startup=[x for x in rows if x['group'].startswith('startup') and x.get('startup_t90_s')];
  record={'arm':a,'circuit_sha256':digest,'gates_passed':r['tests_passed'],'gates_total':r['tests_total'],'reward':r['reward'],'startup_t90_from_ramp_us':round(max(float(x['startup_t90_s']) for x in startup)*1e6-1,4) if startup else None,'startup_overshoot_pct':round(max(float(x['startup_overshoot_v']) for x in startup)*100/1.2,4) if startup else None,'pcell_fit_area_um2':json.loads((report/'pcell-fit-area.json').read_text())['total_area_um2'] if (report/'pcell-fit-area.json').exists() else None,'token_count':None}
  records.append(record)

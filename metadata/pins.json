@@ -14,7 +14,8 @@
   "simulator": "ngspice-46 KLU",
   "agent_model": "same inherited OpenAI model and reasoning effort; exact model label unavailable",
   "agent_token_usage": "not available; not estimated",
-  "area_reference_commit": "55d42841b5a872c1cca4de2a2f33bc29644965d1",
-  "area_reference_sha256": "355dea7d3c53c2ff219015006c8d132a170426842122ec4753de9340e28ecaff",
-  "area_reference_url": "https://github.com/Arcadia-1/analog-design-bench-examples/blob/55d42841b5a872c1cca4de2a2f33bc29644965d1/tasks/sky130-tlv3691-0p9v-nanopower-comparator-pvt/tests/layout_area_v3.py"
+  "pcell_estimator_url": "https://github.com/chennakeshavadasa/SCH_AREA_ESTIMATOR",
+  "pcell_estimator_commit": "a2e3a042dccc55041b1346c87e394354a4585343",
+  "pcell_estimator_py_sha256": "723c75ddc4a968d55685b6b1cf32a5d7c4abe8427d35d70e44111a65dfd7aa04",
+  "pcell_device_db_sha256": "948b70fc3e94e00b9753c840fc6130e57c9a985ed1adf8bd35949642e6c1b89a"
 }
