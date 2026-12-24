@@ -1,0 +1,1212 @@
+{
+  "source": "https://github.com/chennakeshavadasa/SCH_AREA_ESTIMATOR/tree/a2e3a042dccc55041b1346c87e394354a4585343/sky130",
+  "commit": "a2e3a042dccc55041b1346c87e394354a4585343",
+  "file_sha256": {
+    "sky130_area_estimator.py": "723c75ddc4a968d55685b6b1cf32a5d7c4abe8427d35d70e44111a65dfd7aa04",
+    "device_db.json": "948b70fc3e94e00b9753c840fc6130e57c9a985ed1adf8bd35949642e6c1b89a"
+  },
+  "status": "complete",
+  "device_area_um2": 129451.34619696,
+  "total_area_um2": 168286.750056048,
+  "routing_multiplier": 1.3,
+  "costed": 120,
+  "errors": [],
+  "extrapolation_warnings": 115,
+  "per_device": [
+    {
+      "instance": "Xib",
+      "model": "sky130_fd_pr__nfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 535.34454,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xn2",
+      "model": "sky130_fd_pr__nfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 101.51354,
+      "warnings": []
+    },
+    {
+      "instance": "Xp2",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 55.309676,
+      "warnings": []
+    },
+    {
+      "instance": "Xbn",
+      "model": "sky130_fd_pr__nfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 147.96653999999998,
+      "warnings": []
+    },
+    {
+      "instance": "Xbp",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 296.361106,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xtail",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 1154.963626,
+      "warnings": [
+        "nf=80 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xref",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 2142.491466,
+      "warnings": [
+        "nf=80 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xfb",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 2142.491466,
+      "warnings": [
+        "nf=80 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xnl",
+      "model": "sky130_fd_pr__nfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 535.34454,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xnr",
+      "model": "sky130_fd_pr__nfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 535.34454,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "XC",
+      "model": "sky130_fd_pr__cap_mim_m3_1",
+      "kind": "MIM capacitor",
+      "count": 1,
+      "area_um2": 8325.066067239999,
+      "warnings": [
+        "w=90 outside measured [5,20]",
+        "l=90 outside measured [5,20]"
+      ]
+    },
+    {
+      "instance": "XR",
+      "model": "sky130_fd_pr__res_xhigh_po",
+      "kind": "poly resistor",
+      "count": 1,
+      "area_um2": 281.4812,
+      "warnings": [
+        "l=100 outside measured [2,10]"
+      ]
+    },
+    {
+      "instance": "Xffcap",
+      "model": "sky130_fd_pr__cap_mim_m3_1",
+      "kind": "MIM capacitor",
+      "count": 1,
+      "area_um2": 90746.62206724001,
+      "warnings": [
+        "w=300 outside measured [5,20]",
+        "l=300 outside measured [5,20]"
+      ]
+    },
+    {
+      "instance": "Xpass0",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass1",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass2",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass3",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass4",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass5",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass6",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass7",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass8",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass9",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass10",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass11",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass12",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass13",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass14",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass15",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass16",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass17",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass18",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass19",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass20",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass21",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass22",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass23",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass24",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass25",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass26",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass27",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass28",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass29",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass30",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass31",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass32",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass33",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass34",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass35",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass36",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass37",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass38",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass39",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass40",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass41",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass42",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass43",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass44",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass45",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass46",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass47",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass48",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass49",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass50",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass51",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass52",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass53",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass54",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass55",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass56",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass57",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass58",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass59",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass60",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass61",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass62",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass63",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass64",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass65",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass66",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass67",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass68",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass69",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass70",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass71",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass72",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass73",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass74",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass75",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass76",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass77",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass78",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass79",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass80",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass81",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass82",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass83",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass84",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass85",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass86",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass87",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass88",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass89",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass90",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass91",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass92",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass93",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpass94",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 129.164036,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpc1",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 582.561946,
+      "warnings": [
+        "nf=40 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpc2",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 582.561946,
+      "warnings": [
+        "nf=40 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xnc1",
+      "model": "sky130_fd_pr__nfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 292.05214,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xnc2",
+      "model": "sky130_fd_pr__nfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 292.05214,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    },
+    {
+      "instance": "Xpb",
+      "model": "sky130_fd_pr__pfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 153.260686,
+      "warnings": []
+    },
+    {
+      "instance": "Xnb",
+      "model": "sky130_fd_pr__nfet_01v8_lvt",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 80.52244,
+      "warnings": []
+    },
+    {
+      "instance": "Xrnb",
+      "model": "sky130_fd_pr__res_xhigh_po",
+      "kind": "poly resistor",
+      "count": 1,
+      "area_um2": 55.3812,
+      "warnings": [
+        "l=15 outside measured [2,10]"
+      ]
+    },
+    {
+      "instance": "Xrpc1",
+      "model": "sky130_fd_pr__res_xhigh_po",
+      "kind": "poly resistor",
+      "count": 1,
+      "area_um2": 281.4812,
+      "warnings": [
+        "l=100 outside measured [2,10]"
+      ]
+    },
+    {
+      "instance": "Xrpc2",
+      "model": "sky130_fd_pr__res_xhigh_po",
+      "kind": "poly resistor",
+      "count": 1,
+      "area_um2": 281.4812,
+      "warnings": [
+        "l=100 outside measured [2,10]"
+      ]
+    },
+    {
+      "instance": "Xcpc",
+      "model": "sky130_fd_pr__cap_mim_m3_1",
+      "kind": "MIM capacitor",
+      "count": 1,
+      "area_um2": 3750.5580672399997,
+      "warnings": [
+        "w=60 outside measured [5,20]",
+        "l=60 outside measured [5,20]"
+      ]
+    },
+    {
+      "instance": "Xcnc",
+      "model": "sky130_fd_pr__cap_mim_m3_1",
+      "kind": "MIM capacitor",
+      "count": 1,
+      "area_um2": 3750.5580672399997,
+      "warnings": [
+        "w=60 outside measured [5,20]",
+        "l=60 outside measured [5,20]"
+      ]
+    },
+    {
+      "instance": "Xclamp",
+      "model": "sky130_fd_pr__nfet_01v8",
+      "kind": "MOS",
+      "count": 1,
+      "area_um2": 77.99137,
+      "warnings": [
+        "nf=20 outside measured [1,10]"
+      ]
+    }
+  ],
+  "note": "Published Magic PCell fitted bounding-box calculation; W_total/nf conversion, continuous resistor-width interpolation, no dimension snapping. Individual PCells include their own boundary, not shared-well placement. Extrapolation beyond measured geometry, not DRC-extracted layout; routing is a planning multiplier."
+}

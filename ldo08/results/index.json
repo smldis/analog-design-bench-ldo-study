@@ -1,0 +1,116 @@
+[
+  {
+    "arm": "1_baseline",
+    "sha256": "010d1e7b1819997d365328b4836d422810be6081dcf73a38cf40f93d214fe3ca",
+    "gates_passed": 9,
+    "gates_total": 10,
+    "measurements": {
+      "pvt_error_max_v": 0.009288068186725562,
+      "pvt_iq_min_a": 6.528347808750987e-05,
+      "pvt_iq_max_a": 0.0001364052624703814,
+      "dropout_v": 0.13872440922044083,
+      "loop_dc_gain_min_db": 113.32903490069823,
+      "phase_margin_min_deg": -180.0,
+      "loop_ugb_min_hz": 0.0,
+      "psrr_100hz_min_db": 74.67753329267278,
+      "psrr_1khz_min_db": 55.32606841358969,
+      "psrr_100khz_min_db": 21.705720586335914,
+      "psrr_1mhz_min_db": 23.55373844067835,
+      "output_noise_rms_v": 4.1402817489923277e-05,
+      "startup_t90_s": 2.081491959179341e-05,
+      "startup_settling_after_ramp_s": 8.710443924225507e-07,
+      "startup_overshoot_v": 0.014320371125829068,
+      "load_transient_excursion_v": 0.008034300277495854,
+      "load_transient_settling_s": 0.0,
+      "line_transient_excursion_v": 0.010089080899157943,
+      "line_transient_settling_s": 1.8578204519490885e-06,
+      "mc_output_yield": 1.0
+    },
+    "large_line": {
+      "passed": true,
+      "conditions": 18,
+      "failed_runs": 0,
+      "peak_v": 0.8138677415208018,
+      "peak_overshoot_pct": 1.7334676901002155
+    },
+    "area_um2": 168286.750056048,
+    "area_warnings": 115,
+    "groups": {
+      "complete_signoff": "passed",
+      "pvt_dc_regulation_and_iq": "passed",
+      "dropout": "passed",
+      "loop_stability": "failed",
+      "psrr_and_output_noise": "passed",
+      "startup": "passed",
+      "load_transient": "passed",
+      "line_transient": "passed",
+      "monte_carlo_output": "passed",
+      "large_signal_line_transient": "passed"
+    },
+    "observed_trace_counts": {
+      "commands": 101,
+      "command_words": 6028,
+      "tool_result_words": 15862,
+      "journal_words": 931,
+      "model_input_words": null,
+      "model_output_words": null
+    }
+  },
+  {
+    "arm": "1_v3",
+    "sha256": "a4b1056b4b76b9dce51af94eade4f55c3cea6fa44dcc0802a9d3262ea84b8f5b",
+    "gates_passed": 7,
+    "gates_total": 10,
+    "measurements": {
+      "pvt_error_max_v": 0.005612327603950362,
+      "pvt_iq_min_a": 0.00010705795229281907,
+      "pvt_iq_max_a": 0.0001652057016666708,
+      "dropout_v": 0.14945017978412722,
+      "loop_dc_gain_min_db": 106.44648592214492,
+      "phase_margin_min_deg": 60.22458285347166,
+      "loop_ugb_min_hz": 55416.26780465381,
+      "psrr_100hz_min_db": 37.56237478267765,
+      "psrr_1khz_min_db": 30.24367693701228,
+      "psrr_100khz_min_db": 25.796308342517754,
+      "psrr_1mhz_min_db": 20.76464864702649,
+      "output_noise_rms_v": 8.71826780511359e-05,
+      "startup_t90_s": 2.137500000000001e-05,
+      "startup_settling_after_ramp_s": 1.1877979587305483e-05,
+      "startup_overshoot_v": 0.0523126038654127,
+      "load_transient_excursion_v": 0.01116843479854246,
+      "load_transient_settling_s": 1.8250000000000376e-06,
+      "line_transient_excursion_v": 0.012431681185191334,
+      "line_transient_settling_s": 5.964630354841139e-06,
+      "mc_output_yield": 0.9
+    },
+    "large_line": {
+      "passed": true,
+      "conditions": 18,
+      "failed_runs": 0,
+      "peak_v": 0.8290682892524723,
+      "peak_overshoot_pct": 3.6335361565590363
+    },
+    "area_um2": 4044153.9451192366,
+    "area_warnings": 400,
+    "groups": {
+      "complete_signoff": "passed",
+      "pvt_dc_regulation_and_iq": "passed",
+      "dropout": "passed",
+      "loop_stability": "passed",
+      "psrr_and_output_noise": "failed",
+      "startup": "failed",
+      "load_transient": "passed",
+      "line_transient": "failed",
+      "monte_carlo_output": "passed",
+      "large_signal_line_transient": "passed"
+    },
+    "observed_trace_counts": {
+      "commands": 100,
+      "command_words": 6150,
+      "tool_result_words": 22260,
+      "journal_words": 907,
+      "model_input_words": null,
+      "model_output_words": null
+    }
+  }
+]

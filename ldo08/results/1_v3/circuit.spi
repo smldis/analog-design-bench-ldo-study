@@ -1,0 +1,428 @@
+.subckt ldo_ota5 vin vout vss vref ibias fb gate_drive gate
+XNB ibias ibias vss vss sky130_fd_pr__nfet_01v8 l=1 w=20 nf=10
+XNM pb ibias vss vss sky130_fd_pr__nfet_01v8 l=1 w=8 nf=4
+XPB pb pb vin vin sky130_fd_pr__pfet_01v8_lvt l=1 w=40 nf=20
+XPT src pb vin vin sky130_fd_pr__pfet_01v8_lvt l=1 w=80 nf=40
+XP1 nmirror vref src src sky130_fd_pr__pfet_01v8_lvt l=1 w=80 nf=40
+XP2 a fb src src sky130_fd_pr__pfet_01v8_lvt l=1 w=80 nf=40
+XN1 nmirror nmirror vss vss sky130_fd_pr__nfet_01v8 l=2 w=40 nf=20
+XN2 a nmirror vss vss sky130_fd_pr__nfet_01v8 l=2 w=40 nf=20
+XN3 gate_drive a vss vss sky130_fd_pr__nfet_01v8_lvt l=0.5 w=80 nf=40
+XP3 gate_drive pb vin vin sky130_fd_pr__pfet_01v8_lvt l=1 w=80 nf=40
+XPASS1 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS2 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS3 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS4 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS5 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS6 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS7 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS8 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS9 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS10 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS11 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS12 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS13 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS14 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS15 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS16 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS17 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS18 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS19 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS20 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS21 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS22 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS23 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS24 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS25 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS26 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS27 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS28 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS29 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS30 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS31 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS32 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS33 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS34 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS35 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS36 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS37 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS38 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS39 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS40 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS41 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS42 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS43 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS44 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS45 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS46 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS47 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS48 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS49 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS50 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS51 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS52 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS53 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS54 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS55 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS56 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS57 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS58 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS59 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS60 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS61 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS62 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS63 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS64 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS65 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS66 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS67 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS68 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS69 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XPASS70 vout gate vin vin sky130_fd_pr__pfet_01v8_lvt l=0.45 w=100 nf=20
+XRINT a az vss sky130_fd_pr__res_xhigh_po w=1 l=140
+XCI0 az gate_drive sky130_fd_pr__cap_mim_m3_1 w=60 l=60 mult=1
+XCI1 az gate_drive sky130_fd_pr__cap_mim_m3_1 w=60 l=60 mult=1
+XCI2 az gate_drive sky130_fd_pr__cap_mim_m3_1 w=60 l=60 mult=1
+
+XPTS ssrc pb vin vin sky130_fd_pr__pfet_01v8_lvt l=1 w=20 nf=10
+XSPI1_0 spa1 fsense ssrc ssrc sky130_fd_pr__pfet_01v8_lvt l=4 w=100 nf=50
+XSPI1_1 spa1 fsense ssrc ssrc sky130_fd_pr__pfet_01v8_lvt l=4 w=100 nf=50
+XSPI1_2 spa1 fsense ssrc ssrc sky130_fd_pr__pfet_01v8_lvt l=4 w=100 nf=50
+XSPI1_3 spa1 fsense ssrc ssrc sky130_fd_pr__pfet_01v8_lvt l=4 w=100 nf=50
+XSPC1 snmirror spcas spa1 vin sky130_fd_pr__pfet_01v8_lvt l=1 w=100 nf=50
+XSNC1 snmirror snmirror sna1 vss sky130_fd_pr__nfet_01v8_lvt l=1 w=80 nf=40
+XSNL1 sna1 snmirror vss vss sky130_fd_pr__nfet_01v8 l=4 w=80 nf=40
+XSPI2_0 spa2 vref ssrc ssrc sky130_fd_pr__pfet_01v8_lvt l=4 w=100 nf=50
+XSPI2_1 spa2 vref ssrc ssrc sky130_fd_pr__pfet_01v8_lvt l=4 w=100 nf=50
+XSPI2_2 spa2 vref ssrc ssrc sky130_fd_pr__pfet_01v8_lvt l=4 w=100 nf=50
+XSPI2_3 spa2 vref ssrc ssrc sky130_fd_pr__pfet_01v8_lvt l=4 w=100 nf=50
+XSPC2 z spcas spa2 vin sky130_fd_pr__pfet_01v8_lvt l=1 w=100 nf=50
+XSNC2 z snmirror sna2 vss sky130_fd_pr__nfet_01v8_lvt l=1 w=80 nf=40
+XSNL2 sna2 snmirror vss vss sky130_fd_pr__nfet_01v8 l=4 w=80 nf=40
+XRSF fb fsense vss sky130_fd_pr__res_xhigh_po w=1 l=1000
+XSRB1 ibias spcas vss sky130_fd_pr__res_xhigh_po w=1 l=300
+XSRB2 spcas vss vss sky130_fd_pr__res_xhigh_po w=1 l=100
+XPAUX a pb vin vin sky130_fd_pr__pfet_01v8_lvt l=8 w=12 nf=6
+XNAUX a z auxs vss sky130_fd_pr__nfet_01v8_lvt l=1 w=80 nf=40
+XNLIM auxs ibias vss vss sky130_fd_pr__nfet_01v8 l=4 w=12 nf=6
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+XCS0 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS1 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS2 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS3 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS4 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS5 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS6 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS7 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS8 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS9 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS10 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS11 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS12 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS13 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS14 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS15 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS16 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS17 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS18 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS19 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS20 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS21 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS22 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS23 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS24 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS25 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS26 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS27 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS28 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS29 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS30 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS31 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS32 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS33 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS34 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS35 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS36 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS37 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS38 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS39 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS40 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS41 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS42 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS43 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS44 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS45 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS46 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS47 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS48 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS49 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS50 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS51 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS52 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS53 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS54 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS55 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS56 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS57 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS58 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS59 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS60 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS61 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS62 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS63 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS64 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS65 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS66 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS67 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS68 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS69 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS70 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS71 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS72 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS73 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS74 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS75 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS76 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS77 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS78 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS79 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS80 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS81 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS82 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS83 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS84 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS85 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS86 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS87 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS88 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS89 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS90 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS91 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS92 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS93 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS94 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS95 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS96 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS97 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS98 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS99 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS100 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS101 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS102 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS103 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS104 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS105 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS106 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS107 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS108 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS109 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS110 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS111 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS112 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS113 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS114 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS115 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS116 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS117 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS118 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS119 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS120 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS121 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS122 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS123 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS124 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS125 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS126 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS127 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS128 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS129 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS130 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS131 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS132 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS133 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS134 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS135 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS136 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS137 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS138 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS139 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS140 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS141 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS142 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS143 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS144 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS145 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS146 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS147 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS148 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS149 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS150 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS151 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS152 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS153 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS154 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS155 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS156 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS157 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS158 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS159 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS160 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS161 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS162 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS163 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS164 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS165 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS166 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS167 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS168 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS169 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS170 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS171 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS172 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS173 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS174 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS175 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS176 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS177 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS178 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS179 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS180 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS181 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS182 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS183 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS184 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS185 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS186 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS187 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS188 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS189 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS190 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS191 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS192 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS193 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS194 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS195 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS196 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS197 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS198 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS199 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS200 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS201 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS202 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS203 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS204 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS205 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS206 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS207 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS208 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS209 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS210 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS211 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS212 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS213 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS214 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS215 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS216 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS217 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS218 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS219 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS220 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS221 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS222 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS223 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS224 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS225 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS226 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS227 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS228 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS229 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS230 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS231 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS232 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS233 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS234 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS235 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS236 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS237 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS238 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS239 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS240 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS241 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS242 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS243 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS244 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS245 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS246 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS247 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS248 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS249 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS250 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS251 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS252 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS253 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS254 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS255 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS256 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS257 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS258 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS259 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS260 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS261 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS262 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS263 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS264 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS265 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS266 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS267 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS268 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS269 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS270 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS271 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS272 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS273 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS274 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS275 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS276 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS277 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS278 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS279 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS280 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS281 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS282 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS283 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS284 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS285 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS286 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS287 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS288 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS289 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS290 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS291 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS292 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS293 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS294 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS295 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS296 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS297 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS298 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+XCS299 z vss sky130_fd_pr__cap_mim_m3_1 w=100 l=100 mult=1
+.ends ldo_ota5

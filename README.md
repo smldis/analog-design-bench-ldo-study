@@ -4,7 +4,7 @@
 
 ## Studies
 
-- **New 0.8 V high-gain challenge:** [specification, verifier and replay instructions](ldo08/README.md); baseline versus V3 experiments are in progress. [Earlier-design validation](ldo08/VALIDATION.md).
+- **New 0.8 V high-gain challenge:** [specification, verifier and replay instructions](ldo08/README.md); [first matched-pair results](ldo08/RESULTS.md); second pair is in progress. [Earlier-design validation](ldo08/VALIDATION.md).
 - **Completed 1.2 V study:** eight independently verified LDO designs; the original snapshot is preserved on [archive/ldo-1p2v](https://github.com/smldis/analog-design-bench-ldo-study/tree/archive/ldo-1p2v). The results below are for this original study.
 
 ## Overview
