@@ -5,9 +5,9 @@ The [four fresh blind scores](RESULTS.md) remain immutable. Per the user's reque
 | Arm | Blind score | Feedback status |
 |---|---:|---|
 | 1 baseline | 6/10 | [Round 1: 7/10](refinements/1_baseline/round1/); [Round 2: 8/10](refinements/1_baseline/round2/); [Round 3: 9/10](refinements/1_baseline/round3/); [Round 4: 9/10](refinements/1_baseline/round4/); round 5 running |
-| 1 V3 | 4/10 | [Round 1: 7/10](refinements/1_v3/round1/); [Round 2: 8/10](refinements/1_v3/round2/); round 3 running |
+| 1 V3 | 4/10 | [Round 1: 7/10](refinements/1_v3/round1/); [Round 2: 8/10](refinements/1_v3/round2/); [Round 3: retained Round 2](refinements/1_v3/round3/design_decisions.md); next architectural exploration queued |
 | 2 baseline | 10/10 | Complete, no changes |
-| 2 V3 | 2/10 | [Round 1: 6/10](refinements/2_v3/round1/); [Round 2: 8/10](refinements/2_v3/round2/); round 3 queued |
+| 2 V3 | 2/10 | [Round 1: 6/10](refinements/2_v3/round1/); [Round 2: 8/10](refinements/2_v3/round2/); round 3 running |
 
 Subsequent frozen revisions will be retained separately and scored with the same automatic dual-injection verifier. A diagnosis or local partial pass is not signoff.
 
@@ -40,3 +40,5 @@ V3 #1 round 2 independently repaired dropout (163.978 mV), supplies at least 91.
 V3 #2 round 2 retained perfect loop monotonicity and repaired dropout (160.728 mV), PSRR (minimum at 100 kHz 22.959 dB), load (10.605 mV, 3.031 µs) and normal-line (12.930 mV, 2.811 µs). Its estimated area fell from 1.0460 to 0.4270 mm². The independent scorer found a nonphysical FS −40 °C, VIN 1.2 V, low-load DC solution (361.55 V error and 14.88 A apparent Iq), although the local sweep had reported a clean grid. Startup at SF 125 °C, VIN 1.08 V also overshoots 37.189 mV versus ≤33.333 mV. Do not interpret that nonphysical DC branch as a plausible silicon operating point; it is a reproducibility/operating-point robustness failure. All 274 invocations and 197 condition rows completed with zero execution errors. The revision is therefore 8/10, not the local anticipated 9/10.
 
 Baseline #1 round 4 retained the nine non-loop gates and doubled complete loop coverage from 30/77 to 60/77, while 74/77 curves are monotonic. Minimum phase margin improved from −1.889° to 32.136° but is still below 60°. Worst load excursion remains in spec at 9.715 mV, dropout 157.738 mV and mismatch 30/30. The agent also found a separate local 77/77 loop solution that regressed startup and load; it is not the selected or independently scored candidate. All 197 rows and 274 simulator calls completed with no execution errors.
+
+V3 #1 round 3 did not promote a new circuit. Its journal documents an internal gate-driver oscillation near 2.4 MHz in the FS cold normal-line case. Adaptive isolation, nested Miller compensation and source degeneration each introduced other DC, dropout, phase-margin or transient failures. The exact round-2 SHA and independently verified 8/10 score are retained. The next exploration should address driver architecture rather than further single-value tuning. No duplicate score or measurements are claimed for the unchanged circuit.
