@@ -1,0 +1,7 @@
+# Compact LDO engineering notes
+
+The area optimization was a continuation of the original Astra High trajectory. Resizing the precision branch kept the low-frequency compensation zero in a useful range while making the MIM capacitors much smaller. In particular Xff fell from approximately 54 pF to 5.13 pF, Xt from 24 pF to 2.28 pF, and the precision tail W/L from 2.1/0.5 to 0.462/3.15 µm. The full circuit netlist is authoritative for device sizing and exact geometry. The topology and pass bank are unchanged.
+
+The independent verification shows the main tradeoff: higher noise (67.0 vs 28.2 µVrms), higher DC error (7.60 vs 3.81 mV), narrower minimum UGB and somewhat greater load/line excursions, but improved worst-case complete-loop phase margin. All ten gates remain satisfied. Area estimates are based on measured Magic PCells, not extracted layout. The pass device now dominates the estimated area.
+
+The designing agent also reported supplementary isolated-fast-loop minimum PM of 71.93°; with 200 fF additional capacitance at X, 66.86° internal and 64.48° complete margin. Those are local supplementary results, not independently rerun. The independent full-loop result is 69.58° worst case. The compact design retains the need for low X-node parasitics, layout extraction, stress, startup input-current and reliability checks. The compact variant has not been qualified for the separate 0.85 V AD5770R product concept.

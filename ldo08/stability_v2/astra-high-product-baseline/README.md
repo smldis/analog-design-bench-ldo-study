@@ -1,5 +1,7 @@
 # Single Astra 6.3 High product-oriented baseline
 
+**Latest sizing:** [compact U0](compact/README.md), 10/10 independent gates and 0.01946 mm² estimated area. This page preserves the original frozen result and separate product concept.
+
 **Outcome: 10/10 independent gates passed.** Fresh isolated baseline, no V3 or previous candidate, GPT-6.3-Astra High confirmed at admission. Web research and normal analog engineering workflow were permitted; one design trajectory only. This exploratory experiment is not a matched comparison with the earlier native-agent pairs. The engineering goal additionally included a preliminary real-product component concept, with no assigned product or architecture. No independent-verifier feedback was given before freeze.
 
 - [Astra Low transistor schematic](schematic/README.md), with reproduction source and connectivity validation.

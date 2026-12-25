@@ -15,9 +15,36 @@ This fresh study compares baseline agents against the published V3 analog-design
 
 Earlier designs and scores are superseded, not carried forward. The original snapshots remain accessible only as historical studies: [0.8 V voltage-only experiment](https://github.com/smldis/analog-design-bench-ldo-study/tree/archive/ldo08-voltage-only), [1.2 V experiment](https://github.com/smldis/analog-design-bench-ldo-study/tree/archive/ldo-1p2v).
 
-## Additional exploratory run
+## Latest exploratory design: Astra High compact LDO
 
-- [Astra 6.3 High, single fresh product-oriented baseline](ldo08/stability_v2/astra-high-product-baseline/README.md): 10/10 independent signoff, 0.0744 mm² estimated area. Includes a [transistor schematic](ldo08/stability_v2/astra-high-product-baseline/schematic/README.md) and a separate preliminary AD5770R supply concept. Not part of the matched-pair results.
+**10/10 independent gates passed · 0.01946 mm² estimated area · 73.8% smaller than the original Astra High design.** The compact sizing is the latest version of the single product-oriented baseline; it is not part of the matched-pair results.
+
+[Compact results, full spec comparison and reproduction](ldo08/stability_v2/astra-high-product-baseline/compact/README.md) · [Optimized netlist](ldo08/stability_v2/astra-high-product-baseline/compact/circuit.spi) · [Engineering discussion](ldo08/stability_v2/astra-high-product-baseline/compact/DISCUSSION.md) · [Original 0.0744 mm² results and separate product concept](ldo08/stability_v2/astra-high-product-baseline/README.md). The [original transistor schematic](ldo08/stability_v2/astra-high-product-baseline/schematic/README.md) shows identical connectivity, but the compact netlist supersedes its sizing.
+
+| Metric | Spec | Compact result |
+|---|---|---:|
+| Independent gates / loops | 10/10, 77/77 | ✅ 10/10, 77/77 |
+| Loop gain / minimum PM / minimum UGB | ≥90 dB / 60° / 50 kHz | ✅ 96.322 dB / 69.584° / 61.403 kHz |
+| DC error / maximum Iq | ≤13.333 mV / 200 µA | ✅ 7.599 mV / 186.248 µA |
+| Noise rms | ≤100 µV | ✅ 67.016 µV |
+| Load excursion / settling | ≤13.333 mV / 5 µs | ✅ 10.989 mV / 3.175 µs |
+| Line excursion / settling | ≤13.333 mV / 5 µs | ✅ 5.176 mV / 0 µs |
+| Large-signal line peak overshoot | ≤10% | ✅ +1.063% |
+| Estimated area | Not scored | **0.01946 mm²** |
+
+### Area distribution
+
+![Compact LDO PCell-fit treemap](ldo08/stability_v2/astra-high-product-baseline/compact/compact-LDO-component-area-map.png)
+
+### Independent transient responses
+
+Nine load-step, nine normal line-step and eighteen large-signal line-step conditions, replayed with the exact compact netlist. All 36 replay metrics match the independent verifier.
+
+![Compact load-step response](ldo08/stability_v2/astra-high-product-baseline/compact/transients/load-step.png)
+
+![Compact line-step response](ldo08/stability_v2/astra-high-product-baseline/compact/transients/line-step.png)
+
+![Compact 1.8 V line-step response](ldo08/stability_v2/astra-high-product-baseline/compact/transients/line-step-1p8V.png)
 
 ## Experiment
 
